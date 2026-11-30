@@ -1,131 +1,164 @@
 # Filing Watch
 
-Aktualizacja: 2026-11-27T21:23:27.775Z
+Aktualizacja: 2026-11-30T08:33:15.543Z
 
 Lekki watcher SEC. To material researchowy, nie rekomendacja inwestycyjna.
 
 - Universe: 225
-- Nowe filingi: 6
-- Przeanalizowane dokumenty: 6
+- Nowe filingi: 7
+- Przeanalizowane dokumenty: 7
 
-## ANET - Arista Networks
-
-- Dokument: 4 z 2026-11-27
-- Link: https://www.sec.gov/Archives/edgar/data/1596532/000159653226000299/xslF345X06/edgardoc.xml
-- Werdykt filing: sprzedaz insiderska do interpretacji
-- Pilnosc: medium
-- Skrot: Transakcje insiderow: TAK | SPRZEDAZ / REDUKCJA (NIE SHORT) | Ullal Jayshree (CEO and Chairperson, dyrektor) | 2026-11-25 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 3810 akcji po 156,77 USD | wartosc 597 303 USD | po transakcji 19 918 akcji
-- Co sprawdzic: Insider sprzedal akcje na rynku. To redukcja ekspozycji, a nie potwierdzenie pozycji short.
-- Transakcja rynkowa: TAK
-- Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT)
-- Osoba: Ullal Jayshree (CEO and Chairperson, dyrektor)
-- Szczegoly: 2026-11-25 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 3810 akcji po 156,77 USD | wartosc 597 303 USD | po transakcji 19 918 akcji
-- Plan 10b5-1: TAK
-- Interpretacja: Insider sprzedal akcje na rynku. To redukcja ekspozycji, a nie potwierdzenie pozycji short.
-- Wniosek systemu: Obserwowac sprzedaz (high)
-- Akcja operacyjna: Sprawdz, czy sprzedaz byla planowa (10b5-1), jaka czesc pozycji sprzedano i czy podobnie sprzedaja inni insiderzy.
-- Dlaczego: Transakcja rynkowa: TAK; Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT); Osoba: Ullal Jayshree (CEO and Chairperson, dyrektor); 2026-11-25 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 3810 akcji po 156,77 USD | wartosc 597 303 USD | po transakcji 19 918 akcji; Plan 10b5-1: TAK
-- Czytaj najpierw: tabela transakcji w Form 4; przypisy i nature of ownership; plan 10b5-1 oraz udzial sprzedanej lub kupionej pozycji
-- Kategorie: transakcja rynkowa: SPRZEDAZ / REDUKCJA (NIE SHORT)
-- Fragmenty decyzyjne:
-  - Transakcje Form 4: 2026-11-25 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 3810 akcji po 156,77 USD | wartosc 597 303 USD | po transakcji 19 918 akcji
-
-## ANET - Arista Networks
+## VST - Vistra
 
 - Dokument: 4 z 2026-11-27
-- Link: https://www.sec.gov/Archives/edgar/data/1596532/000159653226000298/xslF345X06/edgardoc.xml
+- Link: https://www.sec.gov/Archives/edgar/data/1692819/000126840626000011/xslF345X06/wk-form4_1795814799.xml
 - Werdykt filing: operacja pozarynkowa
 - Pilnosc: low
-- Skrot: Transakcje insiderow: NIE | BRAK TRANSAKCJI RYNKOWEJ | Duda Kenneth (President and CTO, dyrektor) | 2026-11-25 | OPERACJA POZARYNKOWA | 94 406 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 1 233 324 akcji
+- Skrot: Transakcje insiderow: NIE | BRAK TRANSAKCJI RYNKOWEJ | Burke James A (President and CEO, dyrektor) | 2026-11-24 | OPERACJA PODATKOWA | 1060 akcji po 130,16 USD | wartosc 137 970 USD | po transakcji 60 630 akcji
 - Co sprawdzic: Form 4 nie pokazuje kupna ani sprzedazy na otwartym rynku.
 - Transakcja rynkowa: NIE
 - Kierunek: BRAK TRANSAKCJI RYNKOWEJ
-- Osoba: Duda Kenneth (President and CTO, dyrektor)
-- Szczegoly: 2026-11-25 | OPERACJA POZARYNKOWA | 94 406 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 1 233 324 akcji
+- Osoba: Burke James A (President and CEO, dyrektor)
+- Szczegoly: 2026-11-24 | OPERACJA PODATKOWA | 1060 akcji po 130,16 USD | wartosc 137 970 USD | po transakcji 60 630 akcji
 - Plan 10b5-1: NIE
 - Interpretacja: Form 4 nie pokazuje kupna ani sprzedazy na otwartym rynku.
 - Wniosek systemu: Obserwowac (high)
 - Akcja operacyjna: Brak transakcji rynkowej; nie traktuj grantu, podatku, darowizny ani wykonania opcji jak kupna lub shorta.
-- Dlaczego: Transakcja rynkowa: NIE; Kierunek: BRAK TRANSAKCJI RYNKOWEJ; Osoba: Duda Kenneth (President and CTO, dyrektor); 2026-11-25 | OPERACJA POZARYNKOWA | 94 406 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 1 233 324 akcji; Plan 10b5-1: NIE
+- Dlaczego: Transakcja rynkowa: NIE; Kierunek: BRAK TRANSAKCJI RYNKOWEJ; Osoba: Burke James A (President and CEO, dyrektor); 2026-11-24 | OPERACJA PODATKOWA | 1060 akcji po 130,16 USD | wartosc 137 970 USD | po transakcji 60 630 akcji; Plan 10b5-1: NIE
 - Czytaj najpierw: tabela transakcji w Form 4; przypisy i nature of ownership; plan 10b5-1 oraz udzial sprzedanej lub kupionej pozycji
-- Kategorie: operacja pozarynkowa: inna transakcja
+- Kategorie: operacja pozarynkowa: potracenie akcji na podatek lub cene wykonania
 - Fragmenty decyzyjne:
-  - Transakcje Form 4: 2026-11-25 | OPERACJA POZARYNKOWA | 94 406 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 1 233 324 akcji
+  - Transakcje Form 4: 2026-11-24 | OPERACJA PODATKOWA | 1060 akcji po 130,16 USD | wartosc 137 970 USD | po transakcji 60 630 akcji
 
-## PLUG - Plug Power
+## ENPH - Enphase Energy
 
 - Dokument: 4 z 2026-11-27
-- Link: https://www.sec.gov/Archives/edgar/data/1093691/000110465926132479/xslF345X06/tm2630710-1_4seq1.xml
+- Link: https://www.sec.gov/Archives/edgar/data/1463101/000118396726000007/xslF345X06/wk-form4_1795820415.xml
 - Werdykt filing: sprzedaz insiderska do interpretacji
 - Pilnosc: medium
-- Skrot: Transakcje insiderow: TAK | SPRZEDAZ / REDUKCJA (NIE SHORT) | Middleton Paul B (CFO, CAO & Executive VP) | 2026-11-24 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 70 241 akcji po 0,95 USD | wartosc 66 476 USD | po transakcji 2 876 928 akcji
+- Skrot: Transakcje insiderow: TAK | SPRZEDAZ / REDUKCJA (NIE SHORT) | Rodgers Thurman J (dyrektor) | 2026-11-24 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 171 400 akcji po 20,44 USD | wartosc 3 503 296 USD | po transakcji 130 319 akcji
 - Co sprawdzic: Insider sprzedal akcje na rynku. To redukcja ekspozycji, a nie potwierdzenie pozycji short.
 - Transakcja rynkowa: TAK
 - Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT)
-- Osoba: Middleton Paul B (CFO, CAO & Executive VP)
-- Szczegoly: 2026-11-24 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 70 241 akcji po 0,95 USD | wartosc 66 476 USD | po transakcji 2 876 928 akcji
+- Osoba: Rodgers Thurman J (dyrektor)
+- Szczegoly: 2026-11-24 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 171 400 akcji po 20,44 USD | wartosc 3 503 296 USD | po transakcji 130 319 akcji
 - Plan 10b5-1: NIE
 - Interpretacja: Insider sprzedal akcje na rynku. To redukcja ekspozycji, a nie potwierdzenie pozycji short.
 - Wniosek systemu: Obserwowac sprzedaz (high)
 - Akcja operacyjna: Sprawdz, czy sprzedaz byla planowa (10b5-1), jaka czesc pozycji sprzedano i czy podobnie sprzedaja inni insiderzy.
-- Dlaczego: Transakcja rynkowa: TAK; Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT); Osoba: Middleton Paul B (CFO, CAO & Executive VP); 2026-11-24 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 70 241 akcji po 0,95 USD | wartosc 66 476 USD | po transakcji 2 876 928 akcji; Plan 10b5-1: NIE
+- Dlaczego: Transakcja rynkowa: TAK; Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT); Osoba: Rodgers Thurman J (dyrektor); 2026-11-24 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 171 400 akcji po 20,44 USD | wartosc 3 503 296 USD | po transakcji 130 319 akcji; Plan 10b5-1: NIE
 - Czytaj najpierw: tabela transakcji w Form 4; przypisy i nature of ownership; plan 10b5-1 oraz udzial sprzedanej lub kupionej pozycji
 - Kategorie: transakcja rynkowa: SPRZEDAZ / REDUKCJA (NIE SHORT)
 - Fragmenty decyzyjne:
-  - Transakcje Form 4: 2026-11-24 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 70 241 akcji po 0,95 USD | wartosc 66 476 USD | po transakcji 2 876 928 akcji
+  - Transakcje Form 4: 2026-11-24 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 171 400 akcji po 20,44 USD | wartosc 3 503 296 USD | po transakcji 130 319 akcji
 
-## XYZ - Block
-
-- Dokument: 8-K z 2026-11-27
-- Link: https://www.sec.gov/Archives/edgar/data/1512673/000119312526480257/d66844d8k.htm
-- Werdykt filing: filing zdarzeniowy
-- Pilnosc: medium
-- Skrot: 8-K: zdarzenie biezace, czesto pilne. typ zdarzenia: ryzyko prawne / regulacyjne.
-- Co sprawdzic: sprawdz, co bylo powodem publikacji
-- Wniosek systemu: Wstrzymac sie (medium)
-- Akcja operacyjna: Nie podejmowac decyzji po samym alertcie; sprawdz konkretny katalizator i ryzyko ceny.
-- Czytaj najpierw: Management Discussion and Analysis / wyniki kwartalu; Liquidity and Capital Resources / gotowka i zadluzenie; Risk Factors / czerwone flagi; Item 2.02, 5.02, 7.01 lub 8.01 w 8-K/6-K
-- Kategorie: ryzyko prawne / regulacyjne
-
-## OPEN - Opendoor
-
-- Dokument: 8-K z 2026-11-27
-- Link: https://www.sec.gov/Archives/edgar/data/1801169/000114036126045877/ef20086554_8-k.htm
-- Werdykt filing: filing zdarzeniowy
-- Pilnosc: high
-- Skrot: 8-K: zdarzenie biezace, czesto pilne. ryzyka: at the market offering, ATM offering, competition.
-- Co sprawdzic: najpierw sprawdz: plynnosc, zadluzenie, rozwodnienie, guidance i czy spadek ceny wynika z pogorszenia biznesu
-- Wniosek systemu: Nie wchodzic teraz (high)
-- Akcja operacyjna: Najpierw wyjasnic czerwone flagi; bez tego setup jest odrzucony operacyjnie.
-- Dlaczego: wykryto zdarzenie wysokiego ryzyka; risk score 9; sekcje z dowodami: Przychody / popyt, Marze / rentownosc, Guidance / outlook
-- Czytaj najpierw: Management Discussion and Analysis / wyniki kwartalu; Liquidity and Capital Resources / gotowka i zadluzenie; Risk Factors / czerwone flagi; Guidance, outlook albo backlog; Offering / dilution / use of proceeds
-- Kategorie: emisja akcji / mozliwe rozwodnienie; wyniki / guidance / outlook; zmiany w zarzadzie; ryzyko prawne / regulacyjne
-- Fragmenty decyzyjne:
-  - Przychody / popyt: interest rates, inflation, actual or anticipated recession, home price fluctuations, and housing inventory), as well as the probability of such changes occurring, that may impact demand for the Company’s products and services, lower its profitability or reduc...
-  - Marze / rentownosc: n, home price fluctuations, and housing inventory), as well as the probability of such changes occurring, that may impact demand for the Company’s products and services, lower its profitability or reduce its access to future financings; actual or anticipated ...
-  - Guidance / outlook: g. These forward-looking statements generally are identified by the words “anticipate”, “believe”, “contemplate”, “continue”, “could”, “estimate”, “expect”, “forecast”, “future”, “guidance”, “intend”, “may”, “might”, “opportunity”, “outlook”, “plan”, “possibl...
-  - Emisja / rozwodnienie: November 27, 2026 in connection with the ATM Offering. Under the terms of the Sales Agreement, the Agent may sell the Common Stock by any method permitted by law deemed to be an “at the market offering” as defined in Rule 415 under the Securities Act of 1933,...
-  - Ryzyka czerwone: e Securities Act and Section 21E of the Securities Exchange Act of 1934, as amended (the “Exchange Act”), which are subject to the safe harbor provisions of the Private Securities Litigation Reform Act of 1995, as amended. All statements contained in this Cur...
-
-## DXCM - DexCom
+## WM - Waste Management
 
 - Dokument: 4 z 2026-11-27
-- Link: https://www.sec.gov/Archives/edgar/data/1093557/000109355726000211/xslF345X06/wk-form4_1795805632.xml
+- Link: https://www.sec.gov/Archives/edgar/data/823768/000122520826009176/xslF345X06/doc4.xml
 - Werdykt filing: sprzedaz insiderska do interpretacji
 - Pilnosc: medium
-- Skrot: Transakcje insiderow: TAK | SPRZEDAZ / REDUKCJA (NIE SHORT) | Malady Kyle (dyrektor) | 2026-11-24 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 1100 akcji po 81,72 USD | wartosc 89 892 USD | po transakcji 27 142 akcji
+- Skrot: Transakcje insiderow: TAK | SPRZEDAZ / REDUKCJA (NIE SHORT) | Desantis Christopher P. (SVP Operations - East) | 2026-11-25 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 2493 akcji po 249,00 USD | wartosc 620 757 USD | po transakcji 9504,17 akcji
 - Co sprawdzic: Insider sprzedal akcje na rynku. To redukcja ekspozycji, a nie potwierdzenie pozycji short.
 - Transakcja rynkowa: TAK
 - Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT)
-- Osoba: Malady Kyle (dyrektor)
-- Szczegoly: 2026-11-24 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 1100 akcji po 81,72 USD | wartosc 89 892 USD | po transakcji 27 142 akcji
+- Osoba: Desantis Christopher P. (SVP Operations - East)
+- Szczegoly: 2026-11-25 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 2493 akcji po 249,00 USD | wartosc 620 757 USD | po transakcji 9504,17 akcji
 - Plan 10b5-1: TAK
 - Interpretacja: Insider sprzedal akcje na rynku. To redukcja ekspozycji, a nie potwierdzenie pozycji short.
 - Wniosek systemu: Obserwowac sprzedaz (high)
 - Akcja operacyjna: Sprawdz, czy sprzedaz byla planowa (10b5-1), jaka czesc pozycji sprzedano i czy podobnie sprzedaja inni insiderzy.
-- Dlaczego: Transakcja rynkowa: TAK; Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT); Osoba: Malady Kyle (dyrektor); 2026-11-24 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 1100 akcji po 81,72 USD | wartosc 89 892 USD | po transakcji 27 142 akcji; Plan 10b5-1: TAK
+- Dlaczego: Transakcja rynkowa: TAK; Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT); Osoba: Desantis Christopher P. (SVP Operations - East); 2026-11-25 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 2493 akcji po 249,00 USD | wartosc 620 757 USD | po transakcji 9504,17 akcji; Plan 10b5-1: TAK
 - Czytaj najpierw: tabela transakcji w Form 4; przypisy i nature of ownership; plan 10b5-1 oraz udzial sprzedanej lub kupionej pozycji
 - Kategorie: transakcja rynkowa: SPRZEDAZ / REDUKCJA (NIE SHORT)
 - Fragmenty decyzyjne:
-  - Transakcje Form 4: 2026-11-24 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 1100 akcji po 81,72 USD | wartosc 89 892 USD | po transakcji 27 142 akcji
+  - Transakcje Form 4: 2026-11-25 | OPERACJA POZARYNKOWA | 2493 akcji po 110,81 USD | wartosc 276 249 USD | po transakcji 11 997,17 akcji
+
+## IOT - Samsara
+
+- Dokument: 4 z 2026-11-27
+- Link: https://www.sec.gov/Archives/edgar/data/1642896/000189511126000023/xslF345X06/form4-11282026_121114.xml
+- Werdykt filing: sprzedaz insiderska do interpretacji
+- Pilnosc: medium
+- Skrot: Transakcje insiderow: TAK | SPRZEDAZ / REDUKCJA (NIE SHORT) | Biswas Sanjit (CHIEF EXECUTIVE OFFICER, dyrektor, wlasciciel >=10%) | 2026-11-25 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 29 283 akcji po 36,74 USD | wartosc 1 075 890 USD | po transakcji 167 175 akcji
+- Co sprawdzic: Insider sprzedal akcje na rynku. To redukcja ekspozycji, a nie potwierdzenie pozycji short.
+- Transakcja rynkowa: TAK
+- Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT)
+- Osoba: Biswas Sanjit (CHIEF EXECUTIVE OFFICER, dyrektor, wlasciciel >=10%)
+- Szczegoly: 2026-11-25 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 29 283 akcji po 36,74 USD | wartosc 1 075 890 USD | po transakcji 167 175 akcji
+- Plan 10b5-1: TAK
+- Interpretacja: Insider sprzedal akcje na rynku. To redukcja ekspozycji, a nie potwierdzenie pozycji short.
+- Wniosek systemu: Obserwowac sprzedaz (high)
+- Akcja operacyjna: Sprawdz, czy sprzedaz byla planowa (10b5-1), jaka czesc pozycji sprzedano i czy podobnie sprzedaja inni insiderzy.
+- Dlaczego: Transakcja rynkowa: TAK; Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT); Osoba: Biswas Sanjit (CHIEF EXECUTIVE OFFICER, dyrektor, wlasciciel >=10%); 2026-11-25 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 29 283 akcji po 36,74 USD | wartosc 1 075 890 USD | po transakcji 167 175 akcji; Plan 10b5-1: TAK
+- Czytaj najpierw: tabela transakcji w Form 4; przypisy i nature of ownership; plan 10b5-1 oraz udzial sprzedanej lub kupionej pozycji
+- Kategorie: transakcja rynkowa: SPRZEDAZ / REDUKCJA (NIE SHORT)
+- Fragmenty decyzyjne:
+  - Transakcje Form 4: 2026-11-25 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 29 283 akcji po 36,74 USD | wartosc 1 075 890 USD | po transakcji 167 175 akcji
+
+## IOT - Samsara
+
+- Dokument: 4 z 2026-11-27
+- Link: https://www.sec.gov/Archives/edgar/data/1642896/000189510626000025/xslF345X06/form4-11282026_121101.xml
+- Werdykt filing: sprzedaz insiderska do interpretacji
+- Pilnosc: medium
+- Skrot: Transakcje insiderow: TAK | SPRZEDAZ / REDUKCJA (NIE SHORT) | Bicket John (SEE REMARKS, dyrektor, wlasciciel >=10%) | 2026-11-25 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 29 061 akcji po 36,74 USD | wartosc 1 067 716 USD | po transakcji 266 788 akcji
+- Co sprawdzic: Insider sprzedal akcje na rynku. To redukcja ekspozycji, a nie potwierdzenie pozycji short.
+- Transakcja rynkowa: TAK
+- Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT)
+- Osoba: Bicket John (SEE REMARKS, dyrektor, wlasciciel >=10%)
+- Szczegoly: 2026-11-25 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 29 061 akcji po 36,74 USD | wartosc 1 067 716 USD | po transakcji 266 788 akcji
+- Plan 10b5-1: TAK
+- Interpretacja: Insider sprzedal akcje na rynku. To redukcja ekspozycji, a nie potwierdzenie pozycji short.
+- Wniosek systemu: Obserwowac sprzedaz (high)
+- Akcja operacyjna: Sprawdz, czy sprzedaz byla planowa (10b5-1), jaka czesc pozycji sprzedano i czy podobnie sprzedaja inni insiderzy.
+- Dlaczego: Transakcja rynkowa: TAK; Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT); Osoba: Bicket John (SEE REMARKS, dyrektor, wlasciciel >=10%); 2026-11-25 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 29 061 akcji po 36,74 USD | wartosc 1 067 716 USD | po transakcji 266 788 akcji; Plan 10b5-1: TAK
+- Czytaj najpierw: tabela transakcji w Form 4; przypisy i nature of ownership; plan 10b5-1 oraz udzial sprzedanej lub kupionej pozycji
+- Kategorie: transakcja rynkowa: SPRZEDAZ / REDUKCJA (NIE SHORT)
+- Fragmenty decyzyjne:
+  - Transakcje Form 4: 2026-11-25 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 29 061 akcji po 36,74 USD | wartosc 1 067 716 USD | po transakcji 266 788 akcji
+
+## RKLB - Rocket Lab
+
+- Dokument: 4 z 2026-11-27
+- Link: https://www.sec.gov/Archives/edgar/data/1819994/000200101126000159/xslF345X06/edgardoc.xml
+- Werdykt filing: sprzedaz insiderska do interpretacji
+- Pilnosc: medium
+- Skrot: Transakcje insiderow: TAK | SPRZEDAZ / REDUKCJA (NIE SHORT) | Klein Frank (Chief Operations Officer) | 2026-11-25 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 12 300 akcji po 42,67 USD | wartosc 524 900 USD | po transakcji 869 047 akcji
+- Co sprawdzic: Insider sprzedal akcje na rynku. To redukcja ekspozycji, a nie potwierdzenie pozycji short.
+- Transakcja rynkowa: TAK
+- Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT)
+- Osoba: Klein Frank (Chief Operations Officer)
+- Szczegoly: 2026-11-25 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 12 300 akcji po 42,67 USD | wartosc 524 900 USD | po transakcji 869 047 akcji
+- Plan 10b5-1: TAK
+- Interpretacja: Insider sprzedal akcje na rynku. To redukcja ekspozycji, a nie potwierdzenie pozycji short.
+- Wniosek systemu: Obserwowac sprzedaz (high)
+- Akcja operacyjna: Sprawdz, czy sprzedaz byla planowa (10b5-1), jaka czesc pozycji sprzedano i czy podobnie sprzedaja inni insiderzy.
+- Dlaczego: Transakcja rynkowa: TAK; Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT); Osoba: Klein Frank (Chief Operations Officer); 2026-11-25 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 12 300 akcji po 42,67 USD | wartosc 524 900 USD | po transakcji 869 047 akcji; Plan 10b5-1: TAK
+- Czytaj najpierw: tabela transakcji w Form 4; przypisy i nature of ownership; plan 10b5-1 oraz udzial sprzedanej lub kupionej pozycji
+- Kategorie: transakcja rynkowa: SPRZEDAZ / REDUKCJA (NIE SHORT)
+- Fragmenty decyzyjne:
+  - Transakcje Form 4: 2026-11-25 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 12 300 akcji po 42,67 USD | wartosc 524 900 USD | po transakcji 869 047 akcji
+
+## RKLB - Rocket Lab
+
+- Dokument: 4 z 2026-11-27
+- Link: https://www.sec.gov/Archives/edgar/data/1819994/000200101126000158/xslF345X06/edgardoc.xml
+- Werdykt filing: sprzedaz insiderska do interpretacji
+- Pilnosc: medium
+- Skrot: Transakcje insiderow: TAK | SPRZEDAZ / REDUKCJA (NIE SHORT) | Kampani Arjun (SVP & General Counsel) | 2026-11-25 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 2200 akcji po 42,67 USD | wartosc 93 877 USD | po transakcji 241 184 akcji
+- Co sprawdzic: Insider sprzedal akcje na rynku. To redukcja ekspozycji, a nie potwierdzenie pozycji short.
+- Transakcja rynkowa: TAK
+- Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT)
+- Osoba: Kampani Arjun (SVP & General Counsel)
+- Szczegoly: 2026-11-25 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 2200 akcji po 42,67 USD | wartosc 93 877 USD | po transakcji 241 184 akcji
+- Plan 10b5-1: TAK
+- Interpretacja: Insider sprzedal akcje na rynku. To redukcja ekspozycji, a nie potwierdzenie pozycji short.
+- Wniosek systemu: Obserwowac sprzedaz (high)
+- Akcja operacyjna: Sprawdz, czy sprzedaz byla planowa (10b5-1), jaka czesc pozycji sprzedano i czy podobnie sprzedaja inni insiderzy.
+- Dlaczego: Transakcja rynkowa: TAK; Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT); Osoba: Kampani Arjun (SVP & General Counsel); 2026-11-25 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 2200 akcji po 42,67 USD | wartosc 93 877 USD | po transakcji 241 184 akcji; Plan 10b5-1: TAK
+- Czytaj najpierw: tabela transakcji w Form 4; przypisy i nature of ownership; plan 10b5-1 oraz udzial sprzedanej lub kupionej pozycji
+- Kategorie: transakcja rynkowa: SPRZEDAZ / REDUKCJA (NIE SHORT)
+- Fragmenty decyzyjne:
+  - Transakcje Form 4: 2026-11-25 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 2200 akcji po 42,67 USD | wartosc 93 877 USD | po transakcji 241 184 akcji
 
