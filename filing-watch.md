@@ -1,6 +1,6 @@
 # Filing Watch
 
-Aktualizacja: 2026-12-01T22:45:08.848Z
+Aktualizacja: 2026-12-02T21:40:08.668Z
 
 Lekki watcher SEC. To material researchowy, nie rekomendacja inwestycyjna.
 
@@ -8,63 +8,288 @@ Lekki watcher SEC. To material researchowy, nie rekomendacja inwestycyjna.
 - Nowe filingi: 40
 - Przeanalizowane dokumenty: 40
 
-## MRVL - Marvell Technology
+## TER - Teradyne
 
-- Dokument: 10-Q z 2026-12-01
-- Link: https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm
-- Werdykt filing: negatywny filing
+- Dokument: 4 z 2026-12-02
+- Link: https://www.sec.gov/Archives/edgar/data/97210/000090445426000646/xslF345X06/edgar.xml
+- Werdykt filing: sprzedaz insiderska do interpretacji
 - Pilnosc: medium
-- Skrot: 10-Q: raport kwartalny. ryzyka: impairment, restructuring, pricing pressure | pozytywy: gross margin increased, orders, share repurchase.
-- Co sprawdzic: najpierw sprawdz: plynnosc, zadluzenie, rozwodnienie, guidance i czy spadek ceny wynika z pogorszenia biznesu
-- Wniosek systemu: Nie wchodzic teraz (high)
-- Akcja operacyjna: Najpierw wyjasnic czerwone flagi; bez tego setup jest odrzucony operacyjnie.
-- Dlaczego: risk score 28; positive score 12; sekcje z dowodami: Przychody / popyt, Marze / rentownosc, Cash flow
-- Czytaj najpierw: Management Discussion and Analysis / wyniki kwartalu; Liquidity and Capital Resources / gotowka i zadluzenie; Risk Factors / czerwone flagi; Guidance, outlook albo backlog
-- Kategorie: wyniki / guidance / outlook; M&A / umowa strategiczna; zmiany w zarzadzie; ryzyko prawne / regulacyjne
+- Skrot: Transakcje insiderow: TAK | SPRZEDAZ / REDUKCJA (NIE SHORT) | Johnson Mercedes (dyrektor) | 2026-12-01 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 167 akcji po 241,40 USD | wartosc 40 314 USD | po transakcji 5864 akcji
+- Co sprawdzic: Insider sprzedal akcje na rynku. To redukcja ekspozycji, a nie potwierdzenie pozycji short.
+- Transakcja rynkowa: TAK
+- Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT)
+- Osoba: Johnson Mercedes (dyrektor)
+- Szczegoly: 2026-12-01 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 167 akcji po 241,40 USD | wartosc 40 314 USD | po transakcji 5864 akcji
+- Plan 10b5-1: TAK
+- Interpretacja: Insider sprzedal akcje na rynku. To redukcja ekspozycji, a nie potwierdzenie pozycji short.
+- Wniosek systemu: Obserwowac sprzedaz (high)
+- Akcja operacyjna: Sprawdz, czy sprzedaz byla planowa (10b5-1), jaka czesc pozycji sprzedano i czy podobnie sprzedaja inni insiderzy.
+- Dlaczego: Transakcja rynkowa: TAK; Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT); Osoba: Johnson Mercedes (dyrektor); 2026-12-01 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 167 akcji po 241,40 USD | wartosc 40 314 USD | po transakcji 5864 akcji; Plan 10b5-1: TAK
+- Czytaj najpierw: tabela transakcji w Form 4; przypisy i nature of ownership; plan 10b5-1 oraz udzial sprzedanej lub kupionej pozycji
+- Kategorie: transakcja rynkowa: SPRZEDAZ / REDUKCJA (NIE SHORT)
 - Fragmenty decyzyjne:
-  - Przychody / popyt: fficient advance node wafers from Taiwan Semiconductor Manufacturing Company Limited (“TSMC”) as well as to obtain other critical components from other suppliers, to meet customer demand and our forecasts; • risks related to changes in general macroeconomic c...
-  - Marze / rentownosc: ption “We are subject to order and shipment uncertainties. If we are unable to accurately predict customer demand, we may hold excess or obsolete inventory, which would reduce our gross margin. Conversely, we may have insufficient inventory or be unable to ob...
-  - Cash flow: statements 6 Table of Contents MARVELL TECHNOLOGY, INC. UNAUDITED CONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS (In millions) Nine Months Ended October 31, 2026 November 1, 2025 Cash flows from operating activities: Net income $ 1,035.6 $ 2,274.0 Adjustment...
-  - Bilans / plynnosc: tements MARVELL TECHNOLOGY, INC. UNAUDITED CONDENSED CONSOLIDATED BALANCE SHEETS (In millions, except par value per share) October 31, 2026 January 31, 2026 ASSETS Current assets: Cash and cash equivalents $ 3,922.0 $ 2,638.8 Accounts receivable, net 2,313.3 ...
-  - Guidance / outlook: Customers (Topic 606): Clarifications to Share-Based Consideration Payable to a Customer to reduce diversity in practice and improve the decision usefulness and operability of the guidance for share-based consideration payable to a customer in conjunction wit...
+  - Transakcje Form 4: 2026-12-01 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 167 akcji po 241,40 USD | wartosc 40 314 USD | po transakcji 5864 akcji
 
-## MRVL - Marvell Technology
+## ADI - Analog Devices
 
-- Dokument: 8-K z 2026-12-01
-- Link: https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630233d3_8k.htm
+- Dokument: 4 z 2026-12-02
+- Link: https://www.sec.gov/Archives/edgar/data/6281/000200911026000013/xslF345X06/wk-form4_1796247106.xml
+- Werdykt filing: sprzedaz insiderska do interpretacji
+- Pilnosc: medium
+- Skrot: Transakcje insiderow: TAK | SPRZEDAZ / REDUKCJA (NIE SHORT) | Puccio Richard C Jr (Chief Financial Officer) | 2026-12-01 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 1500 akcji po 358,62 USD | wartosc 537 930 USD | po transakcji 46 677,38 akcji
+- Co sprawdzic: Insider sprzedal akcje na rynku. To redukcja ekspozycji, a nie potwierdzenie pozycji short.
+- Transakcja rynkowa: TAK
+- Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT)
+- Osoba: Puccio Richard C Jr (Chief Financial Officer)
+- Szczegoly: 2026-12-01 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 1500 akcji po 358,62 USD | wartosc 537 930 USD | po transakcji 46 677,38 akcji
+- Plan 10b5-1: TAK
+- Interpretacja: Insider sprzedal akcje na rynku. To redukcja ekspozycji, a nie potwierdzenie pozycji short.
+- Wniosek systemu: Obserwowac sprzedaz (high)
+- Akcja operacyjna: Sprawdz, czy sprzedaz byla planowa (10b5-1), jaka czesc pozycji sprzedano i czy podobnie sprzedaja inni insiderzy.
+- Dlaczego: Transakcja rynkowa: TAK; Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT); Osoba: Puccio Richard C Jr (Chief Financial Officer); 2026-12-01 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 1500 akcji po 358,62 USD | wartosc 537 930 USD | po transakcji 46 677,38 akcji; Plan 10b5-1: TAK
+- Czytaj najpierw: tabela transakcji w Form 4; przypisy i nature of ownership; plan 10b5-1 oraz udzial sprzedanej lub kupionej pozycji
+- Kategorie: transakcja rynkowa: SPRZEDAZ / REDUKCJA (NIE SHORT)
+- Fragmenty decyzyjne:
+  - Transakcje Form 4: 2026-12-01 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 1500 akcji po 358,62 USD | wartosc 537 930 USD | po transakcji 46 677,38 akcji
+
+## GLW - Corning
+
+- Dokument: 8-K z 2026-12-02
+- Link: https://www.sec.gov/Archives/edgar/data/24741/000120677426000621/glw4723971-8k.htm
 - Werdykt filing: filing zdarzeniowy
 - Pilnosc: medium
-- Skrot: 8-K: zdarzenie biezace, czesto pilne. typ zdarzenia: zmiany w zarzadzie.
+- Skrot: 8-K: zdarzenie biezace, czesto pilne. ryzyka: departure of directors.
 - Co sprawdzic: sprawdz, co bylo powodem publikacji
 - Wniosek systemu: Wstrzymac sie (medium)
 - Akcja operacyjna: Nie podejmowac decyzji po samym alertcie; sprawdz konkretny katalizator i ryzyko ceny.
+- Dlaczego: risk score 1
 - Czytaj najpierw: Management Discussion and Analysis / wyniki kwartalu; Liquidity and Capital Resources / gotowka i zadluzenie; Risk Factors / czerwone flagi; Item 2.02, 5.02, 7.01 lub 8.01 w 8-K/6-K
 - Kategorie: zmiany w zarzadzie
 
-## NTAP - NetApp
+## CLS - Celestica
 
-- Dokument: 10-Q z 2026-12-01
-- Link: https://www.sec.gov/Archives/edgar/data/1002047/000119312526483827/ntap-20261030.htm
-- Werdykt filing: neutralny filing
-- Pilnosc: medium
-- Skrot: 10-Q: raport kwartalny. ryzyka: restructuring, decreased, litigation | pozytywy: backlog, orders, share repurchase.
-- Co sprawdzic: czytaj selektywnie
-- Wniosek systemu: Obserwowac (medium)
-- Akcja operacyjna: Nie ma wystarczajacego sygnalu do decyzji; zostaw w monitoringu.
-- Dlaczego: risk score 10; positive score 12; sekcje z dowodami: Przychody / popyt, Marze / rentownosc, Cash flow
-- Czytaj najpierw: Management Discussion and Analysis / wyniki kwartalu; Liquidity and Capital Resources / gotowka i zadluzenie; Risk Factors / czerwone flagi; Guidance, outlook albo backlog
-- Kategorie: wyniki / guidance / outlook; M&A / umowa strategiczna; zmiany w zarzadzie; ryzyko prawne / regulacyjne
+- Dokument: 4 z 2026-12-02
+- Link: https://www.sec.gov/Archives/edgar/data/1030894/000119312526485319/xslF345X06/ownership.xml
+- Werdykt filing: operacja pozarynkowa
+- Pilnosc: low
+- Skrot: Transakcje insiderow: NIE | BRAK TRANSAKCJI RYNKOWEJ | Dorwart Steven Gregg (President) | 2026-12-01 | OPERACJA POZARYNKOWA | 2215 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 2215 akcji
+- Co sprawdzic: Form 4 nie pokazuje kupna ani sprzedazy na otwartym rynku.
+- Transakcja rynkowa: NIE
+- Kierunek: BRAK TRANSAKCJI RYNKOWEJ
+- Osoba: Dorwart Steven Gregg (President)
+- Szczegoly: 2026-12-01 | OPERACJA POZARYNKOWA | 2215 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 2215 akcji
+- Plan 10b5-1: NIE
+- Interpretacja: Form 4 nie pokazuje kupna ani sprzedazy na otwartym rynku.
+- Wniosek systemu: Obserwowac (high)
+- Akcja operacyjna: Brak transakcji rynkowej; nie traktuj grantu, podatku, darowizny ani wykonania opcji jak kupna lub shorta.
+- Dlaczego: Transakcja rynkowa: NIE; Kierunek: BRAK TRANSAKCJI RYNKOWEJ; Osoba: Dorwart Steven Gregg (President); 2026-12-01 | OPERACJA POZARYNKOWA | 2215 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 2215 akcji; Plan 10b5-1: NIE
+- Czytaj najpierw: tabela transakcji w Form 4; przypisy i nature of ownership; plan 10b5-1 oraz udzial sprzedanej lub kupionej pozycji
+- Kategorie: operacja pozarynkowa: wykonanie lub konwersja instrumentu
 - Fragmenty decyzyjne:
-  - Przychody / popyt: ontinue to increase, in the near term. Additionally, the tight supply environment for specific products, which is anticipated to persist, could pose challenges in meeting customer demand for those products. To address these challenges, we have implemented sev...
-  - Marze / rentownosc: o impact our operations during the second quarter and first six months of fiscal 2027. We have experienced increased costs for memory and other components, which have affected our gross margins, and we expect costs will remain elevated, or continue to increas...
-  - Cash flow: sed consolidated financial statements. 5 NETAPP, INC. C ONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS (In millions) (Unaudited) Six Months Ended October 30, 2026 October 24, 2025 Cash flows from operating activities: Net income $ 828 $ 538 Adjustments to rec...
-  - Bilans / plynnosc: ncial Statements (Unaudited) NETAPP, INC. C ONDENSED CONSOLIDATED BALANCE SHEETS (In millions, except par value) (Unaudited) October 30, 2026 April 24, 2026 ASSETS Current assets: Cash and cash equivalents $ 1,855 $ 2,070 Short-term investments 1,541 1,514 Ac...
-  - Guidance / outlook: 6, Intangibles—Goodwill and Other—Internal-Use Software (Subtopic 350-40): Targeted Improvements to the Accounting for Internal-Use Software. The ASU simplifies the capitalization guidance by removing all references to prescriptive and sequential software dev...
+  - Transakcje Form 4: 2026-12-01 | OPERACJA POZARYNKOWA | 2215 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 2215 akcji
 
-## NTAP - NetApp
+## CLS - Celestica
 
-- Dokument: 8-K z 2026-12-01
-- Link: https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/ntap-20261201.htm
+- Dokument: 4 z 2026-12-02
+- Link: https://www.sec.gov/Archives/edgar/data/1030894/000119312526485316/xslF345X06/ownership.xml
+- Werdykt filing: operacja pozarynkowa
+- Pilnosc: low
+- Skrot: Transakcje insiderow: NIE | BRAK TRANSAKCJI RYNKOWEJ | Cooper Todd C (President) | 2026-12-01 | OPERACJA POZARYNKOWA | 6645 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 79 897 akcji
+- Co sprawdzic: Form 4 nie pokazuje kupna ani sprzedazy na otwartym rynku.
+- Transakcja rynkowa: NIE
+- Kierunek: BRAK TRANSAKCJI RYNKOWEJ
+- Osoba: Cooper Todd C (President)
+- Szczegoly: 2026-12-01 | OPERACJA POZARYNKOWA | 6645 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 79 897 akcji
+- Plan 10b5-1: NIE
+- Interpretacja: Form 4 nie pokazuje kupna ani sprzedazy na otwartym rynku.
+- Wniosek systemu: Obserwowac (high)
+- Akcja operacyjna: Brak transakcji rynkowej; nie traktuj grantu, podatku, darowizny ani wykonania opcji jak kupna lub shorta.
+- Dlaczego: Transakcja rynkowa: NIE; Kierunek: BRAK TRANSAKCJI RYNKOWEJ; Osoba: Cooper Todd C (President); 2026-12-01 | OPERACJA POZARYNKOWA | 6645 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 79 897 akcji; Plan 10b5-1: NIE
+- Czytaj najpierw: tabela transakcji w Form 4; przypisy i nature of ownership; plan 10b5-1 oraz udzial sprzedanej lub kupionej pozycji
+- Kategorie: operacja pozarynkowa: wykonanie lub konwersja instrumentu
+- Fragmenty decyzyjne:
+  - Transakcje Form 4: 2026-12-01 | OPERACJA POZARYNKOWA | 6645 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 79 897 akcji
+
+## CLS - Celestica
+
+- Dokument: 4 z 2026-12-02
+- Link: https://www.sec.gov/Archives/edgar/data/1030894/000119312526485313/xslF345X06/ownership.xml
+- Werdykt filing: operacja pozarynkowa
+- Pilnosc: low
+- Skrot: Transakcje insiderow: NIE | BRAK TRANSAKCJI RYNKOWEJ | Etienvre Yann L (Chief Operations Officer) | 2026-12-01 | OPERACJA POZARYNKOWA | 6829 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 6829 akcji
+- Co sprawdzic: Form 4 nie pokazuje kupna ani sprzedazy na otwartym rynku.
+- Transakcja rynkowa: NIE
+- Kierunek: BRAK TRANSAKCJI RYNKOWEJ
+- Osoba: Etienvre Yann L (Chief Operations Officer)
+- Szczegoly: 2026-12-01 | OPERACJA POZARYNKOWA | 6829 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 6829 akcji
+- Plan 10b5-1: NIE
+- Interpretacja: Form 4 nie pokazuje kupna ani sprzedazy na otwartym rynku.
+- Wniosek systemu: Obserwowac (high)
+- Akcja operacyjna: Brak transakcji rynkowej; nie traktuj grantu, podatku, darowizny ani wykonania opcji jak kupna lub shorta.
+- Dlaczego: Transakcja rynkowa: NIE; Kierunek: BRAK TRANSAKCJI RYNKOWEJ; Osoba: Etienvre Yann L (Chief Operations Officer); 2026-12-01 | OPERACJA POZARYNKOWA | 6829 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 6829 akcji; Plan 10b5-1: NIE
+- Czytaj najpierw: tabela transakcji w Form 4; przypisy i nature of ownership; plan 10b5-1 oraz udzial sprzedanej lub kupionej pozycji
+- Kategorie: operacja pozarynkowa: wykonanie lub konwersja instrumentu
+- Fragmenty decyzyjne:
+  - Transakcje Form 4: 2026-12-01 | OPERACJA POZARYNKOWA | 6829 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 6829 akcji
+
+## CLS - Celestica
+
+- Dokument: 4 z 2026-12-02
+- Link: https://www.sec.gov/Archives/edgar/data/1030894/000119312526485309/xslF345X06/ownership.xml
+- Werdykt filing: operacja pozarynkowa
+- Pilnosc: low
+- Skrot: Transakcje insiderow: NIE | BRAK TRANSAKCJI RYNKOWEJ | Chawla Mandeep (President) | 2026-12-01 | OPERACJA POZARYNKOWA | 7383 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 72 827 akcji
+- Co sprawdzic: Form 4 nie pokazuje kupna ani sprzedazy na otwartym rynku.
+- Transakcja rynkowa: NIE
+- Kierunek: BRAK TRANSAKCJI RYNKOWEJ
+- Osoba: Chawla Mandeep (President)
+- Szczegoly: 2026-12-01 | OPERACJA POZARYNKOWA | 7383 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 72 827 akcji
+- Plan 10b5-1: NIE
+- Interpretacja: Form 4 nie pokazuje kupna ani sprzedazy na otwartym rynku.
+- Wniosek systemu: Obserwowac (high)
+- Akcja operacyjna: Brak transakcji rynkowej; nie traktuj grantu, podatku, darowizny ani wykonania opcji jak kupna lub shorta.
+- Dlaczego: Transakcja rynkowa: NIE; Kierunek: BRAK TRANSAKCJI RYNKOWEJ; Osoba: Chawla Mandeep (President); 2026-12-01 | OPERACJA POZARYNKOWA | 7383 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 72 827 akcji; Plan 10b5-1: NIE
+- Czytaj najpierw: tabela transakcji w Form 4; przypisy i nature of ownership; plan 10b5-1 oraz udzial sprzedanej lub kupionej pozycji
+- Kategorie: operacja pozarynkowa: wykonanie lub konwersja instrumentu
+- Fragmenty decyzyjne:
+  - Transakcje Form 4: 2026-12-01 | OPERACJA POZARYNKOWA | 7383 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 72 827 akcji
+
+## CLS - Celestica
+
+- Dokument: 4 z 2026-12-02
+- Link: https://www.sec.gov/Archives/edgar/data/1030894/000119312526485302/xslF345X06/ownership.xml
+- Werdykt filing: operacja pozarynkowa
+- Pilnosc: low
+- Skrot: Transakcje insiderow: NIE | BRAK TRANSAKCJI RYNKOWEJ | Mionis Robert (Chief Executive Officer, dyrektor) | 2026-12-01 | OPERACJA POZARYNKOWA | 33 684 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 110 778 akcji
+- Co sprawdzic: Form 4 nie pokazuje kupna ani sprzedazy na otwartym rynku.
+- Transakcja rynkowa: NIE
+- Kierunek: BRAK TRANSAKCJI RYNKOWEJ
+- Osoba: Mionis Robert (Chief Executive Officer, dyrektor)
+- Szczegoly: 2026-12-01 | OPERACJA POZARYNKOWA | 33 684 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 110 778 akcji
+- Plan 10b5-1: NIE
+- Interpretacja: Form 4 nie pokazuje kupna ani sprzedazy na otwartym rynku.
+- Wniosek systemu: Obserwowac (high)
+- Akcja operacyjna: Brak transakcji rynkowej; nie traktuj grantu, podatku, darowizny ani wykonania opcji jak kupna lub shorta.
+- Dlaczego: Transakcja rynkowa: NIE; Kierunek: BRAK TRANSAKCJI RYNKOWEJ; Osoba: Mionis Robert (Chief Executive Officer, dyrektor); 2026-12-01 | OPERACJA POZARYNKOWA | 33 684 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 110 778 akcji; Plan 10b5-1: NIE
+- Czytaj najpierw: tabela transakcji w Form 4; przypisy i nature of ownership; plan 10b5-1 oraz udzial sprzedanej lub kupionej pozycji
+- Kategorie: operacja pozarynkowa: wykonanie lub konwersja instrumentu
+- Fragmenty decyzyjne:
+  - Transakcje Form 4: 2026-12-01 | OPERACJA POZARYNKOWA | 33 684 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 110 778 akcji
+
+## CLS - Celestica
+
+- Dokument: 4 z 2026-12-02
+- Link: https://www.sec.gov/Archives/edgar/data/1030894/000119312526485296/xslF345X06/ownership.xml
+- Werdykt filing: operacja pozarynkowa
+- Pilnosc: low
+- Skrot: Transakcje insiderow: NIE | BRAK TRANSAKCJI RYNKOWEJ | Wong Leila (Chief Human Resources Officer) | 2026-12-01 | OPERACJA POZARYNKOWA | 3230 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 17 634 akcji
+- Co sprawdzic: Form 4 nie pokazuje kupna ani sprzedazy na otwartym rynku.
+- Transakcja rynkowa: NIE
+- Kierunek: BRAK TRANSAKCJI RYNKOWEJ
+- Osoba: Wong Leila (Chief Human Resources Officer)
+- Szczegoly: 2026-12-01 | OPERACJA POZARYNKOWA | 3230 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 17 634 akcji
+- Plan 10b5-1: NIE
+- Interpretacja: Form 4 nie pokazuje kupna ani sprzedazy na otwartym rynku.
+- Wniosek systemu: Obserwowac (high)
+- Akcja operacyjna: Brak transakcji rynkowej; nie traktuj grantu, podatku, darowizny ani wykonania opcji jak kupna lub shorta.
+- Dlaczego: Transakcja rynkowa: NIE; Kierunek: BRAK TRANSAKCJI RYNKOWEJ; Osoba: Wong Leila (Chief Human Resources Officer); 2026-12-01 | OPERACJA POZARYNKOWA | 3230 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 17 634 akcji; Plan 10b5-1: NIE
+- Czytaj najpierw: tabela transakcji w Form 4; przypisy i nature of ownership; plan 10b5-1 oraz udzial sprzedanej lub kupionej pozycji
+- Kategorie: operacja pozarynkowa: wykonanie lub konwersja instrumentu
+- Fragmenty decyzyjne:
+  - Transakcje Form 4: 2026-12-01 | OPERACJA POZARYNKOWA | 3230 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 17 634 akcji
+
+## CLS - Celestica
+
+- Dokument: 4 z 2026-12-02
+- Link: https://www.sec.gov/Archives/edgar/data/1030894/000119312526485282/xslF345X06/ownership.xml
+- Werdykt filing: operacja pozarynkowa
+- Pilnosc: low
+- Skrot: Transakcje insiderow: NIE | BRAK TRANSAKCJI RYNKOWEJ | Parker Douglas Michael (Chief Legal Officer) | 2026-12-01 | OPERACJA POZARYNKOWA | 3449 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 3449 akcji
+- Co sprawdzic: Form 4 nie pokazuje kupna ani sprzedazy na otwartym rynku.
+- Transakcja rynkowa: NIE
+- Kierunek: BRAK TRANSAKCJI RYNKOWEJ
+- Osoba: Parker Douglas Michael (Chief Legal Officer)
+- Szczegoly: 2026-12-01 | OPERACJA POZARYNKOWA | 3449 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 3449 akcji
+- Plan 10b5-1: NIE
+- Interpretacja: Form 4 nie pokazuje kupna ani sprzedazy na otwartym rynku.
+- Wniosek systemu: Obserwowac (high)
+- Akcja operacyjna: Brak transakcji rynkowej; nie traktuj grantu, podatku, darowizny ani wykonania opcji jak kupna lub shorta.
+- Dlaczego: Transakcja rynkowa: NIE; Kierunek: BRAK TRANSAKCJI RYNKOWEJ; Osoba: Parker Douglas Michael (Chief Legal Officer); 2026-12-01 | OPERACJA POZARYNKOWA | 3449 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 3449 akcji; Plan 10b5-1: NIE
+- Czytaj najpierw: tabela transakcji w Form 4; przypisy i nature of ownership; plan 10b5-1 oraz udzial sprzedanej lub kupionej pozycji
+- Kategorie: operacja pozarynkowa: wykonanie lub konwersja instrumentu
+- Fragmenty decyzyjne:
+  - Transakcje Form 4: 2026-12-01 | OPERACJA POZARYNKOWA | 3449 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 3449 akcji
+
+## CLS - Celestica
+
+- Dokument: 4 z 2026-12-02
+- Link: https://www.sec.gov/Archives/edgar/data/1030894/000119312526485275/xslF345X06/ownership.xml
+- Werdykt filing: operacja pozarynkowa
+- Pilnosc: low
+- Skrot: Transakcje insiderow: NIE | BRAK TRANSAKCJI RYNKOWEJ | Ankenmann Todd (Chief Financial Officer) | 2026-12-01 | OPERACJA POZARYNKOWA | 1477 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 1477 akcji
+- Co sprawdzic: Form 4 nie pokazuje kupna ani sprzedazy na otwartym rynku.
+- Transakcja rynkowa: NIE
+- Kierunek: BRAK TRANSAKCJI RYNKOWEJ
+- Osoba: Ankenmann Todd (Chief Financial Officer)
+- Szczegoly: 2026-12-01 | OPERACJA POZARYNKOWA | 1477 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 1477 akcji
+- Plan 10b5-1: NIE
+- Interpretacja: Form 4 nie pokazuje kupna ani sprzedazy na otwartym rynku.
+- Wniosek systemu: Obserwowac (high)
+- Akcja operacyjna: Brak transakcji rynkowej; nie traktuj grantu, podatku, darowizny ani wykonania opcji jak kupna lub shorta.
+- Dlaczego: Transakcja rynkowa: NIE; Kierunek: BRAK TRANSAKCJI RYNKOWEJ; Osoba: Ankenmann Todd (Chief Financial Officer); 2026-12-01 | OPERACJA POZARYNKOWA | 1477 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 1477 akcji; Plan 10b5-1: NIE
+- Czytaj najpierw: tabela transakcji w Form 4; przypisy i nature of ownership; plan 10b5-1 oraz udzial sprzedanej lub kupionej pozycji
+- Kategorie: operacja pozarynkowa: wykonanie lub konwersja instrumentu
+- Fragmenty decyzyjne:
+  - Transakcje Form 4: 2026-12-01 | OPERACJA POZARYNKOWA | 1477 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 1477 akcji
+
+## OKLO - Oklo
+
+- Dokument: 4 z 2026-12-02
+- Link: https://www.sec.gov/Archives/edgar/data/1849056/000202178626000025/xslF345X06/wk-form4_1796246491.xml
+- Werdykt filing: sprzedaz insiderska do interpretacji
+- Pilnosc: medium
+- Skrot: Transakcje insiderow: TAK | SPRZEDAZ / REDUKCJA (NIE SHORT) | Cochran Caroline (Co-Founder, COO, dyrektor, wlasciciel >=10%) | 2026-12-01 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 14 500 akcji po 22,56 USD | wartosc 327 059 USD | po transakcji 303 539 akcji
+- Co sprawdzic: Insider sprzedal akcje na rynku. To redukcja ekspozycji, a nie potwierdzenie pozycji short.
+- Transakcja rynkowa: TAK
+- Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT)
+- Osoba: Cochran Caroline (Co-Founder, COO, dyrektor, wlasciciel >=10%)
+- Szczegoly: 2026-12-01 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 14 500 akcji po 22,56 USD | wartosc 327 059 USD | po transakcji 303 539 akcji
+- Plan 10b5-1: TAK
+- Interpretacja: Insider sprzedal akcje na rynku. To redukcja ekspozycji, a nie potwierdzenie pozycji short.
+- Wniosek systemu: Obserwowac sprzedaz (high)
+- Akcja operacyjna: Sprawdz, czy sprzedaz byla planowa (10b5-1), jaka czesc pozycji sprzedano i czy podobnie sprzedaja inni insiderzy.
+- Dlaczego: Transakcja rynkowa: TAK; Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT); Osoba: Cochran Caroline (Co-Founder, COO, dyrektor, wlasciciel >=10%); 2026-12-01 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 14 500 akcji po 22,56 USD | wartosc 327 059 USD | po transakcji 303 539 akcji; Plan 10b5-1: TAK
+- Czytaj najpierw: tabela transakcji w Form 4; przypisy i nature of ownership; plan 10b5-1 oraz udzial sprzedanej lub kupionej pozycji
+- Kategorie: transakcja rynkowa: SPRZEDAZ / REDUKCJA (NIE SHORT)
+- Fragmenty decyzyjne:
+  - Transakcje Form 4: 2026-12-01 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 14 500 akcji po 22,56 USD | wartosc 327 059 USD | po transakcji 303 539 akcji
+
+## OKLO - Oklo
+
+- Dokument: 4 z 2026-12-02
+- Link: https://www.sec.gov/Archives/edgar/data/1849056/000202143326000025/xslF345X06/wk-form4_1796246417.xml
+- Werdykt filing: sprzedaz insiderska do interpretacji
+- Pilnosc: medium
+- Skrot: Transakcje insiderow: TAK | SPRZEDAZ / REDUKCJA (NIE SHORT) | Dewitte Jacob (Co-Founder, CEO, dyrektor, wlasciciel >=10%) | 2026-12-01 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 14 500 akcji po 22,56 USD | wartosc 327 059 USD | po transakcji 337 033 akcji
+- Co sprawdzic: Insider sprzedal akcje na rynku. To redukcja ekspozycji, a nie potwierdzenie pozycji short.
+- Transakcja rynkowa: TAK
+- Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT)
+- Osoba: Dewitte Jacob (Co-Founder, CEO, dyrektor, wlasciciel >=10%)
+- Szczegoly: 2026-12-01 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 14 500 akcji po 22,56 USD | wartosc 327 059 USD | po transakcji 337 033 akcji
+- Plan 10b5-1: TAK
+- Interpretacja: Insider sprzedal akcje na rynku. To redukcja ekspozycji, a nie potwierdzenie pozycji short.
+- Wniosek systemu: Obserwowac sprzedaz (high)
+- Akcja operacyjna: Sprawdz, czy sprzedaz byla planowa (10b5-1), jaka czesc pozycji sprzedano i czy podobnie sprzedaja inni insiderzy.
+- Dlaczego: Transakcja rynkowa: TAK; Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT); Osoba: Dewitte Jacob (Co-Founder, CEO, dyrektor, wlasciciel >=10%); 2026-12-01 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 14 500 akcji po 22,56 USD | wartosc 327 059 USD | po transakcji 337 033 akcji; Plan 10b5-1: TAK
+- Czytaj najpierw: tabela transakcji w Form 4; przypisy i nature of ownership; plan 10b5-1 oraz udzial sprzedanej lub kupionej pozycji
+- Kategorie: transakcja rynkowa: SPRZEDAZ / REDUKCJA (NIE SHORT)
+- Fragmenty decyzyjne:
+  - Transakcje Form 4: 2026-12-01 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 14 500 akcji po 22,56 USD | wartosc 327 059 USD | po transakcji 337 033 akcji
+
+## NEE - NextEra Energy
+
+- Dokument: 8-K z 2026-12-02
+- Link: https://www.sec.gov/Archives/edgar/data/753308/000075330826000090/nee-20261202.htm
 - Werdykt filing: filing zdarzeniowy
 - Pilnosc: low
 - Skrot: 8-K: zdarzenie biezace, czesto pilne. brak mocnych slow-kluczy w automatycznym skanie.
@@ -74,433 +299,143 @@ Lekki watcher SEC. To material researchowy, nie rekomendacja inwestycyjna.
 - Czytaj najpierw: Management Discussion and Analysis / wyniki kwartalu; Liquidity and Capital Resources / gotowka i zadluzenie; Risk Factors / czerwone flagi; Item 2.02, 5.02, 7.01 lub 8.01 w 8-K/6-K
 - Kategorie: -
 
-## FLNC - Fluence Energy
+## SO - Southern Company
 
-- Dokument: 4 z 2026-12-01
-- Link: https://www.sec.gov/Archives/edgar/data/1868941/000110465926133458/xslF345X06/tm2631040-1_4seq1.xml
-- Werdykt filing: pozytywny sygnal insiderski
-- Pilnosc: medium
-- Skrot: Transakcje insiderow: TAK | KUPNO / LONG | Bulls Herman E (dyrektor) | 2026-11-30 | KUPNO / LONG | 25 000 akcji po 5,27 USD | wartosc 131 750 USD | po transakcji 194 550 akcji
-- Co sprawdzic: Insider kupil akcje na otwartym rynku. To sygnal LONG, nie automatyczna rekomendacja wejscia.
-- Transakcja rynkowa: TAK
-- Kierunek: KUPNO / LONG
-- Osoba: Bulls Herman E (dyrektor)
-- Szczegoly: 2026-11-30 | KUPNO / LONG | 25 000 akcji po 5,27 USD | wartosc 131 750 USD | po transakcji 194 550 akcji
-- Plan 10b5-1: NIE
-- Interpretacja: Insider kupil akcje na otwartym rynku. To sygnal LONG, nie automatyczna rekomendacja wejscia.
-- Wniosek systemu: Kandydat po kontroli (high)
-- Akcja operacyjna: Zakup na rynku wspiera teze, ale sam nie wystarcza. Sprawdz wycene, wyniki, zadluzenie i wielkosc zakupu wzgledem pozycji insidera.
-- Dlaczego: Transakcja rynkowa: TAK; Kierunek: KUPNO / LONG; Osoba: Bulls Herman E (dyrektor); 2026-11-30 | KUPNO / LONG | 25 000 akcji po 5,27 USD | wartosc 131 750 USD | po transakcji 194 550 akcji; Plan 10b5-1: NIE
-- Czytaj najpierw: tabela transakcji w Form 4; przypisy i nature of ownership; plan 10b5-1 oraz udzial sprzedanej lub kupionej pozycji
-- Kategorie: transakcja rynkowa: KUPNO / LONG
-- Fragmenty decyzyjne:
-  - Transakcje Form 4: 2026-11-30 | KUPNO / LONG | 25 000 akcji po 5,27 USD | wartosc 131 750 USD | po transakcji 194 550 akcji
-
-## SHLS - Shoals Technologies
-
-- Dokument: 8-K z 2026-12-01
-- Link: https://www.sec.gov/Archives/edgar/data/1831651/000183165126000127/shls-20261130.htm
-- Werdykt filing: filing zdarzeniowy
-- Pilnosc: medium
-- Skrot: 8-K: zdarzenie biezace, czesto pilne. ryzyka: litigation.
-- Co sprawdzic: sprawdz, co bylo powodem publikacji
-- Wniosek systemu: Wstrzymac sie (medium)
-- Akcja operacyjna: Nie podejmowac decyzji po samym alertcie; sprawdz konkretny katalizator i ryzyko ceny.
-- Dlaczego: risk score 4; sekcje z dowodami: Ryzyka czerwone
-- Czytaj najpierw: Management Discussion and Analysis / wyniki kwartalu; Liquidity and Capital Resources / gotowka i zadluzenie; Risk Factors / czerwone flagi; Item 2.02, 5.02, 7.01 lub 8.01 w 8-K/6-K
-- Kategorie: ryzyko prawne / regulacyjne
-- Fragmenty decyzyjne:
-  - Ryzyka czerwone: extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 8.01. Other Events. Litigation Update On November 30, 2026, Shoals Technologies Group, Inc. (the “Co...
-
-## PLUG - Plug Power
-
-- Dokument: 4 z 2026-12-01
-- Link: https://www.sec.gov/Archives/edgar/data/1093691/000110465926133110/xslF345X06/tm2630989-1_4seq1.xml
-- Werdykt filing: pozytywny sygnal insiderski
-- Pilnosc: medium
-- Skrot: Transakcje insiderow: TAK | KUPNO / LONG | Crespo Jose Luis (CEO & President) | 2026-11-30 | KUPNO / LONG | 100 000 akcji po 1,09 USD | wartosc 108 500 USD | po transakcji 407 332 akcji
-- Co sprawdzic: Insider kupil akcje na otwartym rynku. To sygnal LONG, nie automatyczna rekomendacja wejscia.
-- Transakcja rynkowa: TAK
-- Kierunek: KUPNO / LONG
-- Osoba: Crespo Jose Luis (CEO & President)
-- Szczegoly: 2026-11-30 | KUPNO / LONG | 100 000 akcji po 1,09 USD | wartosc 108 500 USD | po transakcji 407 332 akcji
-- Plan 10b5-1: NIE
-- Interpretacja: Insider kupil akcje na otwartym rynku. To sygnal LONG, nie automatyczna rekomendacja wejscia.
-- Wniosek systemu: Kandydat po kontroli (high)
-- Akcja operacyjna: Zakup na rynku wspiera teze, ale sam nie wystarcza. Sprawdz wycene, wyniki, zadluzenie i wielkosc zakupu wzgledem pozycji insidera.
-- Dlaczego: Transakcja rynkowa: TAK; Kierunek: KUPNO / LONG; Osoba: Crespo Jose Luis (CEO & President); 2026-11-30 | KUPNO / LONG | 100 000 akcji po 1,09 USD | wartosc 108 500 USD | po transakcji 407 332 akcji; Plan 10b5-1: NIE
-- Czytaj najpierw: tabela transakcji w Form 4; przypisy i nature of ownership; plan 10b5-1 oraz udzial sprzedanej lub kupionej pozycji
-- Kategorie: transakcja rynkowa: KUPNO / LONG
-- Fragmenty decyzyjne:
-  - Transakcje Form 4: 2026-11-30 | KUPNO / LONG | 100 000 akcji po 1,09 USD | wartosc 108 500 USD | po transakcji 407 332 akcji
-
-## SGML - Sigma Lithium
-
-- Dokument: 6-K z 2026-12-01
-- Link: https://www.sec.gov/Archives/edgar/data/1848309/000129281426005432/sgml20261201_6k.htm
-- Werdykt filing: filing zdarzeniowy
-- Pilnosc: medium
-- Skrot: 6-K: raport biezacy emitenta zagranicznego. typ zdarzenia: zmiany w zarzadzie.
-- Co sprawdzic: sprawdz, co bylo powodem publikacji
-- Wniosek systemu: Wstrzymac sie (medium)
-- Akcja operacyjna: Nie podejmowac decyzji po samym alertcie; sprawdz konkretny katalizator i ryzyko ceny.
-- Czytaj najpierw: Management Discussion and Analysis / wyniki kwartalu; Liquidity and Capital Resources / gotowka i zadluzenie; Risk Factors / czerwone flagi; Item 2.02, 5.02, 7.01 lub 8.01 w 8-K/6-K
-- Kategorie: zmiany w zarzadzie
-
-## BWXT - BWX Technologies
-
-- Dokument: 4 z 2026-12-01
-- Link: https://www.sec.gov/Archives/edgar/data/1486957/000112329226001574/xslF345X06/form4.xml
-- Werdykt filing: operacja pozarynkowa
-- Pilnosc: low
-- Skrot: Transakcje insiderow: NIE | BRAK TRANSAKCJI RYNKOWEJ | Smith Toby W. (SVP and General Counsel) | 2026-12-01 | OPERACJA POZARYNKOWA | 267 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 267 akcji
-- Co sprawdzic: Form 4 nie pokazuje kupna ani sprzedazy na otwartym rynku.
-- Transakcja rynkowa: NIE
-- Kierunek: BRAK TRANSAKCJI RYNKOWEJ
-- Osoba: Smith Toby W. (SVP and General Counsel)
-- Szczegoly: 2026-12-01 | OPERACJA POZARYNKOWA | 267 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 267 akcji
-- Plan 10b5-1: NIE
-- Interpretacja: Form 4 nie pokazuje kupna ani sprzedazy na otwartym rynku.
-- Wniosek systemu: Obserwowac (high)
-- Akcja operacyjna: Brak transakcji rynkowej; nie traktuj grantu, podatku, darowizny ani wykonania opcji jak kupna lub shorta.
-- Dlaczego: Transakcja rynkowa: NIE; Kierunek: BRAK TRANSAKCJI RYNKOWEJ; Osoba: Smith Toby W. (SVP and General Counsel); 2026-12-01 | OPERACJA POZARYNKOWA | 267 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 267 akcji; Plan 10b5-1: NIE
-- Czytaj najpierw: tabela transakcji w Form 4; przypisy i nature of ownership; plan 10b5-1 oraz udzial sprzedanej lub kupionej pozycji
-- Kategorie: operacja pozarynkowa: wykonanie lub konwersja instrumentu
-- Fragmenty decyzyjne:
-  - Transakcje Form 4: 2026-12-01 | OPERACJA POZARYNKOWA | 267 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 267 akcji
-
-## OKLO - Oklo
-
-- Dokument: 4 z 2026-12-01
-- Link: https://www.sec.gov/Archives/edgar/data/1849056/000216405926000004/xslF345X06/wk-form4_1796160667.xml
+- Dokument: 4 z 2026-12-02
+- Link: https://www.sec.gov/Archives/edgar/data/92122/000119312526485050/xslF345X06/ownership.xml
 - Werdykt filing: sprzedaz insiderska do interpretacji
 - Pilnosc: medium
-- Skrot: Transakcje insiderow: TAK | SPRZEDAZ / REDUKCJA (NIE SHORT) | Petit De Mange Edward (VP of Recycling) | 2026-11-30 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 305 akcji po 21,01 USD | wartosc 6409 USD | po transakcji 62 258 akcji
+- Skrot: Transakcje insiderow: TAK | SPRZEDAZ / REDUKCJA (NIE SHORT) | Kim Matthew M. (Comptroller) | 2026-12-01 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 100 akcji po 94,54 USD | wartosc 9454 USD | po transakcji 4688 akcji
 - Co sprawdzic: Insider sprzedal akcje na rynku. To redukcja ekspozycji, a nie potwierdzenie pozycji short.
 - Transakcja rynkowa: TAK
 - Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT)
-- Osoba: Petit De Mange Edward (VP of Recycling)
-- Szczegoly: 2026-11-30 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 305 akcji po 21,01 USD | wartosc 6409 USD | po transakcji 62 258 akcji
-- Plan 10b5-1: NIE
-- Interpretacja: Insider sprzedal akcje na rynku. To redukcja ekspozycji, a nie potwierdzenie pozycji short.
-- Wniosek systemu: Obserwowac sprzedaz (high)
-- Akcja operacyjna: Sprawdz, czy sprzedaz byla planowa (10b5-1), jaka czesc pozycji sprzedano i czy podobnie sprzedaja inni insiderzy.
-- Dlaczego: Transakcja rynkowa: TAK; Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT); Osoba: Petit De Mange Edward (VP of Recycling); 2026-11-30 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 305 akcji po 21,01 USD | wartosc 6409 USD | po transakcji 62 258 akcji; Plan 10b5-1: NIE
-- Czytaj najpierw: tabela transakcji w Form 4; przypisy i nature of ownership; plan 10b5-1 oraz udzial sprzedanej lub kupionej pozycji
-- Kategorie: transakcja rynkowa: SPRZEDAZ / REDUKCJA (NIE SHORT)
-- Fragmenty decyzyjne:
-  - Transakcje Form 4: 2026-11-30 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 305 akcji po 21,01 USD | wartosc 6409 USD | po transakcji 62 258 akcji
-
-## OKLO - Oklo
-
-- Dokument: 4 z 2026-12-01
-- Link: https://www.sec.gov/Archives/edgar/data/1849056/000214682826000016/xslF345X06/wk-form4_1796160612.xml
-- Werdykt filing: sprzedaz insiderska do interpretacji
-- Pilnosc: medium
-- Skrot: Transakcje insiderow: TAK | SPRZEDAZ / REDUKCJA (NIE SHORT) | Hanson John (Chief of Staff) | 2026-11-30 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 362 akcji po 21,01 USD | wartosc 7607 USD | po transakcji 362 041 akcji
-- Co sprawdzic: Insider sprzedal akcje na rynku. To redukcja ekspozycji, a nie potwierdzenie pozycji short.
-- Transakcja rynkowa: TAK
-- Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT)
-- Osoba: Hanson John (Chief of Staff)
-- Szczegoly: 2026-11-30 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 362 akcji po 21,01 USD | wartosc 7607 USD | po transakcji 362 041 akcji
-- Plan 10b5-1: NIE
-- Interpretacja: Insider sprzedal akcje na rynku. To redukcja ekspozycji, a nie potwierdzenie pozycji short.
-- Wniosek systemu: Obserwowac sprzedaz (high)
-- Akcja operacyjna: Sprawdz, czy sprzedaz byla planowa (10b5-1), jaka czesc pozycji sprzedano i czy podobnie sprzedaja inni insiderzy.
-- Dlaczego: Transakcja rynkowa: TAK; Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT); Osoba: Hanson John (Chief of Staff); 2026-11-30 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 362 akcji po 21,01 USD | wartosc 7607 USD | po transakcji 362 041 akcji; Plan 10b5-1: NIE
-- Czytaj najpierw: tabela transakcji w Form 4; przypisy i nature of ownership; plan 10b5-1 oraz udzial sprzedanej lub kupionej pozycji
-- Kategorie: transakcja rynkowa: SPRZEDAZ / REDUKCJA (NIE SHORT)
-- Fragmenty decyzyjne:
-  - Transakcje Form 4: 2026-11-30 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 362 akcji po 21,01 USD | wartosc 7607 USD | po transakcji 362 041 akcji
-
-## OKLO - Oklo
-
-- Dokument: 4 z 2026-12-01
-- Link: https://www.sec.gov/Archives/edgar/data/1849056/000208071726000017/xslF345X06/wk-form4_1796160550.xml
-- Werdykt filing: sprzedaz insiderska do interpretacji
-- Pilnosc: medium
-- Skrot: Transakcje insiderow: TAK | SPRZEDAZ / REDUKCJA (NIE SHORT) | Goodwin William Carroll Murphy (Chief Strategy Officer) | 2026-11-30 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 387 akcji po 21,01 USD | wartosc 8132 USD | po transakcji 56 454 akcji
-- Co sprawdzic: Insider sprzedal akcje na rynku. To redukcja ekspozycji, a nie potwierdzenie pozycji short.
-- Transakcja rynkowa: TAK
-- Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT)
-- Osoba: Goodwin William Carroll Murphy (Chief Strategy Officer)
-- Szczegoly: 2026-11-30 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 387 akcji po 21,01 USD | wartosc 8132 USD | po transakcji 56 454 akcji
-- Plan 10b5-1: NIE
-- Interpretacja: Insider sprzedal akcje na rynku. To redukcja ekspozycji, a nie potwierdzenie pozycji short.
-- Wniosek systemu: Obserwowac sprzedaz (high)
-- Akcja operacyjna: Sprawdz, czy sprzedaz byla planowa (10b5-1), jaka czesc pozycji sprzedano i czy podobnie sprzedaja inni insiderzy.
-- Dlaczego: Transakcja rynkowa: TAK; Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT); Osoba: Goodwin William Carroll Murphy (Chief Strategy Officer); 2026-11-30 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 387 akcji po 21,01 USD | wartosc 8132 USD | po transakcji 56 454 akcji; Plan 10b5-1: NIE
-- Czytaj najpierw: tabela transakcji w Form 4; przypisy i nature of ownership; plan 10b5-1 oraz udzial sprzedanej lub kupionej pozycji
-- Kategorie: transakcja rynkowa: SPRZEDAZ / REDUKCJA (NIE SHORT)
-- Fragmenty decyzyjne:
-  - Transakcje Form 4: 2026-11-30 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 387 akcji po 21,01 USD | wartosc 8132 USD | po transakcji 56 454 akcji
-
-## OKLO - Oklo
-
-- Dokument: 4 z 2026-12-01
-- Link: https://www.sec.gov/Archives/edgar/data/1849056/000216335426000006/xslF345X06/wk-form4_1796160499.xml
-- Werdykt filing: sprzedaz insiderska do interpretacji
-- Pilnosc: medium
-- Skrot: Transakcje insiderow: TAK | SPRZEDAZ / REDUKCJA (NIE SHORT) | Webster Ryan (VP of Fuel Fabrication) | 2026-11-30 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 146 akcji po 21,01 USD | wartosc 3068 USD | po transakcji 221 akcji
-- Co sprawdzic: Insider sprzedal akcje na rynku. To redukcja ekspozycji, a nie potwierdzenie pozycji short.
-- Transakcja rynkowa: TAK
-- Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT)
-- Osoba: Webster Ryan (VP of Fuel Fabrication)
-- Szczegoly: 2026-11-30 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 146 akcji po 21,01 USD | wartosc 3068 USD | po transakcji 221 akcji
-- Plan 10b5-1: NIE
-- Interpretacja: Insider sprzedal akcje na rynku. To redukcja ekspozycji, a nie potwierdzenie pozycji short.
-- Wniosek systemu: Obserwowac sprzedaz (high)
-- Akcja operacyjna: Sprawdz, czy sprzedaz byla planowa (10b5-1), jaka czesc pozycji sprzedano i czy podobnie sprzedaja inni insiderzy.
-- Dlaczego: Transakcja rynkowa: TAK; Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT); Osoba: Webster Ryan (VP of Fuel Fabrication); 2026-11-30 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 146 akcji po 21,01 USD | wartosc 3068 USD | po transakcji 221 akcji; Plan 10b5-1: NIE
-- Czytaj najpierw: tabela transakcji w Form 4; przypisy i nature of ownership; plan 10b5-1 oraz udzial sprzedanej lub kupionej pozycji
-- Kategorie: transakcja rynkowa: SPRZEDAZ / REDUKCJA (NIE SHORT)
-- Fragmenty decyzyjne:
-  - Transakcje Form 4: 2026-11-30 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 146 akcji po 21,01 USD | wartosc 3068 USD | po transakcji 221 akcji
-
-## OKLO - Oklo
-
-- Dokument: 4 z 2026-12-01
-- Link: https://www.sec.gov/Archives/edgar/data/1849056/000214768026000022/xslF345X06/wk-form4_1796160461.xml
-- Werdykt filing: sprzedaz insiderska do interpretacji
-- Pilnosc: medium
-- Skrot: Transakcje insiderow: TAK | SPRZEDAZ / REDUKCJA (NIE SHORT) | Renner Alexandra (Chief Product Officer) | 2026-11-30 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 2172 akcji po 21,01 USD | wartosc 45 642 USD | po transakcji 598 450 akcji
-- Co sprawdzic: Insider sprzedal akcje na rynku. To redukcja ekspozycji, a nie potwierdzenie pozycji short.
-- Transakcja rynkowa: TAK
-- Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT)
-- Osoba: Renner Alexandra (Chief Product Officer)
-- Szczegoly: 2026-11-30 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 2172 akcji po 21,01 USD | wartosc 45 642 USD | po transakcji 598 450 akcji
-- Plan 10b5-1: NIE
-- Interpretacja: Insider sprzedal akcje na rynku. To redukcja ekspozycji, a nie potwierdzenie pozycji short.
-- Wniosek systemu: Obserwowac sprzedaz (high)
-- Akcja operacyjna: Sprawdz, czy sprzedaz byla planowa (10b5-1), jaka czesc pozycji sprzedano i czy podobnie sprzedaja inni insiderzy.
-- Dlaczego: Transakcja rynkowa: TAK; Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT); Osoba: Renner Alexandra (Chief Product Officer); 2026-11-30 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 2172 akcji po 21,01 USD | wartosc 45 642 USD | po transakcji 598 450 akcji; Plan 10b5-1: NIE
-- Czytaj najpierw: tabela transakcji w Form 4; przypisy i nature of ownership; plan 10b5-1 oraz udzial sprzedanej lub kupionej pozycji
-- Kategorie: transakcja rynkowa: SPRZEDAZ / REDUKCJA (NIE SHORT)
-- Fragmenty decyzyjne:
-  - Transakcje Form 4: 2026-11-30 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 2172 akcji po 21,01 USD | wartosc 45 642 USD | po transakcji 598 450 akcji
-
-## KMI - Kinder Morgan
-
-- Dokument: 4 z 2026-12-01
-- Link: https://www.sec.gov/Archives/edgar/data/1506307/000150630726000147/xslF345X06/wk-form4_1796164482.xml
-- Werdykt filing: operacja pozarynkowa
-- Pilnosc: low
-- Skrot: Transakcje insiderow: NIE | BRAK TRANSAKCJI RYNKOWEJ | Chronis Amy W (dyrektor) | 2026-11-30 | OPERACJA POZARYNKOWA | 219 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 219 akcji
-- Co sprawdzic: Form 4 nie pokazuje kupna ani sprzedazy na otwartym rynku.
-- Transakcja rynkowa: NIE
-- Kierunek: BRAK TRANSAKCJI RYNKOWEJ
-- Osoba: Chronis Amy W (dyrektor)
-- Szczegoly: 2026-11-30 | OPERACJA POZARYNKOWA | 219 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 219 akcji
-- Plan 10b5-1: NIE
-- Interpretacja: Form 4 nie pokazuje kupna ani sprzedazy na otwartym rynku.
-- Wniosek systemu: Obserwowac (high)
-- Akcja operacyjna: Brak transakcji rynkowej; nie traktuj grantu, podatku, darowizny ani wykonania opcji jak kupna lub shorta.
-- Dlaczego: Transakcja rynkowa: NIE; Kierunek: BRAK TRANSAKCJI RYNKOWEJ; Osoba: Chronis Amy W (dyrektor); 2026-11-30 | OPERACJA POZARYNKOWA | 219 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 219 akcji; Plan 10b5-1: NIE
-- Czytaj najpierw: tabela transakcji w Form 4; przypisy i nature of ownership; plan 10b5-1 oraz udzial sprzedanej lub kupionej pozycji
-- Kategorie: operacja pozarynkowa: nabycie lub zbycie testamentowe
-- Fragmenty decyzyjne:
-  - Transakcje Form 4: 2026-11-30 | OPERACJA POZARYNKOWA | 219 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 219 akcji
-
-## MTZ - MasTec
-
-- Dokument: 8-K z 2026-12-01
-- Link: https://www.sec.gov/Archives/edgar/data/15615/000119312526483788/d504280d8k.htm
-- Werdykt filing: filing zdarzeniowy
-- Pilnosc: medium
-- Skrot: 8-K: zdarzenie biezace, czesto pilne. ryzyka: termination, material definitive agreement.
-- Co sprawdzic: sprawdz, co bylo powodem publikacji
-- Wniosek systemu: Wstrzymac sie (medium)
-- Akcja operacyjna: Nie podejmowac decyzji po samym alertcie; sprawdz konkretny katalizator i ryzyko ceny.
-- Dlaczego: risk score 2; sekcje z dowodami: Bilans / plynnosc
-- Czytaj najpierw: Management Discussion and Analysis / wyniki kwartalu; Liquidity and Capital Resources / gotowka i zadluzenie; Risk Factors / czerwone flagi; Item 2.02, 5.02, 7.01 lub 8.01 w 8-K/6-K
-- Kategorie: M&A / umowa strategiczna
-- Fragmenty decyzyjne:
-  - Bilans / plynnosc: maining net proceeds thereafter for general corporate purposes, which may include the repayment of existing indebtedness, including borrowings under the Company’s senior unsecured credit facility. The Underwriting Agreement contains customary representations,...
-
-## ROK - Rockwell Automation
-
-- Dokument: 4 z 2026-12-01
-- Link: https://www.sec.gov/Archives/edgar/data/1024478/000108853426000002/xslF345X06/wk-form4_1796164324.xml
-- Werdykt filing: operacja pozarynkowa
-- Pilnosc: low
-- Skrot: Transakcje insiderow: NIE | BRAK TRANSAKCJI RYNKOWEJ | Payne Lisa A (dyrektor) | 2026-11-30 | OPERACJA POZARYNKOWA | 1506 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 5543 akcji
-- Co sprawdzic: Form 4 nie pokazuje kupna ani sprzedazy na otwartym rynku.
-- Transakcja rynkowa: NIE
-- Kierunek: BRAK TRANSAKCJI RYNKOWEJ
-- Osoba: Payne Lisa A (dyrektor)
-- Szczegoly: 2026-11-30 | OPERACJA POZARYNKOWA | 1506 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 5543 akcji
-- Plan 10b5-1: NIE
-- Interpretacja: Form 4 nie pokazuje kupna ani sprzedazy na otwartym rynku.
-- Wniosek systemu: Obserwowac (high)
-- Akcja operacyjna: Brak transakcji rynkowej; nie traktuj grantu, podatku, darowizny ani wykonania opcji jak kupna lub shorta.
-- Dlaczego: Transakcja rynkowa: NIE; Kierunek: BRAK TRANSAKCJI RYNKOWEJ; Osoba: Payne Lisa A (dyrektor); 2026-11-30 | OPERACJA POZARYNKOWA | 1506 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 5543 akcji; Plan 10b5-1: NIE
-- Czytaj najpierw: tabela transakcji w Form 4; przypisy i nature of ownership; plan 10b5-1 oraz udzial sprzedanej lub kupionej pozycji
-- Kategorie: operacja pozarynkowa: darowizna
-- Fragmenty decyzyjne:
-  - Transakcje Form 4: 2026-11-30 | OPERACJA POZARYNKOWA | 1506 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 5543 akcji
-
-## ROK - Rockwell Automation
-
-- Dokument: 4 z 2026-12-01
-- Link: https://www.sec.gov/Archives/edgar/data/1024478/000186221126000006/xslF345X06/wk-form4_1796164236.xml
-- Werdykt filing: sprzedaz insiderska do interpretacji
-- Pilnosc: medium
-- Skrot: Transakcje insiderow: TAK | SPRZEDAZ / REDUKCJA (NIE SHORT) | Perducat Cyril (SVP, Chief Technology Officer) | 2026-11-30 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 619 akcji po 399,08 USD | wartosc 247 031 USD | po transakcji 7841 akcji
-- Co sprawdzic: Insider sprzedal akcje na rynku. To redukcja ekspozycji, a nie potwierdzenie pozycji short.
-- Transakcja rynkowa: TAK
-- Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT)
-- Osoba: Perducat Cyril (SVP, Chief Technology Officer)
-- Szczegoly: 2026-11-30 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 619 akcji po 399,08 USD | wartosc 247 031 USD | po transakcji 7841 akcji
+- Osoba: Kim Matthew M. (Comptroller)
+- Szczegoly: 2026-12-01 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 100 akcji po 94,54 USD | wartosc 9454 USD | po transakcji 4688 akcji
 - Plan 10b5-1: TAK
 - Interpretacja: Insider sprzedal akcje na rynku. To redukcja ekspozycji, a nie potwierdzenie pozycji short.
 - Wniosek systemu: Obserwowac sprzedaz (high)
 - Akcja operacyjna: Sprawdz, czy sprzedaz byla planowa (10b5-1), jaka czesc pozycji sprzedano i czy podobnie sprzedaja inni insiderzy.
-- Dlaczego: Transakcja rynkowa: TAK; Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT); Osoba: Perducat Cyril (SVP, Chief Technology Officer); 2026-11-30 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 619 akcji po 399,08 USD | wartosc 247 031 USD | po transakcji 7841 akcji; Plan 10b5-1: TAK
+- Dlaczego: Transakcja rynkowa: TAK; Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT); Osoba: Kim Matthew M. (Comptroller); 2026-12-01 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 100 akcji po 94,54 USD | wartosc 9454 USD | po transakcji 4688 akcji; Plan 10b5-1: TAK
 - Czytaj najpierw: tabela transakcji w Form 4; przypisy i nature of ownership; plan 10b5-1 oraz udzial sprzedanej lub kupionej pozycji
 - Kategorie: transakcja rynkowa: SPRZEDAZ / REDUKCJA (NIE SHORT)
 - Fragmenty decyzyjne:
-  - Transakcje Form 4: 2026-11-30 | OPERACJA POZARYNKOWA | 2219 akcji po 259,81 USD | wartosc 576 518 USD | po transakcji 8460 akcji
+  - Transakcje Form 4: 2026-12-01 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 100 akcji po 94,54 USD | wartosc 9454 USD | po transakcji 4688 akcji
 
-## ROK - Rockwell Automation
+## PEG - Public Service Enterprise
 
-- Dokument: 8-K z 2026-12-01
-- Link: https://www.sec.gov/Archives/edgar/data/1024478/000119312526483761/d593427d8k.htm
-- Werdykt filing: filing zdarzeniowy
-- Pilnosc: medium
-- Skrot: 8-K: zdarzenie biezace, czesto pilne. ryzyka: termination, material definitive agreement | pozytywy: share repurchase.
-- Co sprawdzic: sprawdz, co bylo powodem publikacji
-- Wniosek systemu: Wstrzymac sie (medium)
-- Akcja operacyjna: Nie podejmowac decyzji po samym alertcie; sprawdz konkretny katalizator i ryzyko ceny.
-- Dlaczego: risk score 3; positive score 1; sekcje z dowodami: Cash flow, Bilans / plynnosc
-- Czytaj najpierw: Management Discussion and Analysis / wyniki kwartalu; Liquidity and Capital Resources / gotowka i zadluzenie; Risk Factors / czerwone flagi; Item 2.02, 5.02, 7.01 lub 8.01 w 8-K/6-K
-- Kategorie: M&A / umowa strategiczna
-- Fragmenty decyzyjne:
-  - Cash flow: y the Issuer, are approximately €492.4 million. The Issuer intends to use the net proceeds it received from the Offering for general corporate purposes, including working capital, capital expenditures, payment of dividends, share repurchases, acquisitions and...
-  - Bilans / plynnosc: the Offering for general corporate purposes, including working capital, capital expenditures, payment of dividends, share repurchases, acquisitions and the refinancing of existing debt. Net proceeds may be temporarily invested before use. The Notes were offer...
-
-## CLH - Clean Harbors
-
-- Dokument: 4 z 2026-12-01
-- Link: https://www.sec.gov/Archives/edgar/data/822818/000161130326000005/xslF345X06/form4-12012026_041241.xml
+- Dokument: 4 z 2026-12-02
+- Link: https://www.sec.gov/Archives/edgar/data/788784/000122520826009276/xslF345X06/doc4.xml
 - Werdykt filing: sprzedaz insiderska do interpretacji
 - Pilnosc: medium
-- Skrot: Transakcje insiderow: TAK | SPRZEDAZ / REDUKCJA (NIE SHORT) | Welch John R. (dyrektor) | 2026-11-30 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 450 akcji po 296,24 USD | wartosc 133 308 USD | po transakcji 10 439 akcji
+- Skrot: Transakcje insiderow: TAK | SPRZEDAZ / REDUKCJA (NIE SHORT) | Larossa Ralph A (Chair, President and CEO, dyrektor) | 2026-12-01 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 2083 akcji po 75,03 USD | wartosc 156 297 USD | po transakcji 274 403,96 akcji
 - Co sprawdzic: Insider sprzedal akcje na rynku. To redukcja ekspozycji, a nie potwierdzenie pozycji short.
 - Transakcja rynkowa: TAK
 - Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT)
-- Osoba: Welch John R. (dyrektor)
-- Szczegoly: 2026-11-30 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 450 akcji po 296,24 USD | wartosc 133 308 USD | po transakcji 10 439 akcji
+- Osoba: Larossa Ralph A (Chair, President and CEO, dyrektor)
+- Szczegoly: 2026-12-01 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 2083 akcji po 75,03 USD | wartosc 156 297 USD | po transakcji 274 403,96 akcji
+- Plan 10b5-1: TAK
+- Interpretacja: Insider sprzedal akcje na rynku. To redukcja ekspozycji, a nie potwierdzenie pozycji short.
+- Wniosek systemu: Obserwowac sprzedaz (high)
+- Akcja operacyjna: Sprawdz, czy sprzedaz byla planowa (10b5-1), jaka czesc pozycji sprzedano i czy podobnie sprzedaja inni insiderzy.
+- Dlaczego: Transakcja rynkowa: TAK; Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT); Osoba: Larossa Ralph A (Chair, President and CEO, dyrektor); 2026-12-01 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 2083 akcji po 75,03 USD | wartosc 156 297 USD | po transakcji 274 403,96 akcji; Plan 10b5-1: TAK
+- Czytaj najpierw: tabela transakcji w Form 4; przypisy i nature of ownership; plan 10b5-1 oraz udzial sprzedanej lub kupionej pozycji
+- Kategorie: transakcja rynkowa: SPRZEDAZ / REDUKCJA (NIE SHORT)
+- Fragmenty decyzyjne:
+  - Transakcje Form 4: 2026-12-01 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 2083 akcji po 75,03 USD | wartosc 156 297 USD | po transakcji 274 403,96 akcji
+
+## TLN - Talen Energy
+
+- Dokument: 4 z 2026-12-02
+- Link: https://www.sec.gov/Archives/edgar/data/1622536/000162828026076746/xslF345X06/wk-form4_1796245986.xml
+- Werdykt filing: sprzedaz insiderska do interpretacji
+- Pilnosc: medium
+- Skrot: Transakcje insiderow: TAK | SPRZEDAZ / REDUKCJA (NIE SHORT) | Lebsack Dale E Jr. (Chief Asset Dev. Officer) | 2026-12-01 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 2874 akcji po 379,44 USD | wartosc 1 090 511 USD | po transakcji 47 990 akcji
+- Co sprawdzic: Insider sprzedal akcje na rynku. To redukcja ekspozycji, a nie potwierdzenie pozycji short.
+- Transakcja rynkowa: TAK
+- Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT)
+- Osoba: Lebsack Dale E Jr. (Chief Asset Dev. Officer)
+- Szczegoly: 2026-12-01 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 2874 akcji po 379,44 USD | wartosc 1 090 511 USD | po transakcji 47 990 akcji
 - Plan 10b5-1: NIE
 - Interpretacja: Insider sprzedal akcje na rynku. To redukcja ekspozycji, a nie potwierdzenie pozycji short.
 - Wniosek systemu: Obserwowac sprzedaz (high)
 - Akcja operacyjna: Sprawdz, czy sprzedaz byla planowa (10b5-1), jaka czesc pozycji sprzedano i czy podobnie sprzedaja inni insiderzy.
-- Dlaczego: Transakcja rynkowa: TAK; Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT); Osoba: Welch John R. (dyrektor); 2026-11-30 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 450 akcji po 296,24 USD | wartosc 133 308 USD | po transakcji 10 439 akcji; Plan 10b5-1: NIE
+- Dlaczego: Transakcja rynkowa: TAK; Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT); Osoba: Lebsack Dale E Jr. (Chief Asset Dev. Officer); 2026-12-01 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 2874 akcji po 379,44 USD | wartosc 1 090 511 USD | po transakcji 47 990 akcji; Plan 10b5-1: NIE
 - Czytaj najpierw: tabela transakcji w Form 4; przypisy i nature of ownership; plan 10b5-1 oraz udzial sprzedanej lub kupionej pozycji
 - Kategorie: transakcja rynkowa: SPRZEDAZ / REDUKCJA (NIE SHORT)
 - Fragmenty decyzyjne:
-  - Transakcje Form 4: 2026-11-30 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 450 akcji po 296,24 USD | wartosc 133 308 USD | po transakcji 10 439 akcji
+  - Transakcje Form 4: 2026-12-01 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 2874 akcji po 379,44 USD | wartosc 1 090 511 USD | po transakcji 47 990 akcji
 
-## FCX - Freeport-McMoRan
+## TLN - Talen Energy
 
-- Dokument: 4 z 2026-12-01
-- Link: https://www.sec.gov/Archives/edgar/data/831259/000121465926014967/xslF345X06/marketforms-74456.xml
-- Werdykt filing: operacja pozarynkowa
-- Pilnosc: low
-- Skrot: Transakcje insiderow: NIE | BRAK TRANSAKCJI RYNKOWEJ | Adkerson Richard C (Chairman of the Board, dyrektor) | 2026-11-27 | OPERACJA POZARYNKOWA | 2253 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 1 659 901 akcji
-- Co sprawdzic: Form 4 nie pokazuje kupna ani sprzedazy na otwartym rynku.
-- Transakcja rynkowa: NIE
-- Kierunek: BRAK TRANSAKCJI RYNKOWEJ
-- Osoba: Adkerson Richard C (Chairman of the Board, dyrektor)
-- Szczegoly: 2026-11-27 | OPERACJA POZARYNKOWA | 2253 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 1 659 901 akcji
-- Plan 10b5-1: NIE
-- Interpretacja: Form 4 nie pokazuje kupna ani sprzedazy na otwartym rynku.
-- Wniosek systemu: Obserwowac (high)
-- Akcja operacyjna: Brak transakcji rynkowej; nie traktuj grantu, podatku, darowizny ani wykonania opcji jak kupna lub shorta.
-- Dlaczego: Transakcja rynkowa: NIE; Kierunek: BRAK TRANSAKCJI RYNKOWEJ; Osoba: Adkerson Richard C (Chairman of the Board, dyrektor); 2026-11-27 | OPERACJA POZARYNKOWA | 2253 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 1 659 901 akcji; Plan 10b5-1: NIE
-- Czytaj najpierw: tabela transakcji w Form 4; przypisy i nature of ownership; plan 10b5-1 oraz udzial sprzedanej lub kupionej pozycji
-- Kategorie: operacja pozarynkowa: darowizna
-- Fragmenty decyzyjne:
-  - Transakcje Form 4: 2026-11-27 | OPERACJA POZARYNKOWA | 2253 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 1 659 901 akcji
-
-## RIO - Rio Tinto
-
-- Dokument: 6-K z 2026-12-01
-- Link: https://www.sec.gov/Archives/edgar/data/863064/000086306426000045/form6k2026nov.htm
-- Werdykt filing: filing zdarzeniowy
-- Pilnosc: low
-- Skrot: 6-K: raport biezacy emitenta zagranicznego. brak mocnych slow-kluczy w automatycznym skanie.
-- Co sprawdzic: sprawdz, co bylo powodem publikacji
-- Wniosek systemu: Wstrzymac sie (medium)
-- Akcja operacyjna: Nie podejmowac decyzji po samym alertcie; sprawdz konkretny katalizator i ryzyko ceny.
-- Czytaj najpierw: Management Discussion and Analysis / wyniki kwartalu; Liquidity and Capital Resources / gotowka i zadluzenie; Risk Factors / czerwone flagi; Item 2.02, 5.02, 7.01 lub 8.01 w 8-K/6-K
-- Kategorie: -
-
-## VALE - Vale
-
-- Dokument: 6-K z 2026-12-01
-- Link: https://www.sec.gov/Archives/edgar/data/917851/000129281426005434/vale20261201_6k1.htm
-- Werdykt filing: filing zdarzeniowy
-- Pilnosc: low
-- Skrot: 6-K: raport biezacy emitenta zagranicznego. brak mocnych slow-kluczy w automatycznym skanie.
-- Co sprawdzic: sprawdz, co bylo powodem publikacji
-- Wniosek systemu: Wstrzymac sie (medium)
-- Akcja operacyjna: Nie podejmowac decyzji po samym alertcie; sprawdz konkretny katalizator i ryzyko ceny.
-- Czytaj najpierw: Management Discussion and Analysis / wyniki kwartalu; Liquidity and Capital Resources / gotowka i zadluzenie; Risk Factors / czerwone flagi; Item 2.02, 5.02, 7.01 lub 8.01 w 8-K/6-K
-- Kategorie: -
-
-## VALE - Vale
-
-- Dokument: 6-K z 2026-12-01
-- Link: https://www.sec.gov/Archives/edgar/data/917851/000129281426005426/vale20261201_6k.htm
-- Werdykt filing: filing zdarzeniowy
-- Pilnosc: low
-- Skrot: 6-K: raport biezacy emitenta zagranicznego. ryzyka: competition.
-- Co sprawdzic: sprawdz, co bylo powodem publikacji
-- Wniosek systemu: Wstrzymac sie (medium)
-- Akcja operacyjna: Nie podejmowac decyzji po samym alertcie; sprawdz konkretny katalizator i ryzyko ceny.
-- Dlaczego: risk score 1; sekcje z dowodami: Guidance / outlook
-- Czytaj najpierw: Management Discussion and Analysis / wyniki kwartalu; Liquidity and Capital Resources / gotowka i zadluzenie; Risk Factors / czerwone flagi; Guidance, outlook albo backlog; Item 2.02, 5.02, 7.01 lub 8.01 w 8-K/6-K
-- Kategorie: -
-- Fragmenty decyzyjne:
-  - Guidance / outlook: nature, and (e) the high degree of global competition in the markets in which Vale operates. To obtain further information on factors that may lead to results different from those forecast by Vale, please consult the reports filed with the Brazilian Securitie...
-
-## PAAS - Pan American Silver
-
-- Dokument: 6-K z 2026-12-01
-- Link: https://www.sec.gov/Archives/edgar/data/771992/000077199226000082/form6knr2026-11x30panameri.htm
-- Werdykt filing: filing zdarzeniowy
-- Pilnosc: low
-- Skrot: 6-K: raport biezacy emitenta zagranicznego. brak mocnych slow-kluczy w automatycznym skanie.
-- Co sprawdzic: sprawdz, co bylo powodem publikacji
-- Wniosek systemu: Wstrzymac sie (medium)
-- Akcja operacyjna: Nie podejmowac decyzji po samym alertcie; sprawdz konkretny katalizator i ryzyko ceny.
-- Czytaj najpierw: Management Discussion and Analysis / wyniki kwartalu; Liquidity and Capital Resources / gotowka i zadluzenie; Risk Factors / czerwone flagi; Item 2.02, 5.02, 7.01 lub 8.01 w 8-K/6-K
-- Kategorie: -
-
-## MDB - MongoDB
-
-- Dokument: 10-Q z 2026-12-01
-- Link: https://www.sec.gov/Archives/edgar/data/1441816/000162828026076464/mdb-20261031.htm
-- Werdykt filing: neutralny filing
+- Dokument: 4 z 2026-12-02
+- Link: https://www.sec.gov/Archives/edgar/data/1622536/000162828026076744/xslF345X06/wk-form4_1796245949.xml
+- Werdykt filing: sprzedaz insiderska do interpretacji
 - Pilnosc: medium
-- Skrot: 10-Q: raport kwartalny. ryzyka: material weakness, impairment, restructuring | pozytywy: revenue increased, gross margin increased, orders.
-- Co sprawdzic: czytaj selektywnie
+- Skrot: Transakcje insiderow: TAK | SPRZEDAZ / REDUKCJA (NIE SHORT) | Wright Andrew M (Chief Administrative Officer) | 2026-12-01 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 1365 akcji po 375,25 USD | wartosc 512 216 USD | po transakcji 68 717 akcji
+- Co sprawdzic: Insider sprzedal akcje na rynku. To redukcja ekspozycji, a nie potwierdzenie pozycji short.
+- Transakcja rynkowa: TAK
+- Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT)
+- Osoba: Wright Andrew M (Chief Administrative Officer)
+- Szczegoly: 2026-12-01 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 1365 akcji po 375,25 USD | wartosc 512 216 USD | po transakcji 68 717 akcji
+- Plan 10b5-1: TAK
+- Interpretacja: Insider sprzedal akcje na rynku. To redukcja ekspozycji, a nie potwierdzenie pozycji short.
+- Wniosek systemu: Obserwowac sprzedaz (high)
+- Akcja operacyjna: Sprawdz, czy sprzedaz byla planowa (10b5-1), jaka czesc pozycji sprzedano i czy podobnie sprzedaja inni insiderzy.
+- Dlaczego: Transakcja rynkowa: TAK; Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT); Osoba: Wright Andrew M (Chief Administrative Officer); 2026-12-01 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 1365 akcji po 375,25 USD | wartosc 512 216 USD | po transakcji 68 717 akcji; Plan 10b5-1: TAK
+- Czytaj najpierw: tabela transakcji w Form 4; przypisy i nature of ownership; plan 10b5-1 oraz udzial sprzedanej lub kupionej pozycji
+- Kategorie: transakcja rynkowa: SPRZEDAZ / REDUKCJA (NIE SHORT)
+- Fragmenty decyzyjne:
+  - Transakcje Form 4: 2026-12-01 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 1365 akcji po 375,25 USD | wartosc 512 216 USD | po transakcji 68 717 akcji
+
+## ORA - Ormat Technologies
+
+- Dokument: 8-K z 2026-12-02
+- Link: https://www.sec.gov/Archives/edgar/data/1296445/000143774926038675/ora20261202_8k.htm
+- Werdykt filing: filing zdarzeniowy
+- Pilnosc: medium
+- Skrot: 8-K: zdarzenie biezace, czesto pilne. ryzyka: litigation, termination, material definitive agreement.
+- Co sprawdzic: sprawdz, co bylo powodem publikacji
 - Wniosek systemu: Wstrzymac sie (medium)
 - Akcja operacyjna: Nie podejmowac decyzji po samym alertcie; sprawdz konkretny katalizator i ryzyko ceny.
-- Dlaczego: risk score 20; positive score 18; sekcje z dowodami: Przychody / popyt, Marze / rentownosc, Cash flow
-- Czytaj najpierw: Management Discussion and Analysis / wyniki kwartalu; Liquidity and Capital Resources / gotowka i zadluzenie; Risk Factors / czerwone flagi; Controls and Procedures / material weakness; Guidance, outlook albo backlog
-- Kategorie: emisja akcji / mozliwe rozwodnienie - wzmianka warunkowa; wyniki / guidance / outlook; M&A / umowa strategiczna; zmiany w zarzadzie
+- Dlaczego: risk score 3; sekcje z dowodami: Cash flow, Bilans / plynnosc, Ryzyka czerwone
+- Czytaj najpierw: Management Discussion and Analysis / wyniki kwartalu; Liquidity and Capital Resources / gotowka i zadluzenie; Risk Factors / czerwone flagi; Item 2.02, 5.02, 7.01 lub 8.01 w 8-K/6-K
+- Kategorie: M&A / umowa strategiczna; zmiany w zarzadzie; ryzyko prawne / regulacyjne
 - Fragmenty decyzyjne:
-  - Przychody / popyt: rvices 24,000 19,242 4,758 25 % Total revenue $ 781,702 $ 628,309 $ 153,393 24 % Total revenue growth reflects increased demand for our platform and related services. Subscription revenue increased by $148.6 million primarily due to an increase in consumption...
-  - Marze / rentownosc: llocated shared costs and depreciation and amortization. We expect our cost of services revenue to increase in absolute dollars as our services revenue increases. Gross Profit and Gross Margin Gross Profit. Gross profit represents revenue less cost of revenue...
-  - Cash flow: illion in deferred commissions primarily due to amortization exceeding current-period capitalization. Partially offsetting these benefits to our 23 Table of Contents MONGODB, INC. operating cash flow were increases in prepaid expenses and other assets of $57....
-  - Bilans / plynnosc: DB, INC. CONDENSED CONSOLIDATED BALANCE SHEETS (in thousands of U.S. dollars, except share and per share data) (unaudited) October 31, 2026 January 31, 2026 Assets Current assets: Cash and cash equivalents $ 899,845 $ 1,083,540 Short-term investments 1,484,42...
-  - Guidance / outlook: d tax assets requires significant judgment in assessing the likelihood of future tax consequences and evaluation of all available evidence in accordance with applicable accounting guidance. In completing our assessment of realizability of our deferred tax ass...
+  - Cash flow: and timing, any future EGS development, the Company ’ s projections of annual revenues, expenses and debt service coverage with respect to the Company ’ s debt securities, future capital expenditures, business strategy, competitive strengths, goals, developme...
+  - Bilans / plynnosc: ters as the proposed acquisitions described herein, including their completion and timing, any future EGS development, the Company ’ s projections of annual revenues, expenses and debt service coverage with respect to the Company ’ s debt securities, future c...
+  - Ryzyka czerwone: d within the Inline XBRL document). Forward-Looking Statements This Current Report on Form 8-K includes “ forward-looking statements ” within the meaning of the Private Securities Litigation Reform Act of 1995. All statements, other than statements of histori...
 
-## MDB - MongoDB
+## CRM - Salesforce
 
-- Dokument: 8-K z 2026-12-01
-- Link: https://www.sec.gov/Archives/edgar/data/1441816/000162828026076462/mdb-20261201.htm
+- Dokument: 8-K z 2026-12-02
+- Link: https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-20261202.htm
+- Werdykt filing: filing zdarzeniowy
+- Pilnosc: low
+- Skrot: 8-K: zdarzenie biezace, czesto pilne. brak mocnych slow-kluczy w automatycznym skanie.
+- Co sprawdzic: sprawdz, co bylo powodem publikacji
+- Wniosek systemu: Wstrzymac sie (medium)
+- Akcja operacyjna: Nie podejmowac decyzji po samym alertcie; sprawdz konkretny katalizator i ryzyko ceny.
+- Czytaj najpierw: Management Discussion and Analysis / wyniki kwartalu; Liquidity and Capital Resources / gotowka i zadluzenie; Risk Factors / czerwone flagi; Item 2.02, 5.02, 7.01 lub 8.01 w 8-K/6-K
+- Kategorie: -
+
+## SNOW - Snowflake
+
+- Dokument: 8-K z 2026-12-02
+- Link: https://www.sec.gov/Archives/edgar/data/1640147/000162828026076732/snow-20261127.htm
+- Werdykt filing: filing zdarzeniowy
+- Pilnosc: medium
+- Skrot: 8-K: zdarzenie biezace, czesto pilne. ryzyka: departure of directors, termination.
+- Co sprawdzic: sprawdz, co bylo powodem publikacji
+- Wniosek systemu: Wstrzymac sie (medium)
+- Akcja operacyjna: Nie podejmowac decyzji po samym alertcie; sprawdz konkretny katalizator i ryzyko ceny.
+- Dlaczego: risk score 2
+- Czytaj najpierw: Management Discussion and Analysis / wyniki kwartalu; Liquidity and Capital Resources / gotowka i zadluzenie; Risk Factors / czerwone flagi; Item 2.02, 5.02, 7.01 lub 8.01 w 8-K/6-K
+- Kategorie: zmiany w zarzadzie
+
+## SNOW - Snowflake
+
+- Dokument: 8-K z 2026-12-02
+- Link: https://www.sec.gov/Archives/edgar/data/1640147/000164014726000046/snow-20261202.htm
 - Werdykt filing: filing zdarzeniowy
 - Pilnosc: medium
 - Skrot: 8-K: zdarzenie biezace, czesto pilne. typ zdarzenia: zmiany w zarzadzie.
@@ -509,11 +444,75 @@ Lekki watcher SEC. To material researchowy, nie rekomendacja inwestycyjna.
 - Akcja operacyjna: Nie podejmowac decyzji po samym alertcie; sprawdz konkretny katalizator i ryzyko ceny.
 - Czytaj najpierw: Management Discussion and Analysis / wyniki kwartalu; Liquidity and Capital Resources / gotowka i zadluzenie; Risk Factors / czerwone flagi; Item 2.02, 5.02, 7.01 lub 8.01 w 8-K/6-K
 - Kategorie: zmiany w zarzadzie
+
+## PANW - Palo Alto Networks
+
+- Dokument: 4 z 2026-12-02
+- Link: https://www.sec.gov/Archives/edgar/data/1327567/000149315226055018/xslF345X06/ownership.xml
+- Werdykt filing: operacja pozarynkowa
+- Pilnosc: low
+- Skrot: Transakcje insiderow: NIE | BRAK TRANSAKCJI RYNKOWEJ | Thorning-Schmidt Helle (dyrektor) | 2026-12-01 | OPERACJA PODATKOWA | 99 akcji po 403,96 USD | wartosc 39 992 USD | po transakcji 5588 akcji
+- Co sprawdzic: Form 4 nie pokazuje kupna ani sprzedazy na otwartym rynku.
+- Transakcja rynkowa: NIE
+- Kierunek: BRAK TRANSAKCJI RYNKOWEJ
+- Osoba: Thorning-Schmidt Helle (dyrektor)
+- Szczegoly: 2026-12-01 | OPERACJA PODATKOWA | 99 akcji po 403,96 USD | wartosc 39 992 USD | po transakcji 5588 akcji
+- Plan 10b5-1: NIE
+- Interpretacja: Form 4 nie pokazuje kupna ani sprzedazy na otwartym rynku.
+- Wniosek systemu: Obserwowac (high)
+- Akcja operacyjna: Brak transakcji rynkowej; nie traktuj grantu, podatku, darowizny ani wykonania opcji jak kupna lub shorta.
+- Dlaczego: Transakcja rynkowa: NIE; Kierunek: BRAK TRANSAKCJI RYNKOWEJ; Osoba: Thorning-Schmidt Helle (dyrektor); 2026-12-01 | OPERACJA PODATKOWA | 99 akcji po 403,96 USD | wartosc 39 992 USD | po transakcji 5588 akcji; Plan 10b5-1: NIE
+- Czytaj najpierw: tabela transakcji w Form 4; przypisy i nature of ownership; plan 10b5-1 oraz udzial sprzedanej lub kupionej pozycji
+- Kategorie: operacja pozarynkowa: potracenie akcji na podatek lub cene wykonania
+- Fragmenty decyzyjne:
+  - Transakcje Form 4: 2026-12-01 | OPERACJA PODATKOWA | 99 akcji po 403,96 USD | wartosc 39 992 USD | po transakcji 5588 akcji
+
+## PANW - Palo Alto Networks
+
+- Dokument: 4 z 2026-12-02
+- Link: https://www.sec.gov/Archives/edgar/data/1327567/000121923126000010/xslF345X06/form4.xml
+- Werdykt filing: sprzedaz insiderska do interpretacji
+- Pilnosc: medium
+- Skrot: Transakcje insiderow: TAK | SPRZEDAZ / REDUKCJA (NIE SHORT) | Goetz James J (dyrektor) | 2026-12-01 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 873 akcji po 393,15 USD | wartosc 343 218 USD | po transakcji 266 207 akcji
+- Co sprawdzic: Insider sprzedal akcje na rynku. To redukcja ekspozycji, a nie potwierdzenie pozycji short.
+- Transakcja rynkowa: TAK
+- Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT)
+- Osoba: Goetz James J (dyrektor)
+- Szczegoly: 2026-12-01 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 873 akcji po 393,15 USD | wartosc 343 218 USD | po transakcji 266 207 akcji
+- Plan 10b5-1: NIE
+- Interpretacja: Insider sprzedal akcje na rynku. To redukcja ekspozycji, a nie potwierdzenie pozycji short.
+- Wniosek systemu: Obserwowac sprzedaz (high)
+- Akcja operacyjna: Sprawdz, czy sprzedaz byla planowa (10b5-1), jaka czesc pozycji sprzedano i czy podobnie sprzedaja inni insiderzy.
+- Dlaczego: Transakcja rynkowa: TAK; Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT); Osoba: Goetz James J (dyrektor); 2026-12-01 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 873 akcji po 393,15 USD | wartosc 343 218 USD | po transakcji 266 207 akcji; Plan 10b5-1: NIE
+- Czytaj najpierw: tabela transakcji w Form 4; przypisy i nature of ownership; plan 10b5-1 oraz udzial sprzedanej lub kupionej pozycji
+- Kategorie: transakcja rynkowa: SPRZEDAZ / REDUKCJA (NIE SHORT)
+- Fragmenty decyzyjne:
+  - Transakcje Form 4: 2026-12-01 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 873 akcji po 393,15 USD | wartosc 343 218 USD | po transakcji 266 207 akcji
 
 ## OKTA - Okta
 
-- Dokument: 8-K z 2026-12-01
-- Link: https://www.sec.gov/Archives/edgar/data/1660134/000166013426000086/okta-20261201.htm
+- Dokument: 10-Q z 2026-12-02
+- Link: https://www.sec.gov/Archives/edgar/data/1660134/000166013426000087/okta-20261031.htm
+- Werdykt filing: neutralny filing
+- Pilnosc: medium
+- Skrot: 10-Q: raport kwartalny. ryzyka: decreased, litigation, cybersecurity incident | pozytywy: revenue increased, share repurchase, cash equivalents.
+- Co sprawdzic: czytaj selektywnie
+- Wniosek systemu: Obserwowac (medium)
+- Akcja operacyjna: Nie ma wystarczajacego sygnalu do decyzji; zostaw w monitoringu.
+- Dlaczego: risk score 11; positive score 10; sekcje z dowodami: Przychody / popyt, Marze / rentownosc, Cash flow
+- Czytaj najpierw: Management Discussion and Analysis / wyniki kwartalu; Liquidity and Capital Resources / gotowka i zadluzenie; Risk Factors / czerwone flagi; Guidance, outlook albo backlog
+- Kategorie: wyniki / guidance / outlook; M&A / umowa strategiczna; zmiany w zarzadzie; ryzyko prawne / regulacyjne
+- Fragmenty decyzyjne:
+  - Przychody / popyt: on decrease in amortization expense associated with acquired developed technology, offset by a $10 million increase in software and hosting fees. Our gross margin for subscription revenue increased to 82% for the three months ended October 31, 2026 compared t...
+  - Marze / rentownosc: elated taxes, benefits and stock-based compensation. Additionally included in the sales and marketing expense category are sales commissions and related taxes. Cost of Revenue and Gross Margin Cost of Subscription . Cost of subscription primarily consists of ...
+  - Cash flow: Condensed Consolidated Financial Statements. 8 OKTA, INC. CONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS (dollars in millions) (unaudited) Nine Months Ended October 31, 2026 2025 Cash flows from operating activities: Net income $ 311 $ 172 Adjustments to rec...
+  - Bilans / plynnosc: ustry standards; our ability to adequately fund research and development, and introduce new solutions, enhance existing solutions and address new use cases; the sufficiency of our cash and cash equivalents, investments and cash provided by sales of our soluti...
+  - Guidance / outlook: counting Policies” of its Annual Report on Form 10-K for the fiscal year ended January 31, 2026. Recent Accounting Pronouncements Not Yet Adopted In November 2024, the FASB issued guidance requiring the disclosure, in the notes to financial statements, of spe...
+
+## AI - C3.ai
+
+- Dokument: 8-K z 2026-12-02
+- Link: https://www.sec.gov/Archives/edgar/data/1577526/000157752626000186/ai-20261202.htm
 - Werdykt filing: filing zdarzeniowy
 - Pilnosc: medium
 - Skrot: 8-K: zdarzenie biezace, czesto pilne. typ zdarzenia: zmiany w zarzadzie.
@@ -523,214 +522,305 @@ Lekki watcher SEC. To material researchowy, nie rekomendacja inwestycyjna.
 - Czytaj najpierw: Management Discussion and Analysis / wyniki kwartalu; Liquidity and Capital Resources / gotowka i zadluzenie; Risk Factors / czerwone flagi; Item 2.02, 5.02, 7.01 lub 8.01 w 8-K/6-K
 - Kategorie: zmiany w zarzadzie
 
-## IREN - IREN
+## RKT - Rocket Companies
 
-- Dokument: 8-K z 2026-12-01
-- Link: https://www.sec.gov/Archives/edgar/data/1878848/000114036126046374/ef20086906_8k.htm
-- Werdykt filing: filing zdarzeniowy
-- Pilnosc: medium
-- Skrot: 8-K: zdarzenie biezace, czesto pilne. typ zdarzenia: zmiany w zarzadzie.
-- Co sprawdzic: sprawdz, co bylo powodem publikacji
-- Wniosek systemu: Wstrzymac sie (medium)
-- Akcja operacyjna: Nie podejmowac decyzji po samym alertcie; sprawdz konkretny katalizator i ryzyko ceny.
-- Czytaj najpierw: Management Discussion and Analysis / wyniki kwartalu; Liquidity and Capital Resources / gotowka i zadluzenie; Risk Factors / czerwone flagi; Item 2.02, 5.02, 7.01 lub 8.01 w 8-K/6-K
-- Kategorie: zmiany w zarzadzie
-
-## HUT - Hut 8
-
-- Dokument: 8-K z 2026-12-01
-- Link: https://www.sec.gov/Archives/edgar/data/1964789/000110465926133026/tm2630922d1_8k.htm
-- Werdykt filing: filing zdarzeniowy
-- Pilnosc: medium
-- Skrot: 8-K: zdarzenie biezace, czesto pilne. ryzyka: material definitive agreement.
-- Co sprawdzic: sprawdz, co bylo powodem publikacji
-- Wniosek systemu: Wstrzymac sie (medium)
-- Akcja operacyjna: Nie podejmowac decyzji po samym alertcie; sprawdz konkretny katalizator i ryzyko ceny.
-- Dlaczego: risk score 1
-- Czytaj najpierw: Management Discussion and Analysis / wyniki kwartalu; Liquidity and Capital Resources / gotowka i zadluzenie; Risk Factors / czerwone flagi; Item 2.02, 5.02, 7.01 lub 8.01 w 8-K/6-K
-- Kategorie: M&A / umowa strategiczna
-
-## NIO - NIO
-
-- Dokument: 6-K z 2026-12-01
-- Link: https://www.sec.gov/Archives/edgar/data/1736541/000110465926133029/tm2630826d1_6k.htm
-- Werdykt filing: filing zdarzeniowy
-- Pilnosc: medium
-- Skrot: 6-K: raport biezacy emitenta zagranicznego. typ zdarzenia: zmiany w zarzadzie.
-- Co sprawdzic: sprawdz, co bylo powodem publikacji
-- Wniosek systemu: Wstrzymac sie (medium)
-- Akcja operacyjna: Nie podejmowac decyzji po samym alertcie; sprawdz konkretny katalizator i ryzyko ceny.
-- Czytaj najpierw: Management Discussion and Analysis / wyniki kwartalu; Liquidity and Capital Resources / gotowka i zadluzenie; Risk Factors / czerwone flagi; Item 2.02, 5.02, 7.01 lub 8.01 w 8-K/6-K
-- Kategorie: zmiany w zarzadzie
-
-## NIO - NIO
-
-- Dokument: 6-K z 2026-12-01
-- Link: https://www.sec.gov/Archives/edgar/data/1736541/000110465926132985/tm2630826d2_6k.htm
-- Werdykt filing: filing zdarzeniowy
-- Pilnosc: medium
-- Skrot: 6-K: raport biezacy emitenta zagranicznego. typ zdarzenia: zmiany w zarzadzie.
-- Co sprawdzic: sprawdz, co bylo powodem publikacji
-- Wniosek systemu: Wstrzymac sie (medium)
-- Akcja operacyjna: Nie podejmowac decyzji po samym alertcie; sprawdz konkretny katalizator i ryzyko ceny.
-- Czytaj najpierw: Management Discussion and Analysis / wyniki kwartalu; Liquidity and Capital Resources / gotowka i zadluzenie; Risk Factors / czerwone flagi; Item 2.02, 5.02, 7.01 lub 8.01 w 8-K/6-K
-- Kategorie: zmiany w zarzadzie
-
-## XPEV - XPeng
-
-- Dokument: 6-K z 2026-12-01
-- Link: https://www.sec.gov/Archives/edgar/data/1810997/000119312526482784/d190209d6k.htm
-- Werdykt filing: filing zdarzeniowy
-- Pilnosc: medium
-- Skrot: 6-K: raport biezacy emitenta zagranicznego. typ zdarzenia: zmiany w zarzadzie.
-- Co sprawdzic: sprawdz, co bylo powodem publikacji
-- Wniosek systemu: Wstrzymac sie (medium)
-- Akcja operacyjna: Nie podejmowac decyzji po samym alertcie; sprawdz konkretny katalizator i ryzyko ceny.
-- Czytaj najpierw: Management Discussion and Analysis / wyniki kwartalu; Liquidity and Capital Resources / gotowka i zadluzenie; Risk Factors / czerwone flagi; Item 2.02, 5.02, 7.01 lub 8.01 w 8-K/6-K
-- Kategorie: zmiany w zarzadzie
-
-## LI - Li Auto
-
-- Dokument: 6-K z 2026-12-01
-- Link: https://www.sec.gov/Archives/edgar/data/1791706/000110465926132979/tm2630975d1_6k.htm
-- Werdykt filing: filing zdarzeniowy
-- Pilnosc: medium
-- Skrot: 6-K: raport biezacy emitenta zagranicznego. typ zdarzenia: zmiany w zarzadzie.
-- Co sprawdzic: sprawdz, co bylo powodem publikacji
-- Wniosek systemu: Wstrzymac sie (medium)
-- Akcja operacyjna: Nie podejmowac decyzji po samym alertcie; sprawdz konkretny katalizator i ryzyko ceny.
-- Czytaj najpierw: Management Discussion and Analysis / wyniki kwartalu; Liquidity and Capital Resources / gotowka i zadluzenie; Risk Factors / czerwone flagi; Item 2.02, 5.02, 7.01 lub 8.01 w 8-K/6-K
-- Kategorie: zmiany w zarzadzie
-
-## DXCM - DexCom
-
-- Dokument: 4 z 2026-12-01
-- Link: https://www.sec.gov/Archives/edgar/data/1093557/000109355726000213/xslF345X06/wk-form4_1796159467.xml
+- Dokument: 4 z 2026-12-02
+- Link: https://www.sec.gov/Archives/edgar/data/1805284/000154393226000011/xslF345X06/wk-form4_1796245540.xml
 - Werdykt filing: sprzedaz insiderska do interpretacji
 - Pilnosc: medium
-- Skrot: Transakcje insiderow: TAK | SPRZEDAZ / REDUKCJA (NIE SHORT) | Stern Sadie (EVP Chief People & Culture Off) | 2026-11-27 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 2565 akcji po 85,47 USD | wartosc 219 231 USD | po transakcji 116 897 akcji
+- Skrot: Transakcje insiderow: TAK | SPRZEDAZ / REDUKCJA (NIE SHORT) | Bray Jesse K (Pres & CEO, Rocket Mortgage, dyrektor) | 2026-12-01 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 225 000 akcji po 14,81 USD | wartosc 3 332 250 USD | po transakcji 7 278 027 akcji
 - Co sprawdzic: Insider sprzedal akcje na rynku. To redukcja ekspozycji, a nie potwierdzenie pozycji short.
 - Transakcja rynkowa: TAK
 - Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT)
-- Osoba: Stern Sadie (EVP Chief People & Culture Off)
-- Szczegoly: 2026-11-27 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 2565 akcji po 85,47 USD | wartosc 219 231 USD | po transakcji 116 897 akcji
+- Osoba: Bray Jesse K (Pres & CEO, Rocket Mortgage, dyrektor)
+- Szczegoly: 2026-12-01 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 225 000 akcji po 14,81 USD | wartosc 3 332 250 USD | po transakcji 7 278 027 akcji
 - Plan 10b5-1: TAK
 - Interpretacja: Insider sprzedal akcje na rynku. To redukcja ekspozycji, a nie potwierdzenie pozycji short.
 - Wniosek systemu: Obserwowac sprzedaz (high)
 - Akcja operacyjna: Sprawdz, czy sprzedaz byla planowa (10b5-1), jaka czesc pozycji sprzedano i czy podobnie sprzedaja inni insiderzy.
-- Dlaczego: Transakcja rynkowa: TAK; Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT); Osoba: Stern Sadie (EVP Chief People & Culture Off); 2026-11-27 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 2565 akcji po 85,47 USD | wartosc 219 231 USD | po transakcji 116 897 akcji; Plan 10b5-1: TAK
+- Dlaczego: Transakcja rynkowa: TAK; Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT); Osoba: Bray Jesse K (Pres & CEO, Rocket Mortgage, dyrektor); 2026-12-01 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 225 000 akcji po 14,81 USD | wartosc 3 332 250 USD | po transakcji 7 278 027 akcji; Plan 10b5-1: TAK
 - Czytaj najpierw: tabela transakcji w Form 4; przypisy i nature of ownership; plan 10b5-1 oraz udzial sprzedanej lub kupionej pozycji
 - Kategorie: transakcja rynkowa: SPRZEDAZ / REDUKCJA (NIE SHORT)
 - Fragmenty decyzyjne:
-  - Transakcje Form 4: 2026-11-27 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 2565 akcji po 85,47 USD | wartosc 219 231 USD | po transakcji 116 897 akcji
+  - Transakcje Form 4: 2026-12-01 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 225 000 akcji po 14,81 USD | wartosc 3 332 250 USD | po transakcji 7 278 027 akcji
 
-## VRTX - Vertex Pharmaceuticals
+## ACHR - Archer Aviation
 
-- Dokument: 4 z 2026-12-01
-- Link: https://www.sec.gov/Archives/edgar/data/875320/000087532026000303/xslF345X06/wk-form4_1796159607.xml
+- Dokument: 8-K z 2026-12-02
+- Link: https://www.sec.gov/Archives/edgar/data/1824502/000110465926133615/tm2630902d1_8k.htm
+- Werdykt filing: filing zdarzeniowy
+- Pilnosc: medium
+- Skrot: 8-K: zdarzenie biezace, czesto pilne. ryzyka: departure of directors, material definitive agreement.
+- Co sprawdzic: sprawdz, co bylo powodem publikacji
+- Wniosek systemu: Wstrzymac sie (medium)
+- Akcja operacyjna: Nie podejmowac decyzji po samym alertcie; sprawdz konkretny katalizator i ryzyko ceny.
+- Dlaczego: risk score 2; sekcje z dowodami: Emisja / rozwodnienie
+- Czytaj najpierw: Management Discussion and Analysis / wyniki kwartalu; Liquidity and Capital Resources / gotowka i zadluzenie; Risk Factors / czerwone flagi; Item 2.02, 5.02, 7.01 lub 8.01 w 8-K/6-K
+- Kategorie: M&A / umowa strategiczna; zmiany w zarzadzie; ryzyko prawne / regulacyjne
+- Fragmenty decyzyjne:
+  - Emisja / rozwodnienie: s of the terms of the Purchase Agreement and the Warrants are qualified in their entirety by reference to such exhibits. The Consideration Shares and the Warrants were issued in a private placement exempt from registration pursuant to Section 4(a)(2) of the S...
+
+## RKLB - Rocket Lab
+
+- Dokument: 4 z 2026-12-02
+- Link: https://www.sec.gov/Archives/edgar/data/1819994/000200101126000160/xslF345X06/edgardoc.xml
 - Werdykt filing: sprzedaz insiderska do interpretacji
 - Pilnosc: medium
-- Skrot: Transakcje insiderow: TAK | SPRZEDAZ / REDUKCJA (NIE SHORT) | Garber Alan M (dyrektor) | 2026-11-27 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 1291 akcji po 517,09 USD | wartosc 667 563 USD | po transakcji 11 373 akcji
+- Skrot: Transakcje insiderow: TAK | SPRZEDAZ / REDUKCJA (NIE SHORT) | Spice Adam C. (Chief Financial Officer) | 2026-12-01 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 3300 akcji po 55,39 USD | wartosc 182 801 USD | po transakcji 983 485 akcji
 - Co sprawdzic: Insider sprzedal akcje na rynku. To redukcja ekspozycji, a nie potwierdzenie pozycji short.
 - Transakcja rynkowa: TAK
 - Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT)
-- Osoba: Garber Alan M (dyrektor)
-- Szczegoly: 2026-11-27 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 1291 akcji po 517,09 USD | wartosc 667 563 USD | po transakcji 11 373 akcji
+- Osoba: Spice Adam C. (Chief Financial Officer)
+- Szczegoly: 2026-12-01 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 3300 akcji po 55,39 USD | wartosc 182 801 USD | po transakcji 983 485 akcji
 - Plan 10b5-1: TAK
 - Interpretacja: Insider sprzedal akcje na rynku. To redukcja ekspozycji, a nie potwierdzenie pozycji short.
 - Wniosek systemu: Obserwowac sprzedaz (high)
 - Akcja operacyjna: Sprawdz, czy sprzedaz byla planowa (10b5-1), jaka czesc pozycji sprzedano i czy podobnie sprzedaja inni insiderzy.
-- Dlaczego: Transakcja rynkowa: TAK; Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT); Osoba: Garber Alan M (dyrektor); 2026-11-27 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 1291 akcji po 517,09 USD | wartosc 667 563 USD | po transakcji 11 373 akcji; Plan 10b5-1: TAK
+- Dlaczego: Transakcja rynkowa: TAK; Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT); Osoba: Spice Adam C. (Chief Financial Officer); 2026-12-01 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 3300 akcji po 55,39 USD | wartosc 182 801 USD | po transakcji 983 485 akcji; Plan 10b5-1: TAK
 - Czytaj najpierw: tabela transakcji w Form 4; przypisy i nature of ownership; plan 10b5-1 oraz udzial sprzedanej lub kupionej pozycji
 - Kategorie: transakcja rynkowa: SPRZEDAZ / REDUKCJA (NIE SHORT)
 - Fragmenty decyzyjne:
-  - Transakcje Form 4: 2026-11-27 | OPERACJA POZARYNKOWA | 5320 akcji po 125,11 USD | wartosc 665 585 USD | po transakcji 12 664 akcji
+  - Transakcje Form 4: 2026-12-01 | OPERACJA POZARYNKOWA | 140 157 akcji po 1,09 USD | wartosc 152 771 USD | po transakcji 986 785 akcji
 
-## REGN - Regeneron
+## AXON - Axon Enterprise
 
-- Dokument: 4 z 2026-12-01
-- Link: https://www.sec.gov/Archives/edgar/data/872589/000122547126000008/xslF345X06/edgardoc.xml
+- Dokument: 4 z 2026-12-02
+- Link: https://www.sec.gov/Archives/edgar/data/1069183/000162828026076783/xslF345X06/wk-form4_1796246820.xml
+- Werdykt filing: operacja pozarynkowa
+- Pilnosc: low
+- Skrot: Transakcje insiderow: NIE | BRAK TRANSAKCJI RYNKOWEJ | Fields Isaiah (Chief Legal Officer) | 2026-12-01 | OPERACJA PODATKOWA | 4494,11 akcji po 351,44 USD | wartosc 1 579 409 USD | po transakcji 51 006,59 akcji
+- Co sprawdzic: Form 4 nie pokazuje kupna ani sprzedazy na otwartym rynku.
+- Transakcja rynkowa: NIE
+- Kierunek: BRAK TRANSAKCJI RYNKOWEJ
+- Osoba: Fields Isaiah (Chief Legal Officer)
+- Szczegoly: 2026-12-01 | OPERACJA PODATKOWA | 4494,11 akcji po 351,44 USD | wartosc 1 579 409 USD | po transakcji 51 006,59 akcji
+- Plan 10b5-1: NIE
+- Interpretacja: Form 4 nie pokazuje kupna ani sprzedazy na otwartym rynku.
+- Wniosek systemu: Obserwowac (high)
+- Akcja operacyjna: Brak transakcji rynkowej; nie traktuj grantu, podatku, darowizny ani wykonania opcji jak kupna lub shorta.
+- Dlaczego: Transakcja rynkowa: NIE; Kierunek: BRAK TRANSAKCJI RYNKOWEJ; Osoba: Fields Isaiah (Chief Legal Officer); 2026-12-01 | OPERACJA PODATKOWA | 4494,11 akcji po 351,44 USD | wartosc 1 579 409 USD | po transakcji 51 006,59 akcji; Plan 10b5-1: NIE
+- Czytaj najpierw: tabela transakcji w Form 4; przypisy i nature of ownership; plan 10b5-1 oraz udzial sprzedanej lub kupionej pozycji
+- Kategorie: operacja pozarynkowa: potracenie akcji na podatek lub cene wykonania
+- Fragmenty decyzyjne:
+  - Transakcje Form 4: 2026-12-01 | OPERACJA PODATKOWA | 4494,11 akcji po 351,44 USD | wartosc 1 579 409 USD | po transakcji 51 006,59 akcji
+
+## AXON - Axon Enterprise
+
+- Dokument: 4 z 2026-12-02
+- Link: https://www.sec.gov/Archives/edgar/data/1069183/000162828026076775/xslF345X06/wk-form4_1796246679.xml
+- Werdykt filing: operacja pozarynkowa
+- Pilnosc: low
+- Skrot: Transakcje insiderow: NIE | BRAK TRANSAKCJI RYNKOWEJ | Coughlin Elizabeth Reid (Chief Human Officer) | 2026-12-01 | OPERACJA PODATKOWA | 3296,5 akcji po 351,44 USD | wartosc 1 158 523 USD | po transakcji 36 525,28 akcji
+- Co sprawdzic: Form 4 nie pokazuje kupna ani sprzedazy na otwartym rynku.
+- Transakcja rynkowa: NIE
+- Kierunek: BRAK TRANSAKCJI RYNKOWEJ
+- Osoba: Coughlin Elizabeth Reid (Chief Human Officer)
+- Szczegoly: 2026-12-01 | OPERACJA PODATKOWA | 3296,5 akcji po 351,44 USD | wartosc 1 158 523 USD | po transakcji 36 525,28 akcji
+- Plan 10b5-1: NIE
+- Interpretacja: Form 4 nie pokazuje kupna ani sprzedazy na otwartym rynku.
+- Wniosek systemu: Obserwowac (high)
+- Akcja operacyjna: Brak transakcji rynkowej; nie traktuj grantu, podatku, darowizny ani wykonania opcji jak kupna lub shorta.
+- Dlaczego: Transakcja rynkowa: NIE; Kierunek: BRAK TRANSAKCJI RYNKOWEJ; Osoba: Coughlin Elizabeth Reid (Chief Human Officer); 2026-12-01 | OPERACJA PODATKOWA | 3296,5 akcji po 351,44 USD | wartosc 1 158 523 USD | po transakcji 36 525,28 akcji; Plan 10b5-1: NIE
+- Czytaj najpierw: tabela transakcji w Form 4; przypisy i nature of ownership; plan 10b5-1 oraz udzial sprzedanej lub kupionej pozycji
+- Kategorie: operacja pozarynkowa: potracenie akcji na podatek lub cene wykonania
+- Fragmenty decyzyjne:
+  - Transakcje Form 4: 2026-12-01 | OPERACJA PODATKOWA | 3296,5 akcji po 351,44 USD | wartosc 1 158 523 USD | po transakcji 36 525,28 akcji
+
+## AXON - Axon Enterprise
+
+- Dokument: 4 z 2026-12-02
+- Link: https://www.sec.gov/Archives/edgar/data/1069183/000162828026076769/xslF345X06/wk-form4_1796246482.xml
+- Werdykt filing: operacja pozarynkowa
+- Pilnosc: low
+- Skrot: Transakcje insiderow: NIE | BRAK TRANSAKCJI RYNKOWEJ | Brooks Cameron (CHIEF REVENUE OFFICER) | 2026-11-30 | OPERACJA PODATKOWA | 742,17 akcji po 366,46 USD | wartosc 271 975 USD | po transakcji 60 653,94 akcji
+- Co sprawdzic: Form 4 nie pokazuje kupna ani sprzedazy na otwartym rynku.
+- Transakcja rynkowa: NIE
+- Kierunek: BRAK TRANSAKCJI RYNKOWEJ
+- Osoba: Brooks Cameron (CHIEF REVENUE OFFICER)
+- Szczegoly: 2026-11-30 | OPERACJA PODATKOWA | 742,17 akcji po 366,46 USD | wartosc 271 975 USD | po transakcji 60 653,94 akcji
+- Plan 10b5-1: NIE
+- Interpretacja: Form 4 nie pokazuje kupna ani sprzedazy na otwartym rynku.
+- Wniosek systemu: Obserwowac (high)
+- Akcja operacyjna: Brak transakcji rynkowej; nie traktuj grantu, podatku, darowizny ani wykonania opcji jak kupna lub shorta.
+- Dlaczego: Transakcja rynkowa: NIE; Kierunek: BRAK TRANSAKCJI RYNKOWEJ; Osoba: Brooks Cameron (CHIEF REVENUE OFFICER); 2026-11-30 | OPERACJA PODATKOWA | 742,17 akcji po 366,46 USD | wartosc 271 975 USD | po transakcji 60 653,94 akcji; Plan 10b5-1: NIE
+- Czytaj najpierw: tabela transakcji w Form 4; przypisy i nature of ownership; plan 10b5-1 oraz udzial sprzedanej lub kupionej pozycji
+- Kategorie: operacja pozarynkowa: potracenie akcji na podatek lub cene wykonania
+- Fragmenty decyzyjne:
+  - Transakcje Form 4: 2026-11-30 | OPERACJA PODATKOWA | 742,17 akcji po 366,46 USD | wartosc 271 975 USD | po transakcji 60 653,94 akcji
+
+## AXON - Axon Enterprise
+
+- Dokument: 4 z 2026-12-02
+- Link: https://www.sec.gov/Archives/edgar/data/1069183/000162828026076760/xslF345X06/wk-form4_1796246290.xml
+- Werdykt filing: operacja pozarynkowa
+- Pilnosc: low
+- Skrot: Transakcje insiderow: NIE | BRAK TRANSAKCJI RYNKOWEJ | Mak Jennifer H (Chief Accounting Officer) | 2026-12-01 | OPERACJA PODATKOWA | 2068,23 akcji po 351,44 USD | wartosc 726 858 USD | po transakcji 10 371,93 akcji
+- Co sprawdzic: Form 4 nie pokazuje kupna ani sprzedazy na otwartym rynku.
+- Transakcja rynkowa: NIE
+- Kierunek: BRAK TRANSAKCJI RYNKOWEJ
+- Osoba: Mak Jennifer H (Chief Accounting Officer)
+- Szczegoly: 2026-12-01 | OPERACJA PODATKOWA | 2068,23 akcji po 351,44 USD | wartosc 726 858 USD | po transakcji 10 371,93 akcji
+- Plan 10b5-1: NIE
+- Interpretacja: Form 4 nie pokazuje kupna ani sprzedazy na otwartym rynku.
+- Wniosek systemu: Obserwowac (high)
+- Akcja operacyjna: Brak transakcji rynkowej; nie traktuj grantu, podatku, darowizny ani wykonania opcji jak kupna lub shorta.
+- Dlaczego: Transakcja rynkowa: NIE; Kierunek: BRAK TRANSAKCJI RYNKOWEJ; Osoba: Mak Jennifer H (Chief Accounting Officer); 2026-12-01 | OPERACJA PODATKOWA | 2068,23 akcji po 351,44 USD | wartosc 726 858 USD | po transakcji 10 371,93 akcji; Plan 10b5-1: NIE
+- Czytaj najpierw: tabela transakcji w Form 4; przypisy i nature of ownership; plan 10b5-1 oraz udzial sprzedanej lub kupionej pozycji
+- Kategorie: operacja pozarynkowa: potracenie akcji na podatek lub cene wykonania
+- Fragmenty decyzyjne:
+  - Transakcje Form 4: 2026-12-01 | OPERACJA PODATKOWA | 2068,23 akcji po 351,44 USD | wartosc 726 858 USD | po transakcji 10 371,93 akcji
+
+## AXON - Axon Enterprise
+
+- Dokument: 4 z 2026-12-02
+- Link: https://www.sec.gov/Archives/edgar/data/1069183/000162828026076752/xslF345X06/wk-form4_1796246124.xml
+- Werdykt filing: operacja pozarynkowa
+- Pilnosc: low
+- Skrot: Transakcje insiderow: NIE | BRAK TRANSAKCJI RYNKOWEJ | Bagley Brittany (COO & CFO) | 2026-12-01 | OPERACJA PODATKOWA | 16 181,52 akcji po 351,44 USD | wartosc 5 686 833 USD | po transakcji 104 499,87 akcji
+- Co sprawdzic: Form 4 nie pokazuje kupna ani sprzedazy na otwartym rynku.
+- Transakcja rynkowa: NIE
+- Kierunek: BRAK TRANSAKCJI RYNKOWEJ
+- Osoba: Bagley Brittany (COO & CFO)
+- Szczegoly: 2026-12-01 | OPERACJA PODATKOWA | 16 181,52 akcji po 351,44 USD | wartosc 5 686 833 USD | po transakcji 104 499,87 akcji
+- Plan 10b5-1: NIE
+- Interpretacja: Form 4 nie pokazuje kupna ani sprzedazy na otwartym rynku.
+- Wniosek systemu: Obserwowac (high)
+- Akcja operacyjna: Brak transakcji rynkowej; nie traktuj grantu, podatku, darowizny ani wykonania opcji jak kupna lub shorta.
+- Dlaczego: Transakcja rynkowa: NIE; Kierunek: BRAK TRANSAKCJI RYNKOWEJ; Osoba: Bagley Brittany (COO & CFO); 2026-12-01 | OPERACJA PODATKOWA | 16 181,52 akcji po 351,44 USD | wartosc 5 686 833 USD | po transakcji 104 499,87 akcji; Plan 10b5-1: NIE
+- Czytaj najpierw: tabela transakcji w Form 4; przypisy i nature of ownership; plan 10b5-1 oraz udzial sprzedanej lub kupionej pozycji
+- Kategorie: operacja pozarynkowa: potracenie akcji na podatek lub cene wykonania
+- Fragmenty decyzyjne:
+  - Transakcje Form 4: 2026-12-01 | OPERACJA PODATKOWA | 16 181,52 akcji po 351,44 USD | wartosc 5 686 833 USD | po transakcji 104 499,87 akcji
+
+## AXON - Axon Enterprise
+
+- Dokument: 4 z 2026-12-02
+- Link: https://www.sec.gov/Archives/edgar/data/1069183/000162828026076743/xslF345X06/wk-form4_1796245929.xml
+- Werdykt filing: operacja pozarynkowa
+- Pilnosc: low
+- Skrot: Transakcje insiderow: NIE | BRAK TRANSAKCJI RYNKOWEJ | Kunins Jeffrey C (CPO & CTO) | 2026-12-01 | OPERACJA PODATKOWA | 8113,18 akcji po 351,44 USD | wartosc 2 851 297 USD | po transakcji 88 556,42 akcji
+- Co sprawdzic: Form 4 nie pokazuje kupna ani sprzedazy na otwartym rynku.
+- Transakcja rynkowa: NIE
+- Kierunek: BRAK TRANSAKCJI RYNKOWEJ
+- Osoba: Kunins Jeffrey C (CPO & CTO)
+- Szczegoly: 2026-12-01 | OPERACJA PODATKOWA | 8113,18 akcji po 351,44 USD | wartosc 2 851 297 USD | po transakcji 88 556,42 akcji
+- Plan 10b5-1: NIE
+- Interpretacja: Form 4 nie pokazuje kupna ani sprzedazy na otwartym rynku.
+- Wniosek systemu: Obserwowac (high)
+- Akcja operacyjna: Brak transakcji rynkowej; nie traktuj grantu, podatku, darowizny ani wykonania opcji jak kupna lub shorta.
+- Dlaczego: Transakcja rynkowa: NIE; Kierunek: BRAK TRANSAKCJI RYNKOWEJ; Osoba: Kunins Jeffrey C (CPO & CTO); 2026-12-01 | OPERACJA PODATKOWA | 8113,18 akcji po 351,44 USD | wartosc 2 851 297 USD | po transakcji 88 556,42 akcji; Plan 10b5-1: NIE
+- Czytaj najpierw: tabela transakcji w Form 4; przypisy i nature of ownership; plan 10b5-1 oraz udzial sprzedanej lub kupionej pozycji
+- Kategorie: operacja pozarynkowa: potracenie akcji na podatek lub cene wykonania
+- Fragmenty decyzyjne:
+  - Transakcje Form 4: 2026-12-01 | OPERACJA PODATKOWA | 8113,18 akcji po 351,44 USD | wartosc 2 851 297 USD | po transakcji 88 556,42 akcji
+
+## AXON - Axon Enterprise
+
+- Dokument: 4 z 2026-12-02
+- Link: https://www.sec.gov/Archives/edgar/data/1069183/000162828026076735/xslF345X06/wk-form4_1796245752.xml
+- Werdykt filing: operacja pozarynkowa
+- Pilnosc: low
+- Skrot: Transakcje insiderow: NIE | BRAK TRANSAKCJI RYNKOWEJ | Isner Joshua (PRESIDENT) | 2026-12-01 | OPERACJA PODATKOWA | 32 834,49 akcji po 351,44 USD | wartosc 11 539 351 USD | po transakcji 260 415,15 akcji
+- Co sprawdzic: Form 4 nie pokazuje kupna ani sprzedazy na otwartym rynku.
+- Transakcja rynkowa: NIE
+- Kierunek: BRAK TRANSAKCJI RYNKOWEJ
+- Osoba: Isner Joshua (PRESIDENT)
+- Szczegoly: 2026-12-01 | OPERACJA PODATKOWA | 32 834,49 akcji po 351,44 USD | wartosc 11 539 351 USD | po transakcji 260 415,15 akcji
+- Plan 10b5-1: NIE
+- Interpretacja: Form 4 nie pokazuje kupna ani sprzedazy na otwartym rynku.
+- Wniosek systemu: Obserwowac (high)
+- Akcja operacyjna: Brak transakcji rynkowej; nie traktuj grantu, podatku, darowizny ani wykonania opcji jak kupna lub shorta.
+- Dlaczego: Transakcja rynkowa: NIE; Kierunek: BRAK TRANSAKCJI RYNKOWEJ; Osoba: Isner Joshua (PRESIDENT); 2026-12-01 | OPERACJA PODATKOWA | 32 834,49 akcji po 351,44 USD | wartosc 11 539 351 USD | po transakcji 260 415,15 akcji; Plan 10b5-1: NIE
+- Czytaj najpierw: tabela transakcji w Form 4; przypisy i nature of ownership; plan 10b5-1 oraz udzial sprzedanej lub kupionej pozycji
+- Kategorie: operacja pozarynkowa: potracenie akcji na podatek lub cene wykonania
+- Fragmenty decyzyjne:
+  - Transakcje Form 4: 2026-12-01 | OPERACJA PODATKOWA | 32 834,49 akcji po 351,44 USD | wartosc 11 539 351 USD | po transakcji 260 415,15 akcji
+
+## SDGR - Schrodinger
+
+- Dokument: 4 z 2026-12-02
+- Link: https://www.sec.gov/Archives/edgar/data/1490978/000179773026000005/xslF345X06/wk-form4_1796245548.xml
 - Werdykt filing: sprzedaz insiderska do interpretacji
 - Pilnosc: medium
-- Skrot: Transakcje insiderow: TAK | SPRZEDAZ / REDUKCJA (NIE SHORT) | Sing George L (dyrektor) | 2026-11-27 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 1150 akcji po 990,50 USD | wartosc 1 139 075 USD | po transakcji 21 997 akcji
+- Skrot: Transakcje insiderow: TAK | SPRZEDAZ / REDUKCJA (NIE SHORT) | Lorton Kenneth Patrick (EVP, CTO & COO, Software) | 2026-12-01 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 9000 akcji po 26,67 USD | wartosc 240 003 USD | po transakcji 80 241 akcji
 - Co sprawdzic: Insider sprzedal akcje na rynku. To redukcja ekspozycji, a nie potwierdzenie pozycji short.
 - Transakcja rynkowa: TAK
 - Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT)
-- Osoba: Sing George L (dyrektor)
-- Szczegoly: 2026-11-27 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 1150 akcji po 990,50 USD | wartosc 1 139 075 USD | po transakcji 21 997 akcji
-- Plan 10b5-1: NIE
+- Osoba: Lorton Kenneth Patrick (EVP, CTO & COO, Software)
+- Szczegoly: 2026-12-01 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 9000 akcji po 26,67 USD | wartosc 240 003 USD | po transakcji 80 241 akcji
+- Plan 10b5-1: TAK
 - Interpretacja: Insider sprzedal akcje na rynku. To redukcja ekspozycji, a nie potwierdzenie pozycji short.
 - Wniosek systemu: Obserwowac sprzedaz (high)
 - Akcja operacyjna: Sprawdz, czy sprzedaz byla planowa (10b5-1), jaka czesc pozycji sprzedano i czy podobnie sprzedaja inni insiderzy.
-- Dlaczego: Transakcja rynkowa: TAK; Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT); Osoba: Sing George L (dyrektor); 2026-11-27 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 1150 akcji po 990,50 USD | wartosc 1 139 075 USD | po transakcji 21 997 akcji; Plan 10b5-1: NIE
+- Dlaczego: Transakcja rynkowa: TAK; Kierunek: SPRZEDAZ / REDUKCJA (NIE SHORT); Osoba: Lorton Kenneth Patrick (EVP, CTO & COO, Software); 2026-12-01 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 9000 akcji po 26,67 USD | wartosc 240 003 USD | po transakcji 80 241 akcji; Plan 10b5-1: TAK
 - Czytaj najpierw: tabela transakcji w Form 4; przypisy i nature of ownership; plan 10b5-1 oraz udzial sprzedanej lub kupionej pozycji
 - Kategorie: transakcja rynkowa: SPRZEDAZ / REDUKCJA (NIE SHORT)
 - Fragmenty decyzyjne:
-  - Transakcje Form 4: 2026-11-27 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 1150 akcji po 990,50 USD | wartosc 1 139 075 USD | po transakcji 21 997 akcji
+  - Transakcje Form 4: 2026-12-01 | SPRZEDAZ / REDUKCJA (NIE SHORT) | 9000 akcji po 26,67 USD | wartosc 240 003 USD | po transakcji 80 241 akcji
 
-## MRNA - Moderna
+## AEHR - Aehr Test Systems
 
 - Dokument: 4 z 2026-12-01
-- Link: https://www.sec.gov/Archives/edgar/data/1682852/000168285226000216/xslF345X06/form4.xml
+- Link: https://www.sec.gov/Archives/edgar/data/1040470/000104047026000329/xslF345X06/primary_01.xml
 - Werdykt filing: operacja pozarynkowa
 - Pilnosc: low
-- Skrot: Transakcje insiderow: NIE | BRAK TRANSAKCJI RYNKOWEJ | Hoge Stephen (President) | 2026-11-30 | OPERACJA POZARYNKOWA | 610 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 1 312 446 akcji
+- Skrot: Transakcje insiderow: NIE | BRAK TRANSAKCJI RYNKOWEJ | Siu Chris (CFO) | 2026-12-01 | OPERACJA PODATKOWA | 496 akcji po 54,02 USD | wartosc 26 794 USD | po transakcji 74 487 akcji
 - Co sprawdzic: Form 4 nie pokazuje kupna ani sprzedazy na otwartym rynku.
 - Transakcja rynkowa: NIE
 - Kierunek: BRAK TRANSAKCJI RYNKOWEJ
-- Osoba: Hoge Stephen (President)
-- Szczegoly: 2026-11-30 | OPERACJA POZARYNKOWA | 610 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 1 312 446 akcji
+- Osoba: Siu Chris (CFO)
+- Szczegoly: 2026-12-01 | OPERACJA PODATKOWA | 496 akcji po 54,02 USD | wartosc 26 794 USD | po transakcji 74 487 akcji
 - Plan 10b5-1: NIE
 - Interpretacja: Form 4 nie pokazuje kupna ani sprzedazy na otwartym rynku.
 - Wniosek systemu: Obserwowac (high)
 - Akcja operacyjna: Brak transakcji rynkowej; nie traktuj grantu, podatku, darowizny ani wykonania opcji jak kupna lub shorta.
-- Dlaczego: Transakcja rynkowa: NIE; Kierunek: BRAK TRANSAKCJI RYNKOWEJ; Osoba: Hoge Stephen (President); 2026-11-30 | OPERACJA POZARYNKOWA | 610 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 1 312 446 akcji; Plan 10b5-1: NIE
+- Dlaczego: Transakcja rynkowa: NIE; Kierunek: BRAK TRANSAKCJI RYNKOWEJ; Osoba: Siu Chris (CFO); 2026-12-01 | OPERACJA PODATKOWA | 496 akcji po 54,02 USD | wartosc 26 794 USD | po transakcji 74 487 akcji; Plan 10b5-1: NIE
 - Czytaj najpierw: tabela transakcji w Form 4; przypisy i nature of ownership; plan 10b5-1 oraz udzial sprzedanej lub kupionej pozycji
-- Kategorie: operacja pozarynkowa: wykonanie lub konwersja instrumentu
+- Kategorie: operacja pozarynkowa: potracenie akcji na podatek lub cene wykonania
 - Fragmenty decyzyjne:
-  - Transakcje Form 4: 2026-11-30 | OPERACJA POZARYNKOWA | 610 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 1 312 446 akcji
+  - Transakcje Form 4: 2026-12-01 | OPERACJA PODATKOWA | 496 akcji po 54,02 USD | wartosc 26 794 USD | po transakcji 74 487 akcji
 
-## MRNA - Moderna
+## COHR - Coherent
 
 - Dokument: 4 z 2026-12-01
-- Link: https://www.sec.gov/Archives/edgar/data/1682852/000168285226000214/xslF345X06/form4.xml
+- Link: https://www.sec.gov/Archives/edgar/data/820318/000089914026001428/xslF345X06/form4.xml
 - Werdykt filing: operacja pozarynkowa
 - Pilnosc: low
-- Skrot: Transakcje insiderow: NIE | BRAK TRANSAKCJI RYNKOWEJ | Klinger Shannon Thyme (Chief Legal Officer) | 2026-11-30 | OPERACJA POZARYNKOWA | 329 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 82 068 akcji
+- Skrot: Transakcje insiderow: NIE | BRAK TRANSAKCJI RYNKOWEJ | Mocciaro Ilaria (Chief Accounting Officer) | 2026-11-28 | OPERACJA PODATKOWA | 1130 akcji po 223,79 USD | wartosc 252 883 USD | po transakcji 23 024 akcji
 - Co sprawdzic: Form 4 nie pokazuje kupna ani sprzedazy na otwartym rynku.
 - Transakcja rynkowa: NIE
 - Kierunek: BRAK TRANSAKCJI RYNKOWEJ
-- Osoba: Klinger Shannon Thyme (Chief Legal Officer)
-- Szczegoly: 2026-11-30 | OPERACJA POZARYNKOWA | 329 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 82 068 akcji
+- Osoba: Mocciaro Ilaria (Chief Accounting Officer)
+- Szczegoly: 2026-11-28 | OPERACJA PODATKOWA | 1130 akcji po 223,79 USD | wartosc 252 883 USD | po transakcji 23 024 akcji
 - Plan 10b5-1: NIE
 - Interpretacja: Form 4 nie pokazuje kupna ani sprzedazy na otwartym rynku.
 - Wniosek systemu: Obserwowac (high)
 - Akcja operacyjna: Brak transakcji rynkowej; nie traktuj grantu, podatku, darowizny ani wykonania opcji jak kupna lub shorta.
-- Dlaczego: Transakcja rynkowa: NIE; Kierunek: BRAK TRANSAKCJI RYNKOWEJ; Osoba: Klinger Shannon Thyme (Chief Legal Officer); 2026-11-30 | OPERACJA POZARYNKOWA | 329 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 82 068 akcji; Plan 10b5-1: NIE
+- Dlaczego: Transakcja rynkowa: NIE; Kierunek: BRAK TRANSAKCJI RYNKOWEJ; Osoba: Mocciaro Ilaria (Chief Accounting Officer); 2026-11-28 | OPERACJA PODATKOWA | 1130 akcji po 223,79 USD | wartosc 252 883 USD | po transakcji 23 024 akcji; Plan 10b5-1: NIE
 - Czytaj najpierw: tabela transakcji w Form 4; przypisy i nature of ownership; plan 10b5-1 oraz udzial sprzedanej lub kupionej pozycji
-- Kategorie: operacja pozarynkowa: wykonanie lub konwersja instrumentu
+- Kategorie: operacja pozarynkowa: potracenie akcji na podatek lub cene wykonania
 - Fragmenty decyzyjne:
-  - Transakcje Form 4: 2026-11-30 | OPERACJA POZARYNKOWA | 329 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 82 068 akcji
+  - Transakcje Form 4: 2026-11-28 | OPERACJA PODATKOWA | 1130 akcji po 223,79 USD | wartosc 252 883 USD | po transakcji 23 024 akcji
 
-## MRNA - Moderna
+## COHR - Coherent
 
 - Dokument: 4 z 2026-12-01
-- Link: https://www.sec.gov/Archives/edgar/data/1682852/000168285226000212/xslF345X06/form4.xml
+- Link: https://www.sec.gov/Archives/edgar/data/820318/000089914026001427/xslF345X06/form4.xml
 - Werdykt filing: operacja pozarynkowa
 - Pilnosc: low
-- Skrot: Transakcje insiderow: NIE | BRAK TRANSAKCJI RYNKOWEJ | Mock James M (Chief Financial Officer) | 2026-11-30 | OPERACJA POZARYNKOWA | 329 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 60 853 akcji
+- Skrot: Transakcje insiderow: NIE | BRAK TRANSAKCJI RYNKOWEJ | Luther Sherri R (Chief Financial Officer) | 2026-11-28 | OPERACJA PODATKOWA | 649 akcji po 223,79 USD | wartosc 145 240 USD | po transakcji 51 922 akcji
 - Co sprawdzic: Form 4 nie pokazuje kupna ani sprzedazy na otwartym rynku.
 - Transakcja rynkowa: NIE
 - Kierunek: BRAK TRANSAKCJI RYNKOWEJ
-- Osoba: Mock James M (Chief Financial Officer)
-- Szczegoly: 2026-11-30 | OPERACJA POZARYNKOWA | 329 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 60 853 akcji
+- Osoba: Luther Sherri R (Chief Financial Officer)
+- Szczegoly: 2026-11-28 | OPERACJA PODATKOWA | 649 akcji po 223,79 USD | wartosc 145 240 USD | po transakcji 51 922 akcji
 - Plan 10b5-1: NIE
 - Interpretacja: Form 4 nie pokazuje kupna ani sprzedazy na otwartym rynku.
 - Wniosek systemu: Obserwowac (high)
 - Akcja operacyjna: Brak transakcji rynkowej; nie traktuj grantu, podatku, darowizny ani wykonania opcji jak kupna lub shorta.
-- Dlaczego: Transakcja rynkowa: NIE; Kierunek: BRAK TRANSAKCJI RYNKOWEJ; Osoba: Mock James M (Chief Financial Officer); 2026-11-30 | OPERACJA POZARYNKOWA | 329 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 60 853 akcji; Plan 10b5-1: NIE
+- Dlaczego: Transakcja rynkowa: NIE; Kierunek: BRAK TRANSAKCJI RYNKOWEJ; Osoba: Luther Sherri R (Chief Financial Officer); 2026-11-28 | OPERACJA PODATKOWA | 649 akcji po 223,79 USD | wartosc 145 240 USD | po transakcji 51 922 akcji; Plan 10b5-1: NIE
 - Czytaj najpierw: tabela transakcji w Form 4; przypisy i nature of ownership; plan 10b5-1 oraz udzial sprzedanej lub kupionej pozycji
-- Kategorie: operacja pozarynkowa: wykonanie lub konwersja instrumentu
+- Kategorie: operacja pozarynkowa: potracenie akcji na podatek lub cene wykonania
 - Fragmenty decyzyjne:
-  - Transakcje Form 4: 2026-11-30 | OPERACJA POZARYNKOWA | 329 akcji po 0,00 USD | wartosc 0,00 USD | po transakcji 60 853 akcji
+  - Transakcje Form 4: 2026-11-28 | OPERACJA PODATKOWA | 649 akcji po 223,79 USD | wartosc 145 240 USD | po transakcji 51 922 akcji
 
