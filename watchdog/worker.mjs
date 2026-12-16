@@ -5,16 +5,20 @@ import { nextState } from "./incident.mjs";
 const dashboard = "https://stock-radar-dashboard-biw.pages.dev/";
 
 async function inspect() {
+  let phase = "FETCH";
   try {
     const response = await fetch(dashboard + "health.json?probe=" + Date.now(), {
-      redirect: "error", signal: AbortSignal.timeout(10000)
+      redirect: "manual", signal: AbortSignal.timeout(10000)
     });
-    if (!response.ok) throw new Error("Dashboard unavailable");
-    const health = await response.json();
+    if (!response.ok) return { ok: false, problems: ["DASHBOARD"], status: response.status };
+    const health = await response.json().catch(() => null);
+    if (!health) return { ok: false, problems: ["DASHBOARD"], status: "INVALID_RESPONSE" };
+    phase = "VALIDATE";
     const result = healthLib.checkHealth(health);
     return { ok: result.ok, problems: result.problems, due: result.due, session: health.session, fresh: health.fresh, total: health.total };
-  } catch {
-    return { ok: false, problems: ["DASHBOARD"] };
+  } catch (error) {
+    console.error("Health probe error", error.name, error.message);
+    return { ok: false, problems: ["DASHBOARD"], status: phase + "_" + error.name };
   }
 }
 
@@ -55,7 +59,8 @@ export default {
       return new Response("Not found", { status: 404 });
     }
     const last = await monitor(env).status();
-    const ok = last?.ok && Date.now() - last.checkedAt < 35 * 60000;
-    return Response.json({ ok: Boolean(ok), last }, { status: ok ? 200 : 503, headers: { "Cache-Control": "no-store" } });
+    const live = await inspect();
+    const ok = live.ok && last?.ok && Date.now() - last.checkedAt < 35 * 60000;
+    return Response.json({ ok: Boolean(ok), live, last }, { status: ok ? 200 : 503, headers: { "Cache-Control": "no-store" } });
   }
 };

@@ -34,7 +34,7 @@ Kontrola limitow FMP:
 - Dzisiejszy limit 60 oznacza liczbe spolek w rotacji deep, a nie 60 requestow; jedna spolka moze wymagac kilku endpointow.
 - Dane deep z poprzednich rotacji pozostaja przy spolce, dlatego pokrycie calego uniwersum narasta z dnia na dzien.
 - Dashboard pokazuje liczbe faktycznych requestow FMP z kazdego przebiegu.
-- Ceny nie ida przez FMP, wiec nie zuzywaja limitu API FMP.
+- Yahoo jest podstawowym źródłem cen. Awaryjne pobrania kursów amerykańskich przez FMP zużywają dodatkowe zapytania poza rotacją 60 spółek.
 - Warstwa katalizatorow zuzywa typowo 86 requestow: 1 kalendarz, 5 paczek newsow i 80 zapytan szczegolowych dla 20 spolek.
 - Szczegoly katalizatorow maja rotacje 10 priorytetow + 10 pozostalych spolek. Kontrakt danych blokuje przebieg powyzej 110 requestow tej warstwy.
 
@@ -172,10 +172,11 @@ Czyli jedno odpalenie:
 Produkcja korzysta z czterech workflow GitHub Actions.
 
 - `Stock Radar Update` (`.github/workflows/stock-radar.yml`) - pełny skan. Pobiera FMP/SEC/ceny, generuje deep dive, wyceny, sector radar, elite flow, wysyła Telegram i publikuje dashboard.
-- `Dashboard UI Deploy` (`.github/workflows/dashboard-ui.yml`) - szybki deploy UI. Nie odpytuje FMP/SEC i nie wysyła Telegrama. Buduje dashboard z ostatnich zapisanych danych i publikuje GitHub Pages.
+- `Filing Watch` (`.github/workflows/filing-watch.yml`) sprawdza SEC, publikuje zmiany na Cloudflare i wysyła alerty z zachowaniem ostatniego skanu rynku.
+- `Dashboard UI Deploy` (`.github/workflows/dashboard-ui.yml`) buduje dashboard z zapisanych danych. Publikuje wyłącznie na GitHub Pages, jeśli są włączone.
 - `Cloudflare Pages Deploy` (`.github/workflows/cloudflare-pages.yml`) - reczny zapasowy deploy ostatniego poprawnego snapshotu; nie uruchamia drugiego skanu rynku.
 
-Zasada operacyjna: po zmianie HTML/CSS/JS dashboardu używać `Dashboard UI Deploy`; po zmianie danych, scoringu, universe albo raportów używać `Stock Radar Update`.
+Po zmianie HTML, CSS lub JavaScript dashboardu uruchom `Cloudflare Pages Deploy`. Po zmianie danych wejściowych, listy spółek lub zasad oceny uruchom `Stock Radar Update`.
 
 ### Kontrola produkcji
 
@@ -185,7 +186,7 @@ Filing Watch sprawdza SEC co cztery godziny w dni robocze UTC. Po publikacji wys
 
 Skan najpierw sprawdza Yahoo, następnie ponawia brakujące kursy z innym zakresem. Dla symboli amerykańskich sprawdza też FMP EOD. Wymaga aktualnego SPY, pozycji i oczekujących zleceń obu portfeli oraz co najmniej 95% aktualnych kursów. Błąd zatrzymuje publikację. Ostatni poprawny raport pozostaje dostępny z pierwotną datą.
 
-1. Sprawdź [stan publikacji](https://stock-radar-dashboard-biw.pages.dev/health.json) oraz [niezależny monitor](https://stock-radar-watchdog.blossom-share.workers.dev/health). Pole `session` oznacza sesję cen, `filingAt` ostatnią kontrolę SEC, a `checkedAt` czas sprawdzenia przez monitor w milisekundach od epoki Unix.
+1. Sprawdź [stan publikacji](https://stock-radar-dashboard-biw.pages.dev/health.json) oraz [niezależny monitor](https://stock-radar-watchdog.blossom-share.workers.dev/health). Pole `session` oznacza sesję cen, `filingAt` ostatnią kontrolę SEC, a `checkedAt` czas sprawdzenia w milisekundach od epoki Unix. Monitor zwraca HTTP 200, gdy bieżący odczyt (`live`) i ostatnia kontrola automatyczna (`last`) są poprawne, a od kontroli upłynęło mniej niż 35 minut. Odczyt tej strony nie aktualizuje `last`.
 2. Worker sprawdza publikację co 15 minut. Daje skanowi rynku 9 godzin po wymaganym zamknięciu z buforem 15 minut, a SEC 30 godzin z wydłużeniem na weekend. Dwie kolejne nieudane kontrole powodują alert, a poprawna kontrola kończy incydent. Worker nie uruchamia skanów.
 3. W razie błędu sprawdź etap w [Actions](https://github.com/MackDev-ai/stock-radar-dashboard/actions). Po naprawie uruchom Stock Radar Update. Parametr `skip_telegram` pomija powtórny raport. Porównaj `generatedAt`, `fresh`, `total`, `benchmark` i `delayed` z logiem skanu. Potwierdź powrót monitora do HTTP 200.
 4. Po zmianie kodu monitora lub współdzielonego kalendarza uruchom `node scripts/check-reliability.js`, następnie w kontekście konta radaru `npx wrangler@4.42.0 deploy --config watchdog/wrangler.toml`. Sekrety bota pozostają w Cloudflare.
@@ -247,7 +248,6 @@ Bramka porownawcza uzywa tylko rozbieznych decyzji. Status `COLLECTING` oznacza 
 
 - Powiadomienia email/Slack/Teams.
 - Baza danych zamiast plikow JSON.
-- Hosting dashboardu.
 - Integracja z Notion/Airtable do pracy researchowej.
 
 ## 6. Minimalna wersja bez platnego API
