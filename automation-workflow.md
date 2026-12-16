@@ -169,7 +169,7 @@ Czyli jedno odpalenie:
 
 ### Tryby GitHub Actions
 
-Sa trzy osobne tryby publikacji:
+Produkcja korzysta z czterech workflow GitHub Actions.
 
 - `Stock Radar Update` (`.github/workflows/stock-radar.yml`) - pełny skan. Pobiera FMP/SEC/ceny, generuje deep dive, wyceny, sector radar, elite flow, wysyła Telegram i publikuje dashboard.
 - `Dashboard UI Deploy` (`.github/workflows/dashboard-ui.yml`) - szybki deploy UI. Nie odpytuje FMP/SEC i nie wysyła Telegrama. Buduje dashboard z ostatnich zapisanych danych i publikuje GitHub Pages.
@@ -177,15 +177,22 @@ Sa trzy osobne tryby publikacji:
 
 Zasada operacyjna: po zmianie HTML/CSS/JS dashboardu używać `Dashboard UI Deploy`; po zmianie danych, scoringu, universe albo raportów używać `Stock Radar Update`.
 
-### Codziennie po zamknieciu rynku
+### Kontrola produkcji
 
-Uruchamia Windows Task Scheduler:
+Stock Radar Update ma zaplanowany start o 22:25 UTC od poniedziałku do piątku. Ponowna kontrola wypada o 05:37 UTC od wtorku do soboty. Oba terminy pomijają skan, jeśli opublikowano już poprawną sesję. GitHub może opóźnić start. Zadanie Windows pełni funkcję lokalną.
 
-- task: `Codex Stock Monitoring Dashboard`
-- plik: `run-monitoring.ps1`
-- godzina: 18:15 lokalnie
+Filing Watch sprawdza SEC co cztery godziny w dni robocze UTC. Po publikacji wysyła Telegram. Potwierdzone części zapisuje jako skróty w pamięci podręcznej GitHub Actions. Po utracie odpowiedzi Telegrama ponowienie może dostarczyć wiadomość drugi raz. Przy przekroczeniu limitu analizy pozostałe raporty zachowują status nieprzetworzonych do kolejnej kontroli.
 
-To wystarczy dla danych dziennych i SEC.
+Skan najpierw sprawdza Yahoo, następnie ponawia brakujące kursy z innym zakresem. Dla symboli amerykańskich sprawdza też FMP EOD. Wymaga aktualnego SPY, pozycji i oczekujących zleceń obu portfeli oraz co najmniej 95% aktualnych kursów. Błąd zatrzymuje publikację. Ostatni poprawny raport pozostaje dostępny z pierwotną datą.
+
+1. Sprawdź [stan publikacji](https://stock-radar-dashboard-biw.pages.dev/health.json) oraz [niezależny monitor](https://stock-radar-watchdog.blossom-share.workers.dev/health). Pole `session` oznacza sesję cen, `filingAt` ostatnią kontrolę SEC, a `checkedAt` czas sprawdzenia przez monitor w milisekundach od epoki Unix.
+2. Worker sprawdza publikację co 15 minut. Daje skanowi rynku 9 godzin po wymaganym zamknięciu z buforem 15 minut, a SEC 30 godzin z wydłużeniem na weekend. Dwie kolejne nieudane kontrole powodują alert, a poprawna kontrola kończy incydent. Worker nie uruchamia skanów.
+3. W razie błędu sprawdź etap w [Actions](https://github.com/MackDev-ai/stock-radar-dashboard/actions). Po naprawie uruchom Stock Radar Update. Parametr `skip_telegram` pomija powtórny raport. Porównaj `generatedAt`, `fresh`, `total`, `benchmark` i `delayed` z logiem skanu. Potwierdź powrót monitora do HTTP 200.
+4. Po zmianie kodu monitora lub współdzielonego kalendarza uruchom `node scripts/check-reliability.js`, następnie w kontekście konta radaru `npx wrangler@4.42.0 deploy --config watchdog/wrangler.toml`. Sekrety bota pozostają w Cloudflare.
+
+### Interpretacja wyników
+
+Raport dzienny zawiera osobny audyt sygnałów USA po 5, 20 i 60 sesjach. Liczy wyniki brutto od pierwszego otwarcia po sygnale i po sesji bazowej, na zgodnych datach z SPY. Starsze statystyki zmian werdyktów w dashboardzie liczą od ceny referencyjnej. Zapisane wcześniej transakcje symulowane zachowują oryginalną wycenę. Pole `methodology.executionVersionSince` w rejestrze wskazuje, od kiedy wymagane jest otwarcie po chwili utworzenia zlecenia.
 
 ### Tygodniowo
 
