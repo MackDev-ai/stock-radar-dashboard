@@ -16,6 +16,10 @@ data/research-priority-queue.json
 research/shadow-comparison-report.md
 data/elite-flow-data.js
 data/*-state.json
+data/*-outbox.json
+data/*-receipts.json*
+data/blocked-scan.json
+.wrangler/
 data/*-cache.json
 data/sec-company-tickers.json
 site-dist/

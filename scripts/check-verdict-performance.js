@@ -2,6 +2,7 @@
 
 const assert = require("node:assert/strict");
 const { buildVerdictLedger } = require("./lib/verdict-performance");
+const { firstEligibleOpen } = require("./lib/market-calendar");
 
 const dates = [
   "2026-01-02", "2026-01-05", "2026-01-06", "2026-01-07", "2026-01-08",
@@ -65,6 +66,16 @@ assert.equal(ledger.events.length, 3, "first run creates one event per ticker");
 assert.equal(ledger.summary.currentActions.INWESTUJ, 1);
 assert.equal(ledger.paperPortfolio.positions.length, 0, "paper order cannot use the signal close");
 assert.equal(ledger.paperPortfolio.pendingOrders.filter((order) => order.side === "BUY").length, 1);
+const delayed = structuredClone(ledger);
+delayed.paperPortfolio.pendingOrders[0].createdAt = "2026-01-05T14:30:00Z";
+const bars = series([100, 101, 102]);
+const eligible = (createdAt) => firstEligibleOpen(bars, { signalDate: dates[0], createdAt }, dates[2]);
+assert.equal(eligible("2026-01-05T14:29:59Z").date, dates[1]);
+assert.equal(eligible("2026-01-05T14:30:00Z").date, dates[2]);
+assert.equal(eligible("bad timestamp"), null);
+assert.equal(firstEligibleOpen([{ date: "2026-07-06" }], {
+  signalDate: "2026-07-02", createdAt: "2026-07-06T13:31:00Z"
+}, "2026-07-06"), null);
 
 const matureRows = [
   row("AAA", "INWESTUJ", 112, dates[6], 96),
@@ -89,6 +100,15 @@ assert.equal(ledger.summary.diagnostics5.byAction.INWESTUJ.medianExcessReturn, 5
 assert.equal(ledger.summary.diagnostics5.windowSessions, 5);
 assert.equal(ledger.paperPortfolio.positions.length, 1, "pending buy fills at the next session open");
 assert.equal(ledger.paperPortfolio.positions[0].entryPrice, 101);
+const delayedFill = buildVerdictLedger(delayed, matureRows, matureSeries, series([200, 202, 204]), "2026-01-12T22:30:00Z", options);
+assert.equal(delayedFill.paperPortfolio.positions[0].openedAt, dates[2]);
+assert.equal(delayedFill.paperPortfolio.trades[0].orderCreatedAt, "2026-01-05T14:30:00Z");
+const missingOpen = structuredClone(matureSeries);
+missingOpen.get("AAA")[1].open = null;
+const unfilled = buildVerdictLedger({ ...delayed, paperPortfolio: {
+  ...delayed.paperPortfolio, pendingOrders: [{ ...delayed.paperPortfolio.pendingOrders[0], createdAt: "2026-01-02T22:00:00Z" }]
+} }, matureRows, missingOpen, series([200, 202]), "2026-01-12T22:30:00Z", options);
+assert.equal(unfilled.paperPortfolio.trades.length, 0, "missing open cannot silently become a closing fill");
 
 const resetLedger = buildVerdictLedger(null, matureRows, matureSeries, series([200, 202, 204, 206, 208, 210, 212]), "2026-01-12T22:30:00.000Z", options);
 const recoveredLedger = buildVerdictLedger(
@@ -135,6 +155,11 @@ assert.equal(ledger.paperPortfolio.pendingOrders.filter((order) => order.side ==
 const finalRows = changedRows.map((item) => item.ticker === "AAA" ? row("AAA", "CZEKAJ", 107, dates[8], 73) : item);
 const finalSeries = new Map(changedSeries);
 finalSeries.set("AAA", series([100, 102, 104, 106, 108, 110, 112, 109, 107], [100, 101, 103, 105, 107, 109, 111, 110, 108]));
+const lateSell = structuredClone(ledger);
+lateSell.paperPortfolio.pendingOrders[0].createdAt = "2026-01-14T16:08:18Z";
+const deferred = buildVerdictLedger(lateSell, finalRows, finalSeries, series([200]), "2026-01-14T22:30:00Z", options);
+assert.equal(deferred.paperPortfolio.pendingOrders[0].side, "SELL");
+assert.equal(deferred.paperPortfolio.trades.length, lateSell.paperPortfolio.trades.length);
 ledger = buildVerdictLedger(ledger, finalRows, finalSeries, series([200, 202, 204, 206, 208, 210, 212, 211, 209]), "2026-01-14T22:30:00.000Z", options);
 assert.equal(ledger.events.length, 4, "same verdict after transition stays deduplicated");
 assert.equal(ledger.paperPortfolio.positions.length, 1, "CZEKAJ keeps half of the position");

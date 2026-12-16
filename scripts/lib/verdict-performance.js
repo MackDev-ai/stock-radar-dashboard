@@ -1,5 +1,6 @@
 "use strict";
 
+const { firstEligibleOpen, latestCompletedNyseSession } = require("./market-calendar");
 const ACTIONS = ["INWESTUJ", "CZEKAJ", "ODRZUC"];
 const WINDOWS = [5, 20, 60];
 
@@ -47,11 +48,6 @@ function barOnOrBefore(series, date) {
 function barOnOrAfter(series, date) {
   if (!date) return null;
   return series.find((bar) => bar.date >= date) || null;
-}
-
-function firstBarAfter(series, date) {
-  if (!date) return null;
-  return series.find((bar) => bar.date > date) || null;
 }
 
 function uniqueId(prefix, used) {
@@ -502,6 +498,7 @@ function processPaperPortfolio(previous, rows, seriesByTicker, benchmarkSeries, 
   const remainingOrders = [];
   const tradeIds = new Set(portfolio.trades.map((trade) => trade.id));
   const pendingThemeCounts = new Map();
+  const asOf = latestCompletedNyseSession(generatedAt);
   let reservedPendingBuys = 0;
 
   const sortedOrders = portfolio.pendingOrders
@@ -522,7 +519,9 @@ function processPaperPortfolio(previous, rows, seriesByTicker, benchmarkSeries, 
       || finite(row?.metrics?.volatility60dAnnualized);
     order.stopDistancePct = finite(order.stopDistancePct)
       || stopDistancePct(order.volatility60dAnnualized, limits);
-    const bar = firstBarAfter(series, order.signalDate);
+    // For legacy orders the last saved portfolio is the earliest proven observation.
+    order.createdAt ||= previous?.generatedAt;
+    const bar = firstEligibleOpen(series, order, asOf);
     if (!bar) {
       if (order.side === "BUY") {
         const themeStats = themePositionStats(portfolio, order.primaryTheme);
@@ -547,7 +546,7 @@ function processPaperPortfolio(previous, rows, seriesByTicker, benchmarkSeries, 
       remainingOrders.push(order);
       continue;
     }
-    const executionPrice = finite(bar.open) || finite(bar.close);
+    const executionPrice = finite(bar.open);
     if (!Number.isFinite(executionPrice) || executionPrice <= 0) {
       remainingOrders.push(order);
       continue;
@@ -626,6 +625,8 @@ function processPaperPortfolio(previous, rows, seriesByTicker, benchmarkSeries, 
         const trade = {
           id: tradeId,
           type: "FILLED_BUY",
+          orderCreatedAt: order.createdAt,
+          signalDate: order.signalDate,
           side: "BUY",
           ticker: order.ticker,
           date: bar.date,
@@ -669,6 +670,8 @@ function processPaperPortfolio(previous, rows, seriesByTicker, benchmarkSeries, 
       const trade = {
         id: tradeId,
         type: "FILLED_SELL",
+        orderCreatedAt: order.createdAt,
+        signalDate: order.signalDate,
         side: "SELL",
         ticker: order.ticker,
         date: bar.date,
@@ -703,7 +706,8 @@ function processPaperPortfolio(previous, rows, seriesByTicker, benchmarkSeries, 
     position.currentDate = last?.date || row?.metrics?.date || position.currentDate || null;
     position.marketValue = position.quantity * currentPrice;
     position.returnPct = round(pctChange(position.marketValue, position.cost));
-    position.currentAction = row?.concreteVerdict?.action || null;
+    const priceReady = !row?.staleData && position.currentDate === asOf && last?.date === asOf;
+    position.currentAction = priceReady ? row?.concreteVerdict?.action || null : null;
     position.primaryTheme = primaryTheme(row, position.primaryTheme);
     position.volatility60dAnnualized = finite(row?.metrics?.volatility60dAnnualized)
       || finite(position.volatility60dAnnualized);
@@ -732,7 +736,7 @@ function processPaperPortfolio(previous, rows, seriesByTicker, benchmarkSeries, 
       position.lastRiskAction = null;
       position.pendingRiskAction = null;
     }
-    const stopBreached = Number.isFinite(currentPrice) && Number.isFinite(position.stopPrice) && currentPrice <= position.stopPrice;
+    const stopBreached = priceReady && Number.isFinite(currentPrice) && Number.isFinite(position.stopPrice) && currentPrice <= position.stopPrice;
     let exitReason = null;
     let exitFraction = 1;
     if (stopBreached) exitReason = "STOP_BREACH";
@@ -784,6 +788,7 @@ function processPaperPortfolio(previous, rows, seriesByTicker, benchmarkSeries, 
     reservedByTheme.set(theme, (reservedByTheme.get(theme) || 0) + 1);
   }
   const candidates = rows
+    .filter((row) => !row.staleData && row.metrics?.date === asOf)
     .filter((row) => row.concreteVerdict?.action === "INWESTUJ")
     .filter((row) => /^[A-Z0-9-]+$/.test(String(row.yahoo || row.ticker || "")))
     .filter((row) => !reserved.has(row.ticker))
@@ -1130,7 +1135,9 @@ function buildVerdictLedger(previousLedger, rows, rawSeriesByTicker, rawBenchmar
     benchmarkSymbol: options.benchmarkSymbol || "SPY",
     methodology: {
       eventRule: "One event per ticker and explicit verdict transition",
-      executionRule: "Paper orders execute at the next session open after gap, sizing and concentration checks",
+      executionRule: "From v2, paper fills require an observed open strictly after order creation and the signal session",
+      executionVersion: 2,
+      executionVersionSince: previousLedger?.methodology?.executionVersionSince || generatedAt,
       riskRule: "Volatility-sized positions; CZEKAJ reduces 50%, ODRZUC and stop breach exit 100%",
       windows: WINDOWS,
       benchmark: options.benchmarkSymbol || "SPY",

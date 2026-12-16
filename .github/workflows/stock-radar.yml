@@ -4,6 +4,7 @@ on:
   workflow_dispatch:
   schedule:
     - cron: "25 22 * * 1-5"
+    - cron: "37 5 * * 2-6"
 
 permissions:
   contents: read
@@ -12,10 +13,30 @@ permissions:
 
 concurrency:
   group: stock-radar-pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
+  preflight:
+    runs-on: ubuntu-latest
+    outputs:
+      needed: ${{ steps.check.outputs.needed }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "24"
+          package-manager-cache: false
+      - id: check
+        env:
+          DASHBOARD_URL: ${{ vars.DASHBOARD_URL }}
+          CF_ACCESS_CLIENT_ID: ${{ secrets.CF_ACCESS_CLIENT_ID }}
+          CF_ACCESS_CLIENT_SECRET: ${{ secrets.CF_ACCESS_CLIENT_SECRET }}
+        run: node scripts/production-health.js schedule
+
   build:
+    needs: preflight
+    if: ${{ github.event_name == 'workflow_dispatch' || needs.preflight.outputs.needed == 'true' }}
+    timeout-minutes: 40
     runs-on: ubuntu-latest
     env:
       FMP_API_KEY: ${{ secrets.FMP_API_KEY }}
@@ -40,6 +61,9 @@ jobs:
 
       - name: Check canonical decision engine
         run: node scripts/check-canonical-decisions.js
+
+      - name: Check price recovery, health and notifications
+        run: node scripts/check-reliability.js
 
       - name: Check shadow model
         run: node scripts/check-shadow-model.js
@@ -95,8 +119,16 @@ jobs:
         if: ${{ env.CLOUDFLARE_API_TOKEN != '' && env.CLOUDFLARE_ACCOUNT_ID != '' }}
         run: npx --yes wrangler@4.42.0 pages deploy site-dist --project-name stock-radar-dashboard --branch main --commit-dirty=true
 
+      - name: Check production session before notifications
+        if: ${{ env.CLOUDFLARE_API_TOKEN != '' && env.CLOUDFLARE_ACCOUNT_ID != '' }}
+        run: node scripts/production-health.js verify
+
       - name: Send Telegram alerts
         run: node scripts/send-telegram-alerts.js
+
+      - name: Report unsuccessful scan
+        if: ${{ failure() }}
+        run: node scripts/production-health.js alert
 
       - name: Configure Pages
         if: ${{ vars.ENABLE_GITHUB_PAGES != 'false' }}

@@ -75,9 +75,25 @@ jobs:
       - name: Deploy to Cloudflare Pages
         run: npx --yes wrangler@4.42.0 pages deploy site-dist --project-name stock-radar-dashboard --branch main --commit-dirty=true
 
+      - name: Restore Telegram receipts
+        if: ${{ inputs.skip_telegram != true }}
+        uses: actions/cache/restore@v4
+        with:
+          path: data/filing-telegram-receipts.json
+          key: sec-receipts-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: sec-receipts-
+
       - name: Send published Filing Watch alerts
+        id: notify
         if: ${{ inputs.skip_telegram != true }}
         run: node scripts/filing-watcher.js --send-outbox
+
+      - name: Preserve confirmed chunks on partial failure
+        if: ${{ always() && steps.notify.outcome != 'skipped' && hashFiles('data/filing-telegram-receipts.json') != '' }}
+        uses: actions/cache/save@v4
+        with:
+          path: data/filing-telegram-receipts.json
+          key: sec-receipts-${{ github.run_id }}-${{ github.run_attempt }}
 
       - name: Save watcher state
         run: |

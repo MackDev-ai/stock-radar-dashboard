@@ -1,3 +1,6 @@
+const { latestCompletedNyseSession, tradingSessionLag } = require("./lib/market-calendar");
+const { recoverPriceSeries, priceHealth } = require("./lib/price-recovery");
+const { auditSignals } = require("./lib/signal-audit");
 const fs = require("node:fs");
 const path = require("node:path");
 const { execFileSync } = require("node:child_process");
@@ -151,11 +154,13 @@ function stdev(values) {
   return Math.sqrt(variance);
 }
 
-async function fetchYahoo(symbol) {
+async function fetchYahoo(symbol, retry = 0) {
   const period2 = Math.floor(Date.now() / 1000);
   const period1 = period2 - (370 * 24 * 60 * 60);
-  const url = `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(symbol)}?period1=${period1}&period2=${period2}&interval=1d&events=history&includeAdjustedClose=true`;
+  const range = retry ? "range=2y" : `period1=${period1}&period2=${period2}`;
+  const url = `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(symbol)}?${range}&interval=1d&events=history&includeAdjustedClose=true`;
   const response = await fetch(url, {
+    signal: AbortSignal.timeout(12000),
     headers: { "user-agent": "local-monitoring-dashboard/1.0" }
   });
   if (!response.ok) throw new Error(`HTTP ${response.status}`);
@@ -165,6 +170,7 @@ async function fetchYahoo(symbol) {
   const quote = result.indicators?.quote?.[0];
   const adjusted = result.indicators?.adjclose?.[0]?.adjclose || [];
   if (!quote || !Array.isArray(result.timestamp)) throw new Error("Malformed price data");
+  const firstDay = new Date(period1 * 1000).toISOString().slice(0, 10);
   const prices = result.timestamp.map((time, i) => ({
     date: new Date(time * 1000).toISOString().slice(0, 10),
     open: quote.open?.[i] ?? null,
@@ -172,7 +178,7 @@ async function fetchYahoo(symbol) {
     low: quote.low?.[i] ?? null,
     close: adjusted[i] ?? quote.close?.[i] ?? null,
     volume: quote.volume?.[i] ?? null
-  })).filter((row) => row.date && Number.isFinite(row.close));
+  })).filter((row) => row.date >= firstDay && Number.isFinite(row.close));
   return completedDailyPrices(prices);
 }
 
@@ -214,6 +220,7 @@ async function fetchFmpJson(pathname, params) {
   const url = `https://financialmodelingprep.com${pathname}?${query.toString()}`;
   fmpRequestCount += 1;
   let response = await fetch(url, {
+    signal: AbortSignal.timeout(15000),
     headers: {
       "user-agent": "local-monitoring-dashboard/1.0",
       "apikey": key
@@ -225,6 +232,7 @@ async function fetchFmpJson(pathname, params) {
     lastFmpRequestAt = Date.now();
     fmpRequestCount += 1;
     response = await fetch(url, {
+      signal: AbortSignal.timeout(15000),
       headers: {
         "user-agent": "local-monitoring-dashboard/1.0",
         "apikey": key
@@ -1455,123 +1463,6 @@ function isoDateOffset(days, date = new Date()) {
   return new Date(date.getTime() + days * 86400000).toISOString().slice(0, 10);
 }
 
-function dateKeyFromUtcDate(date) {
-  return date.toISOString().slice(0, 10);
-}
-
-function shiftDateKey(dateKey, days) {
-  const date = new Date(`${dateKey}T12:00:00Z`);
-  if (!Number.isFinite(date.getTime())) return null;
-  date.setUTCDate(date.getUTCDate() + days);
-  return dateKeyFromUtcDate(date);
-}
-
-function weekdayForDateKey(dateKey) {
-  const date = new Date(`${dateKey}T12:00:00Z`);
-  return Number.isFinite(date.getTime()) ? date.getUTCDay() : null;
-}
-
-function nthWeekdayDateKey(year, month, weekday, occurrence) {
-  const first = new Date(Date.UTC(year, month, 1, 12));
-  const day = 1 + ((weekday - first.getUTCDay() + 7) % 7) + (occurrence - 1) * 7;
-  return dateKeyFromUtcDate(new Date(Date.UTC(year, month, day, 12)));
-}
-
-function lastWeekdayDateKey(year, month, weekday) {
-  const last = new Date(Date.UTC(year, month + 1, 0, 12));
-  const day = last.getUTCDate() - ((last.getUTCDay() - weekday + 7) % 7);
-  return dateKeyFromUtcDate(new Date(Date.UTC(year, month, day, 12)));
-}
-
-function observedFixedHolidayDateKey(year, month, day) {
-  const date = new Date(Date.UTC(year, month, day, 12));
-  if (date.getUTCDay() === 6) date.setUTCDate(date.getUTCDate() - 1);
-  if (date.getUTCDay() === 0) date.setUTCDate(date.getUTCDate() + 1);
-  return dateKeyFromUtcDate(date);
-}
-
-function easterSundayDateKey(year) {
-  const a = year % 19;
-  const b = Math.floor(year / 100);
-  const c = year % 100;
-  const d = Math.floor(b / 4);
-  const e = b % 4;
-  const f = Math.floor((b + 8) / 25);
-  const g = Math.floor((b - f + 1) / 3);
-  const h = (19 * a + b - d - g + 15) % 30;
-  const i = Math.floor(c / 4);
-  const k = c % 4;
-  const l = (32 + 2 * e + 2 * i - h - k) % 7;
-  const m = Math.floor((a + 11 * h + 22 * l) / 451);
-  const month = Math.floor((h + l - 7 * m + 114) / 31) - 1;
-  const day = ((h + l - 7 * m + 114) % 31) + 1;
-  return dateKeyFromUtcDate(new Date(Date.UTC(year, month, day, 12)));
-}
-
-function nyseHolidayDateKeys(year) {
-  return new Set([
-    observedFixedHolidayDateKey(year, 0, 1),
-    nthWeekdayDateKey(year, 0, 1, 3),
-    nthWeekdayDateKey(year, 1, 1, 3),
-    shiftDateKey(easterSundayDateKey(year), -2),
-    lastWeekdayDateKey(year, 4, 1),
-    observedFixedHolidayDateKey(year, 5, 19),
-    observedFixedHolidayDateKey(year, 6, 4),
-    nthWeekdayDateKey(year, 8, 1, 1),
-    nthWeekdayDateKey(year, 10, 4, 4),
-    observedFixedHolidayDateKey(year, 11, 25)
-  ]);
-}
-
-function isNyseTradingDate(dateKey) {
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(String(dateKey || ""))) return false;
-  const weekday = weekdayForDateKey(dateKey);
-  if (weekday === 0 || weekday === 6 || weekday === null) return false;
-  const year = Number(dateKey.slice(0, 4));
-  return ![year - 1, year, year + 1].some((candidateYear) => nyseHolidayDateKeys(candidateYear).has(dateKey));
-}
-
-function previousNyseTradingDate(dateKey) {
-  let candidate = shiftDateKey(dateKey, -1);
-  for (let attempts = 0; candidate && attempts < 14; attempts += 1) {
-    if (isNyseTradingDate(candidate)) return candidate;
-    candidate = shiftDateKey(candidate, -1);
-  }
-  return null;
-}
-
-function latestCompletedNyseSession(value = new Date()) {
-  const date = value instanceof Date ? value : new Date(value);
-  if (!Number.isFinite(date.getTime())) return null;
-  const formatter = new Intl.DateTimeFormat("en-US", {
-    timeZone: "America/New_York",
-    year: "numeric",
-    month: "2-digit",
-    day: "2-digit",
-    hour: "2-digit",
-    minute: "2-digit",
-    hourCycle: "h23"
-  });
-  const parts = Object.fromEntries(formatter.formatToParts(date).map((part) => [part.type, part.value]));
-  const dateKey = `${parts.year}-${parts.month}-${parts.day}`;
-  const minutes = Number(parts.hour) * 60 + Number(parts.minute);
-  if (isNyseTradingDate(dateKey) && minutes >= 16 * 60 + 15) return dateKey;
-  return previousNyseTradingDate(dateKey);
-}
-
-function tradingSessionLag(priceDate, expectedDate) {
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(String(priceDate || "")) || !/^\d{4}-\d{2}-\d{2}$/.test(String(expectedDate || ""))) return null;
-  if (priceDate === expectedDate) return 0;
-  if (priceDate > expectedDate) return -1;
-  let lag = 0;
-  let candidate = shiftDateKey(priceDate, 1);
-  for (let attempts = 0; candidate && candidate <= expectedDate && attempts < 370; attempts += 1) {
-    if (isNyseTradingDate(candidate)) lag += 1;
-    candidate = shiftDateKey(candidate, 1);
-  }
-  return lag;
-}
-
 function buildFmpCatalystPlan(watchlist, previousSnapshot) {
   const limit = Math.max(0, Number(config.data_providers?.fmp_catalyst_detail_limit ?? 20));
   if (!limit || config.data_providers?.fmp_catalysts === false || !process.env.FMP_API_KEY) {
@@ -2400,7 +2291,7 @@ function buildSnapshotQuality(rows, expectedRows, generatedAt = new Date()) {
   if (uniqueTickers !== rows.length) errors.push(`duplicate tickers: rows ${rows.length}, unique ${uniqueTickers}`);
   if (priceCoverage < 0.95) errors.push(`price coverage ${(priceCoverage * 100).toFixed(1)}%`);
   if (staleRows) warnings.push(`stale price rows ${staleRows}/${rows.length}; expected NYSE session ${expectedPriceDate || "unknown"}`);
-  if (severelyStaleShare > 0.25) errors.push(`price rows over one session stale ${(severelyStaleShare * 100).toFixed(1)}%`);
+  if (staleRows > Math.floor(rows.length * 0.05)) errors.push(`insufficient fresh prices for ${expectedPriceDate}`);
   return {
     status: errors.length ? "FAIL" : staleRows ? "PASS_WITH_STALE_DATA" : "PASS",
     expectedRows,
@@ -2912,7 +2803,7 @@ function buildDecisionQualityGate(row, riskGuards) {
   const expectedPriceDate = latestCompletedNyseSession();
   const priceSessionLag = tradingSessionLag(metrics.date, expectedPriceDate);
 
-  if (has(metrics.price) && priceSessionLag === 0) {
+  if (has(metrics.price) && priceSessionLag === 0 && !row.staleData) {
     checks.push(`Cena z sesji ${metrics.date}`);
   } else if (has(metrics.price) && Number.isFinite(priceSessionLag) && priceSessionLag > 0) {
     blockers.push(`Brak aktualnej ceny: ostatnia ${metrics.date}, oczekiwana ${expectedPriceDate}`);
@@ -3643,7 +3534,7 @@ function buildCanonicalDataQuality(row, generatedAt = new Date()) {
   const ageDays = Number.isFinite(metricDate) && Number.isFinite(generatedTime) ? Math.max(0, (generatedTime - metricDate) / 86400000) : null;
   const expectedPriceDate = latestCompletedNyseSession(generatedAt);
   const priceSessionLag = tradingSessionLag(metrics.date, expectedPriceDate);
-  const currentPrice = Number.isFinite(metrics.price) && priceSessionLag === 0;
+  const currentPrice = Number.isFinite(metrics.price) && priceSessionLag === 0 && !row.staleData;
   const hasCashFlow = Number.isFinite(fundamentals.freeCashFlowTTM)
     || Number.isFinite(fundamentals.operatingCashFlowTTM)
     || Number.isFinite(fallback.freeCashFlow)
@@ -4906,6 +4797,10 @@ async function run() {
   const previousHistory = await loadPreviousHistory();
   const previousDecisionRegistry = await loadPreviousDecisionRegistry();
   const previousVerdictLedger = await loadPreviousVerdictLedger();
+  if (process.env.GITHUB_ACTIONS && (!previousVerdictLedger?.paperPortfolio ||
+    !previousVerdictLedger?.events?.length || !previousVerdictLedger?.shadowModel?.paperPortfolio)) {
+    throw new Error("Missing portfolio state. Refusing to replace production history.");
+  }
   const secAnalysisLimit = Number.isFinite(Number(runtime.max_sec_analysis_per_run))
     ? Number(runtime.max_sec_analysis_per_run)
     : 40;
@@ -4915,18 +4810,20 @@ async function run() {
   const fmpCatalystPlan = buildFmpCatalystPlan(config.watchlist, previousPublishedSnapshot);
   const fmpCatalystSources = await fetchFmpCatalystSources(config.watchlist, fmpCatalystPlan);
 
-  let benchmarkPrices = [];
-  try {
-    benchmarkPrices = await fetchYahoo("SPY");
-  } catch (error) {
-    console.log(`Benchmark SPY failed: ${error.message}`);
-  }
+  const targetSession = latestCompletedNyseSession();
+  const sources = {
+    yahoo: fetchYahoo, wait: sleep,
+    fmp: process.env.FMP_API_KEY ? (path, params) => fmpRateLimited ? null : fetchFmpJson(path, params) : null
+  };
+  const benchmark = await recoverPriceSeries("SPY", targetSession, sources);
+  const benchmarkPrices = benchmark.prices;
   const priceSeriesByTicker = new Map();
   const rows = [];
   for (const item of config.watchlist) {
     process.stdout.write(`Fetching ${item.ticker} (${item.yahoo || item.stooq})... `);
     try {
-      const prices = await fetchYahoo(item.yahoo || item.ticker);
+      const { prices, provider } = await recoverPriceSeries(item.yahoo || item.ticker, targetSession, sources);
+      if (!prices.length) throw new Error("No usable daily prices");
       priceSeriesByTicker.set(item.ticker, prices);
       const metrics = computeMetrics(prices);
       const signal = classify(metrics, item);
@@ -4940,6 +4837,8 @@ async function run() {
       rows.push({
         ...item,
         metrics,
+        priceProvider: provider,
+        staleData: provider === "unresolved",
         fundamentals: fundamentals.data,
         fundamentalsProvider: fundamentals.provider,
         fundamentalsError: fundamentals.error,
@@ -4954,7 +4853,7 @@ async function run() {
       currentRow.catalystAssessment = buildCatalystAssessment(currentRow, previousRowsByTicker.get(item.ticker));
       currentRow.signal.alerts = [...new Set([...currentRow.signal.alerts, ...catalystSignalAlerts(currentRow.catalystAssessment)])];
       currentRow.researchScore = buildResearchScore(currentRow);
-      console.log("ok");
+      console.log(`${provider} ${metrics.date}`);
     } catch (error) {
       const previousRow = previousRowsByTicker.get(item.ticker);
       rows.push(previousRow?.metrics?.price ? {
@@ -4988,6 +4887,13 @@ async function run() {
     }
   }
 
+  const health = priceHealth(rows, targetSession, benchmark.provider === "unresolved" ? null : benchmarkPrices.at(-1)?.date, previousVerdictLedger);
+  console.log(`Session ${targetSession}: ${health.fresh}/${health.total} fresh, SPY ${health.benchmarkDate}, missing required: ${health.missing.join(",") || "none"}`);
+  if (!health.ready) {
+    saveJsonFile(path.join(dataDir, "blocked-scan.json"), health);
+    throw new Error("Price freshness gate blocked publication and portfolio updates.");
+  }
+  if (health.unresolved.length) console.warn(`::warning::Excluded stale quotes: ${health.unresolved.join(", ")}`);
   applyNewFilingDetection(rows, previousSecState);
   const secCandidates = rows
     .filter((row) => row.sec?.filings?.[0])
@@ -5062,6 +4968,7 @@ async function run() {
   const shadowAnalysis = applyShadowModel(rows, runtime);
 
   const generatedAt = new Date().toISOString();
+  if (latestCompletedNyseSession(generatedAt) !== targetSession) throw new Error("Session changed during scan. Retry required.");
   const verdictOptions = {
     benchmarkSymbol: "SPY",
     initialCapital: Number(runtime.paper_portfolio_initial_capital ?? 100000),
@@ -5105,6 +5012,8 @@ async function run() {
     { ...verdictOptions, history: shadowHistory }
   );
   verdictLedger.shadowModel = shadowLedger;
+  const signalAudit = auditSignals(verdictLedger.events, priceSeriesByTicker, benchmarkPrices, targetSession);
+  console.log("Entry audit", JSON.stringify(signalAudit));
   const shadowComparison = buildShadowComparison(
     verdictLedger,
     shadowLedger,
@@ -5126,7 +5035,9 @@ async function run() {
   }
   const snapshot = {
     generatedAt,
-    source: "Yahoo Chart daily prices",
+    source: rows.some(r => r.priceProvider?.includes("fmp")) ? "Yahoo Chart + FMP EOD" : "Yahoo Chart daily prices",
+    priceHealth: { ...health, benchmarkProvider: benchmark.provider },
+    signalAudit,
     rules,
     upcomingEvents: mergeUpcomingEvents(rows, 30),
     fmpCoverage: buildFmpCoverage(rows, fmpDeepPlan),

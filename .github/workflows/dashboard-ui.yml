@@ -22,7 +22,7 @@ permissions:
 
 concurrency:
   group: stock-radar-pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   build:

@@ -138,7 +138,10 @@ const staleQuality = buildSnapshotQuality(
   1,
   staleGeneratedAt
 );
-assert.equal(staleQuality.status, "PASS_WITH_STALE_DATA");
+assert.equal(staleQuality.status, "FAIL");
+assert.equal(latestCompletedNyseSession("2026-12-24T18:16:00Z"), "2026-12-24");
+assert.equal(latestCompletedNyseSession("2026-12-25T22:16:00Z"), "2026-12-24");
+assert.equal(latestCompletedNyseSession("2027-12-31T22:16:00Z"), "2027-12-31");
 assert.equal(staleQuality.staleRows, 1);
 assert.equal(staleQuality.maxPriceSessionLag, 1);
 assert.equal(staleQuality.expectedPriceDate, "2026-09-21");

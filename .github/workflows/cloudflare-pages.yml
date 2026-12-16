@@ -4,8 +4,8 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: stock-radar-cloudflare
-  cancel-in-progress: true
+  group: stock-radar-pages
+  cancel-in-progress: false
 
 jobs:
   deploy:

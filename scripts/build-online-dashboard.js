@@ -1,5 +1,6 @@
 const fs = require("node:fs");
 const path = require("node:path");
+const { makeHealth } = require("./lib/health");
 
 const root = path.resolve(__dirname, "..");
 const outDir = path.join(root, "site-dist");
@@ -285,6 +286,11 @@ copyDir("research/deep-dives", "research/deep-dives");
 copyDir("research/memos", "research/memos");
 fs.writeFileSync(path.join(outDir, ".nojekyll"), "");
 writeFallbackRuntimeFiles();
+const script = fs.readFileSync(path.join(outDir, "data", "monitoring-data.js"), "utf8");
+const monitoring = JSON.parse(script.replace(/^\s*window\.MONITORING_DATA\s*=\s*/, "").replace(/;\s*$/, ""));
+const historyFile = path.join(outDir, "data", "filing-watch-history.json");
+const filing = fs.existsSync(historyFile) ? JSON.parse(fs.readFileSync(historyFile, "utf8")) : null;
+fs.writeFileSync(path.join(outDir, "health.json"), JSON.stringify(makeHealth(monitoring, filing), null, 2));
 writeReportsIndex();
 
 console.log(`Built ${path.relative(root, outDir)}`);

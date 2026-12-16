@@ -59,6 +59,7 @@ function buildThemeRegimes(rows, rawOptions = {}) {
   const options = normalizeOptions(rawOptions);
   const buckets = new Map();
   for (const row of rows || []) {
+    if (row.staleData) continue;
     const metrics = row.metrics || {};
     for (const theme of row.themes || []) {
       if (!buckets.has(theme)) buckets.set(theme, []);

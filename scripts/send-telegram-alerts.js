@@ -1,6 +1,7 @@
 const fs = require("node:fs");
 const path = require("node:path");
 const { dashboardBaseUrl } = require("./lib/dashboard-source");
+const { sendMessage } = require("./lib/telegram");
 
 const root = path.resolve(__dirname, "..");
 const dataPath = process.env.MONITORING_DATA_PATH
@@ -952,6 +953,11 @@ function healthPrefix(snapshot, sections) {
   const disabled = [...new Set([...(coverage.disabledEndpoints || []), ...(coverage.likelyUnavailableEndpoints || [])])];
   const checks = [
     {
+      bad: snapshot.quality?.staleShare > 0.05,
+      warn: snapshot.quality?.staleRows > 0,
+      text: `Brak cen z ${snapshot.quality?.expectedPriceDate} dla ${snapshot.quality?.staleRows} spolek ${snapshot.priceHealth?.unresolved?.slice(0, 5).join(", ") || ""}`
+    },
+    {
       bad: !Number.isFinite(snapshotAge) || snapshotAge > 54,
       warn: Number.isFinite(snapshotAge) && snapshotAge > 30,
       text: `Dane: ${fmtAge(snapshotAge)} od ostatniego snapshotu`
@@ -1519,20 +1525,7 @@ async function sendTelegram(message) {
     return false;
   }
 
-  const response = await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
-    method: "POST",
-    headers: { "content-type": "application/json" },
-    body: JSON.stringify({
-      chat_id: chatId,
-      text: message,
-      disable_web_page_preview: true
-    })
-  });
-
-  const body = await response.text();
-  if (!response.ok) {
-    throw new Error(`Telegram send failed: HTTP ${response.status} ${body.slice(0, 500)}`);
-  }
+  await sendMessage(token, chatId, message);
   console.log("Telegram alert sent");
   return true;
 }

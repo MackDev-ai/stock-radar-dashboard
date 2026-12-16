@@ -2,6 +2,7 @@ const fs = require("node:fs");
 const path = require("node:path");
 const { dashboardBaseUrl } = require("./lib/dashboard-source");
 const form4 = require("./lib/form4");
+const { sendMessage, deliverChunks } = require("./lib/telegram");
 
 const root = path.resolve(__dirname, "..");
 const configPath = path.join(root, "monitoring-config.json");
@@ -783,13 +784,7 @@ async function sendTelegram(message) {
     console.log("Filing Watch Telegram skipped: TELEGRAM_BOT_TOKEN or TELEGRAM_CHAT_ID is missing");
     return false;
   }
-  const response = await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
-    method: "POST",
-    headers: { "content-type": "application/json" },
-    body: JSON.stringify({ chat_id: chatId, text: message, disable_web_page_preview: true })
-  });
-  const body = await response.text();
-  if (!response.ok) throw new Error(`Telegram send failed: HTTP ${response.status} ${body.slice(0, 500)}`);
+  await sendMessage(token, chatId, message);
   console.log("Filing Watch Telegram alert sent");
   return true;
 }
@@ -805,18 +800,19 @@ function writeTelegramOutbox(snapshot, messages) {
 
 async function sendTelegramOutbox() {
   loadEnv();
-  const outbox = loadJsonFile(telegramOutboxPath, { messages: [] });
-  const messages = Array.isArray(outbox.messages) ? outbox.messages : [];
+  const outbox = JSON.parse(fs.readFileSync(telegramOutboxPath, "utf8"));
+  const messages = outbox.messages;
+  if (!Array.isArray(messages) || outbox.messageCount !== messages.length) throw new Error("Invalid SEC outbox");
   if (!messages.length) {
     console.log("Filing Watch outbox is empty.");
     return;
   }
-  let sent = 0;
-  for (const message of messages) {
-    if (await sendTelegram(message)) sent += 1;
+  if (process.env.TELEGRAM_DRY_RUN === "1") {
+    for (const message of messages) await sendTelegram(message);
+    return;
   }
-  if (sent !== messages.length) throw new Error(`Filing Watch Telegram outbox incomplete: ${sent}/${messages.length}`);
-  console.log(`Filing Watch Telegram outbox sent: ${sent}/${messages.length}`);
+  await deliverChunks(messages, sendTelegram, path.join(dataDir, "filing-telegram-receipts.json"), "SEC");
+  console.log(`Filing Watch Telegram outbox confirmed: ${messages.length}/${messages.length}`);
 }
 
 async function run() {
@@ -874,11 +870,16 @@ async function run() {
     newFilings: analyzed
   };
 
-  const stateChanged = !sameValues(allAccessions, Array.isArray(previousState.accessions) ? previousState.accessions : []);
+  // Keep filings beyond the per-run analysis budget eligible for the next run.
+  const processed = new Set(analyzed.filter(item => !item.error).map(item => item.accessionNumber));
+  const savedAccessions = hasBaseline
+    ? allAccessions.filter(id => previousAccessions.has(id) || processed.has(id))
+    : allAccessions;
+  const stateChanged = !sameValues(savedAccessions, Array.isArray(previousState.accessions) ? previousState.accessions : []);
   const shouldUpdateTrackedFiles = !hasBaseline || stateChanged || analyzed.length > 0;
   fs.writeFileSync(historyPath, JSON.stringify(snapshot, null, 2));
   if (shouldUpdateTrackedFiles) {
-    fs.writeFileSync(statePath, JSON.stringify({ updatedAt: snapshot.generatedAt, accessions: allAccessions }, null, 2));
+    fs.writeFileSync(statePath, JSON.stringify({ updatedAt: snapshot.generatedAt, accessions: savedAccessions }, null, 2));
     writeReport(snapshot);
     writeAnalysisJson(snapshot);
   } else {
