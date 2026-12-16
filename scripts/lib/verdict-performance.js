@@ -1043,8 +1043,15 @@ function buildVerdictLedger(previousLedger, rows, rawSeriesByTicker, rawBenchmar
   const usedIds = new Set(events.map((event) => event.id));
   const rowsByTicker = new Map(rows.map((row) => [row.ticker, row]));
   const latestOpen = new Map();
+  const retired = new Set((options.retired || []).map(x => x.ticker));
   for (const event of events.slice().sort((a, b) => String(a.openedAt || "").localeCompare(String(b.openedAt || "")))) {
     if (event.status !== "OPEN") continue;
+    if (retired.has(event.ticker) && !rowsByTicker.has(event.ticker)) {
+      event.status = "CLOSED";
+      event.closedAt = generatedAt;
+      event.exitReason = "RETIRED";
+      continue;
+    }
     const previous = latestOpen.get(event.ticker);
     if (previous) {
       previous.status = "CLOSED";
@@ -1113,7 +1120,7 @@ function buildVerdictLedger(previousLedger, rows, rawSeriesByTicker, rawBenchmar
     }
   }
 
-  const updatedEvents = events.map((event) => updateEvent(
+  const updatedEvents = events.map((event) => retired.has(event.ticker) ? event : updateEvent(
     event,
     rowsByTicker.get(event.ticker),
     seriesByTicker.get(event.ticker) || [],

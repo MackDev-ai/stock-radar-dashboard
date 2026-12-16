@@ -174,6 +174,8 @@ async function fetchYahoo(symbol, retry = 0) {
   const prices = result.timestamp.map((time, i) => ({
     date: new Date(time * 1000).toISOString().slice(0, 10),
     open: quote.open?.[i] ?? null,
+    adjustedOpen: quote.open?.[i] > 0 && quote.close?.[i] > 0 && adjusted[i] > 0
+      ? quote.open[i] * adjusted[i] / quote.close[i] : null,
     high: quote.high?.[i] ?? null,
     low: quote.low?.[i] ?? null,
     close: adjusted[i] ?? quote.close?.[i] ?? null,
@@ -4970,6 +4972,7 @@ async function run() {
   const generatedAt = new Date().toISOString();
   if (latestCompletedNyseSession(generatedAt) !== targetSession) throw new Error("Session changed during scan. Retry required.");
   const verdictOptions = {
+    retired: config.retired || [],
     benchmarkSymbol: "SPY",
     initialCapital: Number(runtime.paper_portfolio_initial_capital ?? 100000),
     maxPositions: Number(runtime.paper_portfolio_max_positions ?? 10),

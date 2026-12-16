@@ -30,13 +30,22 @@ const supportedConcreteLabels = new Set(["WEJSCIE TERAZ", "CZEKAJ", "ODRZUC", "B
 check(Number.isFinite(generatedAt), "snapshot has a valid generatedAt");
 check(!requireFreshSnapshot || (ageHours <= maxAgeHours && ageHours >= -1), `snapshot age is within ${maxAgeHours}h or freshness is not required for this publisher`);
 check(rows.length >= 200, "snapshot contains at least 200 companies");
-check(rows.length === configuredTickers.size, "snapshot row count matches configured universe");
+const restoredRetired = requireCanonical ? [] : (config.retired || []).filter(r => uniqueTickers.has(r.ticker) && !configuredTickers.has(r.ticker));
+check(rows.length === configuredTickers.size + restoredRetired.length, "snapshot row count matches configured universe");
 check(uniqueTickers.size === rows.length, "snapshot tickers are unique");
 check([...configuredTickers].every((ticker) => uniqueTickers.has(ticker)), "snapshot contains every configured ticker");
 
 const withPrice = rows.filter((row) => Number.isFinite(row.metrics?.price)).length;
 check(rows.length > 0 && withPrice / rows.length >= 0.95, "price coverage is at least 95%");
 check(!requireCanonical || (snapshot.quality?.status && snapshot.quality.status !== "FAIL"), "snapshot quality gate passed");
+if (requireCanonical && snapshot.priceHealth) {
+  const health = snapshot.priceHealth;
+  const fresh = rows.filter(r => !r.staleData && r.metrics?.date === health.expected && Number.isFinite(r.metrics.price));
+  check(health.ready && health.fresh === fresh.length && fresh.length >= Math.ceil(rows.length * 0.95)
+    && health.benchmarkDate === health.expected && !health.missing.length, "published session covers required instruments");
+  check(rows.every(r => !r.staleData || [r.concreteVerdict, r.shadowVerdict].every(v => v?.action !== "INWESTUJ")),
+    "no stale entries in either model");
+}
 check(!requireCanonical || ["PASS", "PASS_WITH_STALE_DATA"].includes(snapshot.quality?.status), "snapshot quality uses a supported passing status");
 check(!requireCanonical || /^\d{4}-\d{2}-\d{2}$/.test(snapshot.quality?.expectedPriceDate || ""), "snapshot records the expected NYSE price session");
 check(!requireCanonical || /^\d{4}-\d{2}-\d{2}$/.test(snapshot.quality?.latestPriceDate || ""), "snapshot records the latest available price session");

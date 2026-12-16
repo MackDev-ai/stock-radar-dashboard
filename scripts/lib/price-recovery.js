@@ -36,7 +36,8 @@ async function recoverPriceSeries(symbol, expected, { yahoo, fmp, wait }) {
     if (attempt) await wait(600);
     try {
       const prices = (await yahoo(symbol, attempt)).filter(x => x.date <= expected && Number.isFinite(x.close) && x.close > 0);
-      if (prices.length && (!best.length || prices.at(-1).date > best.at(-1).date)) best = prices;
+      if (prices.length && (!best.length || prices.at(-1).date > best.at(-1).date ||
+          (prices.at(-1).date === best.at(-1).date && prices.length > best.length))) best = prices;
       if (best.at(-1)?.date === expected && best.length >= 2) {
         return { prices: best, provider: attempt ? "yahoo-retry" : "yahoo" };
       }

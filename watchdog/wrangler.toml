@@ -1,0 +1,19 @@
+name = "stock-radar-watchdog"
+main = "worker.mjs"
+compatibility_date = "2025-09-10"
+workers_dev = true
+preview_urls = false
+
+[triggers]
+crons = ["*/15 * * * *"]
+
+[observability]
+enabled = true
+
+[[durable_objects.bindings]]
+name = "MONITOR"
+class_name = "RadarMonitor"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["RadarMonitor"]

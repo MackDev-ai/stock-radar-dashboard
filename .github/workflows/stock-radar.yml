@@ -2,6 +2,12 @@ name: Stock Radar Update
 
 on:
   workflow_dispatch:
+    inputs:
+      skip_telegram:
+        description: "Republish without a second market digest"
+        required: false
+        default: false
+        type: boolean
   schedule:
     - cron: "25 22 * * 1-5"
     - cron: "37 5 * * 2-6"
@@ -124,6 +130,7 @@ jobs:
         run: node scripts/production-health.js verify
 
       - name: Send Telegram alerts
+        if: ${{ inputs.skip_telegram != true }}
         run: node scripts/send-telegram-alerts.js
 
       - name: Report unsuccessful scan

@@ -66,6 +66,10 @@ assert.equal(ledger.events.length, 3, "first run creates one event per ticker");
 assert.equal(ledger.summary.currentActions.INWESTUJ, 1);
 assert.equal(ledger.paperPortfolio.positions.length, 0, "paper order cannot use the signal close");
 assert.equal(ledger.paperPortfolio.pendingOrders.filter((order) => order.side === "BUY").length, 1);
+const retiredLedger = buildVerdictLedger(ledger, initialRows.slice(0, 2), initialSeries, series([200]), "2026-01-02T22:35:00Z",
+  { ...options, retired: [{ ticker: "CCC" }] });
+assert.equal(retiredLedger.events.find(e => e.ticker === "CCC").exitReason, "RETIRED");
+assert.equal(retiredLedger.events.filter(e => e.status === "OPEN").length, 2);
 const delayed = structuredClone(ledger);
 delayed.paperPortfolio.pendingOrders[0].createdAt = "2026-01-05T14:30:00Z";
 const bars = series([100, 101, 102]);

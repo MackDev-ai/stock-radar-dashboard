@@ -84,6 +84,14 @@
     "previous_verdict_ledger_url": "https://mackdev-ai.github.io/stock-radar-dashboard/data/verdict-ledger.json",
     "fallback_fundamentals": "manual-fundamentals.csv, Tiingo or Alpha Vantage"
   },
+  "retired": [
+    {
+      "ticker": "ROKU",
+      "lastSession": "2026-11-06",
+      "reason": "FOX merger, Nasdaq suspension 2026-11-09",
+      "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=eca2026-806"
+    }
+  ],
   "watchlist": [
     {
       "ticker": "ETN",
@@ -2424,20 +2432,6 @@
       "thesis": "Monitoring consumer platform w tematach AI-SOFTWARE.",
       "watch": "Price trend, drawdown, filings, insider activity, revenue trend, margins and balance sheet risk.",
       "risk": "Valuation, cycle risk, execution risk and crowding in popular market themes."
-    },
-    {
-      "ticker": "ROKU",
-      "stooq": "roku.us",
-      "yahoo": "ROKU",
-      "name": "Roku",
-      "category": "Streaming platform",
-      "status": "DISTRESSED",
-      "themes": [
-        "DISTRESSED-REBOUND"
-      ],
-      "thesis": "Monitoring streaming platform w tematach DISTRESSED-REBOUND.",
-      "watch": "Price trend, drawdown, filings, insider activity, revenue trend, margins and balance sheet risk.",
-      "risk": "High drawdown names can face dilution, liquidity stress, covenant pressure or permanent impairment."
     },
     {
       "ticker": "ZM",

@@ -11,6 +11,17 @@ const { checkHealth, makeHealth } = require("./lib/health");
 const { latestCompletedNyseSession, shiftDateKey, isNyseTradingDate } = require("./lib/market-calendar");
 
 async function check() {
+  const { nextState } = await import("../watchdog/incident.mjs");
+  const failure = { ok: false, problems: ["DASHBOARD"] };
+  const first = nextState(null, failure, 1);
+  assert.equal(first.message, null);
+  const alarm = nextState(first.saved, failure, 2);
+  assert.match(alarm.message, /Alarm/);
+  const continued = nextState(alarm.saved, failure, 3);
+  assert.equal(continued.message, null);
+  const restored = nextState(continued.saved, { ok: true, session: "2026-12-15", fresh: 224, total: 225 }, 4);
+  assert.match(restored.message, /224\/225/);
+  assert.equal(nextState(restored.saved, { ok: true }, 5).message, null);
   const date = "2026-12-15";
   const bar = day => ({ symbol: "ABC", date: day, open: 100, close: 101, high: 102, low: 99 });
   const base = Array.from({ length: 120 }, (_, i) => shiftDateKey(date, i - 120)).filter(isNyseTradingDate).map(bar);
@@ -19,6 +30,11 @@ async function check() {
     new Map([["ABC", fresh]]), fresh, date);
   assert.equal(audit.late, 1);
   assert.equal(audit.windows[0].count, 0, "only four tradable sessions available");
+  const adjustedBars = fresh.map(b => ({ ...b, adjustedOpen: 101 }));
+  const adjustedAudit = auditSignals([{ ticker: "ABC", action: "INWESTUJ", openedAt: "2026-12-09T12:00:00Z", entryDate: "2026-12-08" }],
+    new Map([["ABC", adjustedBars]]), fresh, date);
+  assert.equal(adjustedAudit.windows[0].avgReturn, 0);
+  assert.equal(adjustedAudit.windows[0].avgExcess, -1);
   let retries = 0;
   let backup = 0;
   const wait = async () => {};
