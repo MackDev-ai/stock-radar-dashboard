@@ -24,6 +24,7 @@ const requiredViews = [
   "catalystsView",
   "postEarningsView",
   "performanceView",
+  "entryView",
   "riskView",
   "legendView"
 ];
@@ -48,6 +49,7 @@ const requiredFunctions = [
   "renderCatalysts",
   "renderPostEarnings",
   "renderPerformance",
+  "renderEntryTrial",
   "renderRisk"
 ];
 

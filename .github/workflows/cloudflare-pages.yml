@@ -2,6 +2,12 @@ name: Cloudflare Pages Deploy
 
 on:
   workflow_dispatch:
+    inputs:
+      start_entry_trial:
+        description: "Initialize the prospective test once, preserving any existing state"
+        required: false
+        type: boolean
+        default: false
 
 concurrency:
   group: stock-radar-pages
@@ -37,6 +43,12 @@ jobs:
         env:
           RESTORE_PUBLIC_DATA_MODE: refresh
         run: node scripts/restore-public-data.js
+
+      - name: Initialize entry trial without re-scoring the current session
+        if: ${{ inputs.start_entry_trial }}
+        run: |
+          node scripts/check-entry-trial.js
+          node scripts/start-entry-trial.js
 
       - name: Render monitoring reports
         run: node scripts/render-monitoring-reports.js

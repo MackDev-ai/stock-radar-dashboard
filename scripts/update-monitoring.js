@@ -1,6 +1,7 @@
 const { latestCompletedNyseSession, tradingSessionLag } = require("./lib/market-calendar");
 const { recoverPriceSeries, priceHealth } = require("./lib/price-recovery");
 const { auditSignals } = require("./lib/signal-audit");
+const { updateEntryTrial, summarizeEntryTrial, trialReport } = require("./lib/entry-trial");
 const fs = require("node:fs");
 const path = require("node:path");
 const { execFileSync } = require("node:child_process");
@@ -3405,6 +3406,8 @@ async function loadPreviousVerdictLedger() {
   candidates.sort((a, b) => {
     const timeDelta = new Date(b.ledger.generatedAt || 0).getTime() - new Date(a.ledger.generatedAt || 0).getTime();
     if (timeDelta) return timeDelta;
+    const trialDelta = Number(Boolean(b.ledger.entryTrial)) - Number(Boolean(a.ledger.entryTrial));
+    if (trialDelta) return trialDelta;
     const sizeDelta = b.ledger.events.length - a.ledger.events.length;
     return sizeDelta || b.sourceRank - a.sourceRank;
   });
@@ -4403,6 +4406,7 @@ function writeDailyReport(snapshot) {
       "Kazdy sygnal ma taka sama wage. Wejscie przypada na pierwsze otwarcie po utworzeniu sygnalu i po sesji ceny bazowej. Wyjscie liczymy na zamknieciu ostatniej sesji horyzontu. Trafienie wymaga dodatniego zwrotu i pokonania SPY. Wyniki brutto pomijaja koszty, limity portfela i stopy. Sygnaly moga sie nakladac.",
       ""
     ] : []),
+    ...trialReport(snapshot.entryTrial),
     "## Top radar",
     "",
     ...ranked.slice(0, 8).map((row, index) => `- ${index + 1}. ${row.ticker} (${row.name}) - score ${row.researchScore?.total ?? "-"} / ${row.researchScore?.grade || "-"}; next ${row.researchScore?.nextStep || "-"}; plusy: ${(row.researchScore?.positives || []).slice(0, 2).join("; ") || "-"}`),
@@ -4810,7 +4814,21 @@ async function run() {
 
   const previousHistory = await loadPreviousHistory();
   const previousDecisionRegistry = await loadPreviousDecisionRegistry();
-  const previousVerdictLedger = await loadPreviousVerdictLedger();
+  // The workflow already restored a cache-busted ledger and matching snapshot.
+  const previousVerdictLedger = process.env.GITHUB_ACTIONS
+    ? JSON.parse(fs.readFileSync(verdictLedgerPath, "utf8"))
+    : await loadPreviousVerdictLedger();
+  const priorTrial = previousVerdictLedger.entryTrial;
+  if ((process.env.GITHUB_ACTIONS || previousPublishedSnapshot?.entryTrial) && !priorTrial) {
+    throw new Error("Missing entry experiment state. Refusing to restart an active trial.");
+  }
+  if (process.env.GITHUB_ACTIONS) {
+    const restored = parseMonitoringDataScript(fs.readFileSync(outputPath, "utf8"));
+    if (restored?.generatedAt !== previousVerdictLedger.generatedAt ||
+        JSON.stringify(restored.entryTrial) !== JSON.stringify(summarizeEntryTrial(priorTrial))) {
+      throw new Error("Restored entry comparison and ledger disagree");
+    }
+  }
   if (process.env.GITHUB_ACTIONS && (!previousVerdictLedger?.paperPortfolio ||
     !previousVerdictLedger?.events?.length || !previousVerdictLedger?.shadowModel?.paperPortfolio)) {
     throw new Error("Missing portfolio state. Refusing to replace production history.");
@@ -5027,6 +5045,12 @@ async function run() {
     { ...verdictOptions, history: shadowHistory }
   );
   verdictLedger.shadowModel = shadowLedger;
+  verdictLedger.entryTrial = updateEntryTrial({
+    previous: priorTrial, events: verdictLedger.events, rows, series: priceSeriesByTicker,
+    benchmark: benchmarkPrices, session: targetSession, generatedAt
+  });
+  const entryTrial = summarizeEntryTrial(verdictLedger.entryTrial);
+  console.log("Entry comparison", entryTrial.status, entryTrial.total, entryTrial.windows[20].count);
   const signalAudit = auditSignals(verdictLedger.events, priceSeriesByTicker, benchmarkPrices, targetSession);
   console.log("Entry audit", JSON.stringify(signalAudit));
   const shadowComparison = buildShadowComparison(
@@ -5053,6 +5077,7 @@ async function run() {
     source: rows.some(r => r.priceProvider?.includes("fmp")) ? "Yahoo Chart + FMP EOD" : "Yahoo Chart daily prices",
     priceHealth: { ...health, benchmarkProvider: benchmark.provider },
     signalAudit,
+    entryTrial,
     rules,
     upcomingEvents: mergeUpcomingEvents(rows, 30),
     fmpCoverage: buildFmpCoverage(rows, fmpDeepPlan),

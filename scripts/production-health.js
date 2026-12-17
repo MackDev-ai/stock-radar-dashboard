@@ -32,7 +32,8 @@ async function run(mode) {
     for (let attempt = 0; attempt < 8; attempt++) {
       const current = await health().catch(() => null);
       if (current && current.generatedAt === local.generatedAt && current.session === local.session &&
-          current.fresh === local.fresh && checkHealth(current).pricesReady) {
+          current.fresh === local.fresh && checkHealth(current).pricesReady &&
+          (!local.entryTrial || JSON.stringify(current.entryTrial) === JSON.stringify(local.entryTrial))) {
         console.log(`Verified ${current.generatedAt}, session ${current.session}, fresh ${current.fresh}/${current.total}`);
         return;
       }

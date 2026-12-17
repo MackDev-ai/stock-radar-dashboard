@@ -55,6 +55,7 @@ jobs:
       CF_ACCESS_CLIENT_ID: ${{ secrets.CF_ACCESS_CLIENT_ID }}
       CF_ACCESS_CLIENT_SECRET: ${{ secrets.CF_ACCESS_CLIENT_SECRET }}
       REQUIRE_SHADOW_COMPARISON: "1"
+      REQUIRE_ENTRY_TRIAL: "1"
     steps:
       - name: Checkout
         uses: actions/checkout@v6
@@ -76,6 +77,9 @@ jobs:
 
       - name: Check shadow comparison gate
         run: node scripts/check-shadow-comparison.js
+
+      - name: Check prospective entry rules and paired results
+        run: node scripts/check-entry-trial.js
 
       - name: Check hosting configuration
         run: node scripts/check-hosting-config.js

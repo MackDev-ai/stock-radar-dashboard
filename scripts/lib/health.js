@@ -6,6 +6,11 @@ function makeHealth(snapshot, filing) {
   const { priceHealth, quality, generatedAt } = snapshot;
   return {
     version: 1, generatedAt, session: quality.expectedPriceDate,
+    ...(snapshot.entryTrial ? { entryTrial: {
+      startedAt: snapshot.entryTrial.startedAt, scannedAt: snapshot.entryTrial.scannedAt,
+      signals: snapshot.entryTrial.total, pairs20: snapshot.entryTrial.windows[20].count,
+      status: snapshot.entryTrial.status
+    } } : {}),
     total: snapshot.rows.length, fresh: priceHealth?.fresh ?? quality.rows - quality.staleRows,
     ready: priceHealth?.ready === true && quality.status !== "FAIL",
     benchmark: priceHealth?.benchmarkDate || null,

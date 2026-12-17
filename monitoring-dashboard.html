@@ -975,6 +975,29 @@
       .performance-grid,
       .ledger-row { grid-template-columns: 1fr; }
     }
+    #entryView { min-width: 0; grid-template-columns: minmax(0, 1fr); font-variant-numeric: tabular-nums; }
+    #entryView .panel { padding: clamp(14px, 2.2vw, 26px); min-width: 0; overflow-wrap: anywhere; }
+    #entryView h2 { font-size: 18px; margin: 0 0 10px; }
+    #entryView p { margin: 8px 0; line-height: 1.55; }
+    #entryView .entry-intro { border-top: 4px solid #14695d; }
+    .entry-top, .entry-pair { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; flex-wrap: wrap; }
+    .entry-top strong { font-size: 21px; }
+    #entryState { color: #15574e; background: #e8f4f0; border-radius: 12px; padding: 4px 10px; font-size: 13px; font-weight: 650; }
+    #entryProgress, #entryCounts, .entry-windows, .entry-explain, #entryRecent { display: grid; gap: 12px; margin-top: 14px; }
+    #entryProgress { grid-template-columns: repeat(auto-fit, minmax(min(230px,100%),1fr)); }
+    #entryProgress progress { display: block; width: 100%; height: 10px; accent-color: #14695d; margin-top: 4px; }
+    #entryCounts { grid-template-columns: repeat(auto-fit, minmax(min(122px,100%),1fr)); }
+    #entryCounts strong { font-size: 21px; display: block; }
+    #entryCounts span { color: #495c6e; font-size: 13px; }
+    .entry-windows, .entry-explain, #entryRecent { grid-template-columns: repeat(auto-fit, minmax(min(278px,100%),1fr)); }
+    .entry-windows article, #entryRecent article, .entry-explain div { background: #f7f9fb; border: 1px solid var(--line); padding: 14px; border-radius: 10px; min-width: 0; }
+    .entry-windows article:nth-child(2) { border-color: #5da799; background: #f1f9f7; }
+    .entry-pair { padding: 5px 0; }
+    .entry-pair b { white-space: nowrap; }
+    .entry-pair:first-child { font-size: 16px; }
+    #entryControl { margin-top: 14px; }
+    #entryControl summary { cursor: pointer; color: #175c94; font-weight: 650; }
+    #entryControl .entry-pair { max-width: 600px; border-bottom: 1px solid var(--line); }
   </style>
 </head>
 <body>
@@ -991,6 +1014,7 @@
     <button class="tab" type="button" data-tab="statusView">Status</button>
     <button class="tab" type="button" data-tab="decisionBriefView">Do decyzji</button>
     <button class="tab" type="button" data-tab="todayDecisionView">Dzisiaj</button>
+    <button class="tab" type="button" data-tab="entryView">Test wejść</button>
     <button class="tab" type="button" data-tab="decisionPackagesView">Pakiety</button>
     <button class="tab" type="button" data-tab="opportunityView">Szanse</button>
     <button class="tab" type="button" data-tab="decisionsView">Decyzje</button>
@@ -1258,6 +1282,35 @@
           <span class="muted">Najswiezsze ruchy na gorze; kliknij ticker, zeby otworzyc pakiet decyzji.</span>
         </div>
         <div id="changeLogList" class="sec-watch-list"></div>
+      </section>
+    </section>
+
+    <section id="entryView" class="view">
+      <section class="panel entry-intro">
+        <div class="entry-top"><strong>Test wejść USA</strong><span id="entryState">Oczekiwanie na dane</span></div>
+        <p id="entryMessage" aria-live="polite"></p>
+        <div id="entryProgress"></div>
+        <div id="entryCounts"></div>
+      </section>
+      <section class="panel">
+        <h2>Czy wejście w dwóch częściach pomaga?</h2>
+        <p>Porównujemy te same nowe sygnały INWESTUJ. Pierwsze otwarcie i data sprzedaży są wspólne. Główne okno to 20 sesji.</p>
+        <div class="entry-windows" id="entryWindows"></div>
+        <div id="entryControl"></div>
+      </section>
+      <section class="panel">
+        <h2>Ostatnie sygnały</h2>
+        <div id="entryRecent"></div>
+      </section>
+      <section class="panel">
+        <h2>Jak działa test</h2>
+        <div class="entry-explain">
+          <div><strong>Obecne wejście</strong><p>Pełna planowana kwota na pierwszym otwarciu po sygnale. Oba warianty pomijają spóźnione i wycofane sygnały oraz luki powyżej 3% w dowolnym kierunku.</p></div>
+          <div><strong>Nowe wejście</strong><p>Jeśli SPY zamknął się poniżej średniej z 50 sesji, limit wynosi 50% kwoty. W innym przypadku wynosi 100%. Na otwarciu kupujemy połowę limitu.</p></div>
+          <div><strong>Druga część</strong><p>Reszta limitu na kolejnym otwarciu tylko po świeżym potwierdzeniu INWESTUJ i przy luce do 3%. Brak potwierdzenia oznacza pozostawienie tej części w gotówce.</p></div>
+        </div>
+        <p>Każdy sygnał ma równą wagę. Koszt zakupu i sprzedaży łącznie to 0,10% zainwestowanej kwoty. Gotówka ma zwrot 0%. Trafienie wymaga zysku i pokonania SPY. Dodatnia różnica oznacza lepszy wynik nowego wejścia, nawet gdy oba warianty przyniosły stratę.</p>
+        <p class="muted">Test ocenia reguły wejścia bez limitów liczby pozycji i wcześniejszych wyjść portfela. Okna mogą się nakładać. Wyniki nie zmieniają głównego modelu, alertów ani zleceń.</p>
       </section>
     </section>
 
@@ -4216,6 +4269,61 @@
       `;
     }
 
+    function renderEntryTrial() {
+      const t = data.entryTrial;
+      const byId = id => document.getElementById(id);
+      if (!t) {
+        byId("entryMessage").textContent = "Ten zapis radaru nie zawiera jeszcze danych testu.";
+        return;
+      }
+      const main = t.windows[20];
+      const num = (x, unit = "%") => Number.isFinite(x)
+        ? (x > 0 ? "+" : "") + x.toFixed(2).replace(".", ",") + unit : "—";
+      const part = (title, value) => '<div class="entry-pair"><span>' + escapeHtml(title) + '</span><b>' + escapeHtml(value) + '</b></div>';
+      const label = { REVIEW: "Próba do oceny", COLLECTING: "Zbieramy dane", DATA_GAP: "Brakuje cen" };
+      byId("entryState").textContent = label[t.status] || "W toku";
+      const intro = !t.total ? "Czekamy na pierwszy nowy sygnał INWESTUJ. Historyczne wyniki są poza testem." :
+        !main.count ? "Pierwsze pary czekają na zamknięcie 20. sesji." :
+        "Po 20 sesjach różnica nowego wejścia względem obecnego wynosi " + num(main.delta, " p.p.") +
+          " dla " + main.count + " par. " + (t.status === "REVIEW" ? "Próg do ręcznego przeglądu osiągnięty." : "Trwa zbieranie danych.");
+      byId("entryMessage").textContent = "Start " + t.startedAt.slice(0, 10) + ". " + intro +
+        (t.missing ? " Liczba zdarzeń z brakami cen wynosi " + t.missing + "." : "") +
+        (t.session ? " Ostatnia oceniona sesja " + t.session + "." : " Pierwsza ocena nastąpi podczas pełnego skanu.");
+      byId("entryProgress").innerHTML = [["Pary po 20 sesjach", main.count, t.rules.reviewPairs],
+        ["Różne dni wejścia", main.days, t.rules.reviewDays]].map(([k, v, goal]) =>
+          '<label>' + part(k, v + " / " + goal) + '<progress value="' + Math.min(v,goal) + '" max="' + goal + '"></progress></label>').join("");
+      byId("entryCounts").innerHTML = [["Sygnały",t.total],["Pierwszy zakup",t.opened],["Obie części",t.confirmed],
+        ["Mniejszy limit",t.weak],["Wykluczone",t.blocked],["Blokady luki",t.gaps],["Brak skanu",t.noScan]]
+        .map(([k,v])=>'<div><strong>'+escapeHtml(v)+'</strong><span>'+k+'</span></div>').join("");
+      byId("entryWindows").innerHTML = [5,20,60].map(n => {
+        const p = t.windows[n];
+        return '<article>' + part(n === 5 ? "5 sesji" : n + " sesji", "Pary · " + p.count)
+          + part("Obecne wejście", num(p.base)) + part("Nowe wejście", num(p.trial))
+          + part("Różnica", num(p.delta, " p.p.")) + part("SPY", num(p.spy))
+          + (p.count ? part("Nowe wejście lepsze", p.wins + " / " + p.count)
+            + part("Trafienia obecnego", num(p.baseHit).replace("+","")) + part("Trafienia nowego", num(p.trialHit).replace("+",""))
+            + part("Straty obecny / nowy", p.baseLosses+" / "+p.trialLosses)
+            : '<p class="muted">Czekamy na pełne okno. Kreska oznacza brak wyniku.</p>') + '</article>';
+      }).join("");
+      byId("entryControl").innerHTML = '<details><summary>Co daje sam moment wejścia? Kontrola po 20 sesjach</summary>'
+        + '<p>Kontrola inwestuje od razu tyle, ile średnio wykorzystał nowy model. Pozwala ocenić, czy wynik poprawiło samo zmniejszenie kwoty.</p>'
+        + part("Średnio wykorzystano", num(main.allocation).replace("+","")) + part("Kontrola", num(main.control))
+        + part("Nowe wejście względem kontroli", num(main.vsControl," p.p."))
+        + part("Tylko podział na części", num(main.split)) + part("Tylko filtr rynku", num(main.marketOnly))
+        + '<p>Dodatkowo każdą kupioną część trzymamy pełne 20 sesji. Porównanie zamykamy po 21. sesji.</p>'
+        + part("Pary",t.equalHold20.count) + part("Obecne wejście",num(t.equalHold20.base))
+        + part("Nowe wejście",num(t.equalHold20.trial)) + part("Różnica",num(t.equalHold20.delta," p.p.")) + '</details>';
+      const states = {PENDING:"Czekamy na pierwsze otwarcie", WAIT:"Czekamy na potwierdzenie", CONFIRMED:"Potwierdzono, czekamy na drugie otwarcie",
+        FILLED:"Kupiono obie części", NO_SCAN:"Brak skanu przed drugim otwarciem", STALE:"Brak świeżego potwierdzenia",
+        WITHDRAWN:"Sygnał wycofano", MISSING:"Brak ceny do rozliczenia", NO_TREND:"Brak 50 sesji SPY", GAP:"Luka przekroczyła limit", LATE:"Sygnał po otwarciu"};
+      byId("entryRecent").innerHTML = t.recent.map(r=>'<article>' + part(r.ticker, r.signal)
+        + '<p>' + escapeHtml(states[r.stage] || r.stage) + '</p>'
+        + part("Planowane otwarcie", r.day)
+        + part("Zainwestowano", r.invested == null ? "—" : r.invested + "%")
+        + (r.result ? part("Po 20 sesjach • obecny", num(r.result.base)) + part("Po 20 sesjach • nowy",num(r.result.trial)) : "") + '</article>').join("")
+        || '<p class="muted">Nowe sygnały pojawią się tu po skanie. Pokażemy też powód pominięcia zakupu.</p>';
+    }
+
     function renderPerformance() {
       const perf = data.verdictPerformance || {};
       const categories = perf.byAction || [];
@@ -4888,6 +4996,7 @@
       renderFilingReader();
       renderChangeLog();
       renderPerformance();
+      renderEntryTrial();
       renderRisk();
       renderRadar(rows);
       renderSectors(rows);

@@ -211,6 +211,23 @@ if (shadowComparisonRequired || shadowComparison) {
 const verdictLedgerPath = path.join(root, "data", "verdict-ledger.json");
 if (fs.existsSync(verdictLedgerPath)) {
   const ledger = JSON.parse(fs.readFileSync(verdictLedgerPath, "utf8"));
+  if (snapshot.entryTrial || ledger.entryTrial || process.env.REQUIRE_ENTRY_TRIAL === "1") {
+    const { summarizeEntryTrial, RULES } = require("./lib/entry-trial");
+    const state = ledger.entryTrial;
+    const pairs = state?.entries || [];
+    check(state?.version === 1 && JSON.stringify(state?.rules) === JSON.stringify(RULES),
+      "entry model rules are versioned and frozen");
+    check(state && JSON.stringify(snapshot.entryTrial) === JSON.stringify(summarizeEntryTrial(state)),
+      "entry comparison agrees with persistent state");
+    check(state && (state.scannedAt === snapshot.generatedAt && state.session === snapshot.quality.expectedPriceDate ||
+      !state.scannedAt && !pairs.length && snapshot.generatedAt < state.startedAt), "entry comparison is current or newly initialized");
+    check(new Set(pairs.map(e => e.id)).size === pairs.length &&
+      pairs.every(e => e.openedAt >= state.startedAt && (e.blocked || e.market) &&
+        (!e.blocked || !Object.keys(e.results).length) &&
+        Object.values(e.results).every(r => r.end <= state.session && Number.isFinite(r.trial) &&
+          Number.isFinite(r.base) && Number.isFinite(r.spy) && r.weight > 0 && r.weight <= 1)),
+      "entry trial pairs are unique, prospective and complete");
+  }
   const events = Array.isArray(ledger.events) ? ledger.events : [];
   const openEvents = events.filter((event) => event.status === "OPEN");
   check(ledger.version === 1, "verdict ledger uses contract version 1");
